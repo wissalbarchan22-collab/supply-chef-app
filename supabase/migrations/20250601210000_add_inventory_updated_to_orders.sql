@@ -1,0 +1,1 @@
+ALTER TABLE orders ADD COLUMN inventory_updated boolean DEFAULT false;

@@ -1,0 +1,3125 @@
+{
+    "app": {
+      "title": "La Mia Applicazione"
+    },
+    "button": {
+      "submit": "Invia",
+      "cancel": "Annulla"
+    },
+    "language": {
+      "english": "Inglese",
+      "french": "Francese"
+    },
+    "general": {
+      "backButton": "Indietro",
+      "viewAllButton": "Vedi tutto",
+      "continueButton": "Continua",
+      "loading": "Caricamento...",
+      "saving": "Salvataggio...",
+      "add": "Aggiungi",
+      "saveChanges": "Salva modifiche",
+      "cancel": "Annulla",
+      "errorFetchingData": "Errore nel recupero dei dati. Riprova.",
+      "notAvailable": "Non disponibile",
+      "save": "Salva",
+      "optional": "Opzionale",
+      "yes": "Sì",
+      "no": "No"
+    },
+    "error": {
+      "connection": "Impossibile connettersi al server. Controlla la tua connessione Internet e riprova.",
+      "emailInUse": "Questa email è già registrata. Usa un'email diversa o accedi.",
+      "unexpected": "Si è verificato un errore imprevisto. Riprova."
+    },
+    "today": "Oggi",
+    "thisWeek": "Questa settimana",
+    "thisMonth": "Questo mese",
+    "other": "Altro",
+    "ordersSummary": "Riepilogo ordini",
+    "totalOrders": "Totale ordini",
+    "totalSales": "Totale vendite",
+    "avgOrder": "Ordine medio",
+    "pendingRev": "Ricavi in attesa",
+    "confirmed": "Confermato",
+    "pending": "In attesa",
+    "canceled": "Annullato",
+    "topCustomers": "Clienti principali",
+    "salesInsights": "Analisi vendite",
+    "mostOrderedProducts": "Prodotti più ordinati",
+    "auth": {
+      "accountSetup": {
+        "title": "Configura il tuo profilo account",
+        "description": "Creare il tuo profilo ci aiuta a personalizzare l'app in base alle tue esigenze e garantisce una comunicazione fluida con fornitori e clienti.",
+        "form": {
+          "fullName": {
+            "label": "Nome completo",
+            "placeholder": "Inserisci nome e cognome"
+          },
+          "email": {
+            "label": "Indirizzo email",
+            "placeholder": "Inserisci il tuo indirizzo email"
+          },
+          "phone": {
+            "label": "Numero di telefono",
+            "placeholder": "Inserisci il tuo numero di telefono"
+          },
+          "terms": {
+            "prefix": "Accetto i",
+            "termsLink": "Termini e Condizioni",
+            "and": "e la",
+            "privacyLink": "Informativa sulla Privacy"
+          },
+          "password": {
+            "label": "Password",
+            "placeholder": "Crea una password"
+          }
+        },
+        "error": {
+          "userRegistrationFailed": "Registrazione utente non riuscita.",
+          "termsRequired": "Devi accettare i termini per continuare."
+        }
+      },
+      "joinTeam": {
+        "title": "Unisciti al tuo team",
+        "description": "Inserisci il codice invito fornito dall'amministratore del tuo team per unirti alla loro azienda.",
+        "form": {
+          "inviteCodeLabel": "Codice invito",
+          "inviteCodePlaceholder": "Inserisci il codice invito"
+        },
+        "button": {
+          "join": "Unisciti al team"
+        }
+      },
+      "verification": {
+        "title": "Verifica il tuo numero di telefono",
+        "description": "Abbiamo inviato un codice di verifica al tuo telefono. Inseriscilo qui sotto per continuare.",
+        "noCode": "Non hai ricevuto il codice?",
+        "backButton": "Indietro",
+        "verifyButton": "Verifica",
+        "resendButton": "Reinvia",
+        "button": {
+          "verify": "Verifica",
+          "resend": "Reinvia"
+        }
+      }
+    },
+    "login": {
+      "title": "ACCEDI O REGISTRATI",
+      "mobile": "Cellulare",
+      "morocco": "Marocco",
+      "or": "o",
+      "continueWithEmail": "CONTINUA CON EMAIL",
+      "createAccount": "Crea un account / Registrati",
+      "help": "AIUTO",
+      "next": "AVANTI",
+      "back": "Indietro",
+      "codeSent": "ABBIAMO INVIATO UN CODICE",
+      "enterCodeSentTo": "Inserisci il codice inviato a",
+      "enterPhoneNumber": "Inserisci il tuo numero di telefono.",
+      "enterVerificationCode": "Inserisci il codice di verifica.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Inserisci la tua email",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Inserisci la tua password",
+      "loggingIn": "Accesso in corso...",
+      "loginButton": "Accedi",
+      "verifyEmailInfo": "Verifica la tua email prima di accedere.",
+      "failedToRetrieveRole": "Impossibile recuperare il ruolo utente."
+    },
+    "onboarding": {
+      "slides": {
+        "slide1": {
+          "title": "Ricevi e monitora gli ordini facilmente",
+          "description": "Gestisci tutti gli ordini dei tuoi clienti in un unico posto. Ottieni informazioni in tempo reale sulle vendite per ottimizzare la catena di approvvigionamento."
+        },
+        "slide2": {
+          "title": "Tieni sotto controllo il tuo stock",
+          "description": "Monitora i livelli di inventario e riduci gli sprechi senza sforzo. Mantieni il tuo ristorante operativo con il monitoraggio in tempo reale."
+        },
+        "slide3": {
+          "title": "Trova i migliori fornitori",
+          "description": "Confronta i prezzi ed esplora le ultime offerte nel nostro marketplace. Massimizza i tuoi risparmi ad ogni ordine."
+        },
+        "slide4": {
+          "title": "Ordina in modo più intelligente",
+          "description": "Effettua ordini senza sforzo. Invia tramite Email, WhatsApp o SMS e scansiona le fatture direttamente nella chat dell'app."
+        }
+      },
+      "button": {
+        "getStarted": "Inizia",
+        "next": "Avanti"
+      },
+      "businessType": {
+        "title": "Seleziona il tipo di attività",
+        "description": "Scegli l'opzione che descrive meglio la tua attività per personalizzare l'esperienza dell'app.",
+        "supplierOption": {
+          "label": "Fornitore, Produttore",
+          "description": "Per aziende che forniscono prodotti o ingredienti a ristoranti, bar, caffè o strutture simili."
+        },
+        "restaurantOption": {
+          "label": "Ristorante, Caffè",
+          "description": "Per aziende della ristorazione che preparano e servono cibo o bevande ai clienti."
+        }
+      },
+      "businessSetup": {
+        "title": "Scegli la configurazione della tua attività",
+        "description": "Stai iniziando da zero o ti unisci a un team esistente? Scegli come vuoi iniziare.",
+        "createOption": {
+          "label": "Crea nuova attività",
+          "description": "Costruisci il tuo profilo aziendale da zero."
+        },
+        "joinOption": {
+          "label": "Unisciti a un team esistente",
+          "description": "Connettiti con il tuo team per gestire gli ordini insieme."
+        },
+        "addMoreBusinessButton": "Aggiungi altra attività",
+        "createBusinessButton": "Crea la mia attività"
+      }
+    },
+    "restaurantProfile": {
+      "title": "Crea il profilo del tuo ristorante",
+      "description": "Configuriamo il tuo ristorante. Compila i dettagli per creare il tuo nuovo profilo aziendale.",
+      "error": {
+        "authMissing": "Dati di autenticazione o registrazione mancanti. Accedi di nuovo.",
+        "signupDataMissing": "Impossibile recuperare i dati di registrazione. Riprova ad accedere.",
+        "createBusinessFailed": "Creazione del profilo aziendale non riuscita",
+        "setupFailedPrefix": "Configurazione non completata: "
+      },
+      "form": {
+        "restaurantName": {
+          "label": "Nome del ristorante",
+          "placeholder": "Inserisci il nome del tuo ristorante"
+        },
+        "deliveryAddress": {
+          "label": "Indirizzo di consegna",
+          "placeholder": "Inserisci l'indirizzo del tuo ristorante"
+        },
+        "stockLocation": {
+          "title": "Imposta dove gestirai il tuo inventario",
+          "restaurant": {
+            "label": "Scorte nel ristorante",
+            "description": "Gestisci l'inventario direttamente nella sede del ristorante."
+          },
+          "warehouse": {
+            "label": "Scorte nel magazzino",
+            "description": "Gestisci l'inventario nella sede del magazzino."
+          }
+        }
+      },
+      "button": {
+        "createRestaurant": "Crea il mio ristorante"
+      }
+    },
+    "restaurantStockOverview": {
+      "ordersOverviewButton": "Panoramica ordini",
+      "stockOverviewButton": "Panoramica stock",
+      "inventorySummaryTitle": "Riepilogo inventario",
+      "totalStockLabel": "Stock totale",
+      "totalValueLabel": "Valore totale",
+      "lowStockSectionTitle": "Stock basso",
+      "lowStockTable": {
+        "itemHeader": "Articolo",
+        "endDateHeader": "Data fine",
+        "quantityHeader": "Quantità"
+      },
+      "wasteSectionTitle": "Sprechi",
+      "wasteTable": {
+        "itemHeader": "Articolo",
+        "quantityHeader": "Quantità",
+        "valueHeader": "Valore"
+      }
+    },
+    "homeScreen": {
+      "timePeriod": {
+        "today": "Oggi",
+        "week": "Questa settimana",
+        "month": "Questo mese"
+      },
+      "ordersSummary": {
+        "title": "Riepilogo ordini",
+        "totalOrdersLabel": "Totale ordini",
+        "totalValueLabel": "Valore totale"
+      },
+      "orderStatus": {
+        "confirmed": "Confermato",
+        "pending": "In attesa",
+        "canceled": "Annullato"
+      },
+      "mostOrderedItems": {
+        "title": "Articoli più ordinati"
+      },
+      "noData": "Nessun dato disponibile per questo periodo.",
+      "ordersLabel": "ordini",
+      "itemsLabel": "articoli"
+    },
+    "procurementCosts": {
+      "title": "Costi di approvvigionamento",
+      "label": "Costi di approvvigionamento"
+    },
+    "stockOverview": {
+      "loadingLowStock": "Caricamento articoli con stock basso...",
+      "fetchInventoryError": "Recupero dati inventario non riuscito.",
+      "noLowStockItems": "Nessun articolo con stock basso.",
+      "lowStockTable": {
+        "itemHeader": "Articolo",
+        "endDateHeader": "Data fine",
+        "quantityHeader": "Quantità"
+      },
+      "recentWasteSectionTitle": "Sprechi recenti",
+      "loadingWasteLogs": "Caricamento registri sprechi recenti...",
+      "fetchWasteError": "Recupero registri sprechi non riuscito.",
+      "noRecentWasteLogs": "Nessun registro sprechi recente.",
+      "wasteTable": {
+        "itemHeader": "Articolo",
+        "quantityHeader": "Quantità",
+        "valueHeader": "Valore"
+      },
+      "addStockCount": {
+        "uploadImageHere": "Carica immagine qui",
+        "browseButton": "Sfoglia",
+        "productNameLabel": "Nome prodotto",
+        "searchProductPlaceholder": "Cerca un prodotto",
+        "typeToSearchPlaceholder": "Digita per cercare prodotti...",
+        "searchLoading": "Caricamento...",
+        "noProductsFound": "Nessun prodotto trovato",
+        "typeAtLeastTwoChars": "Digita almeno 2 caratteri per cercare prodotti",
+        "createNewProductButton": "Crea nuovo prodotto: {{searchTerm}}",
+        "inventoryLabel": "Inventario",
+        "catalogLabel": "Catalogo",
+        "availableLabel": "{{quantity}} {{unit}} disponibili",
+        "storageAreaLabel": "Area di stoccaggio",
+        "selectStoragePlaceholder": "Seleziona stoccaggio",
+        "productCategoryLabel": "Categoria prodotto",
+        "selectCategoryPlaceholder": "Seleziona categoria",
+        "productQuantityLabel": "Quantità prodotto",
+        "enterQuantityPlaceholder": "Inserisci quantità",
+        "pricePerUnitLabel": "Prezzo per unità",
+        "totalValueLabel": "Valore totale",
+        "productBarcodeLabel": "Codice a barre prodotto",
+        "scanOrEnterBarcodePlaceholder": "Scansiona o inserisci il codice a barre",
+        "notificationsDescription": "Attiva le notifiche per ricevere avvisi su stock basso, scorte eccessive e scadenza prodotti",
+        "parLevelLabel": "Livello di pareggio",
+        "enterParLevelPlaceholder": "Inserisci livello di pareggio",
+        "minimumLevelLabel": "Livello minimo",
+        "enterMinimumLevelPlaceholder": "Inserisci livello minimo",
+        "expiryDateLabel": "Data di scadenza (Opzionale)",
+        "cancelButton": "Annulla",
+        "saveButton": "Salva",
+        "productNameRequiredError": "Il nome del prodotto è obbligatorio",
+        "storageAreaRequiredError": "L'area di stoccaggio è obbligatoria",
+        "fetchInitialDataError": "Caricamento dati iniziali non riuscito. Riprova.",
+        "searchProductsError": "Errore nella ricerca prodotti.",
+        "saveStockCountError": "Salvataggio conteggio stock non riuscito. Riprova.",
+        "userNotAuthenticatedError": "Salvataggio non riuscito: utente non autenticato.",
+        "stockCountSavedSuccess": "Conteggio stock salvato con successo!",
+        "editTitle": "Modifica articolo",
+        "editModeLabel": "Modifica: {{name}}"
+      }
+    },
+    "addExternalSupplier": {
+      "title": "Aggiungi fornitore",
+      "successMessage": "Fornitore aggiunto!",
+      "lastMessage": "Iniziata collaborazione con {{companyName}}",
+      "header": {
+        "search": "Cerca sulla piattaforma",
+        "import": "Importa da Excel"
+      },
+      "menu": {
+        "prompt": "Come vuoi aggiungere un fornitore?",
+        "searchTitle": "Cerca sulla piattaforma",
+        "searchDesc": "Trova fornitori già registrati su SupplyChef",
+        "manualTitle": "Aggiungi manualmente",
+        "manualDesc": "Inserisci i dettagli del fornitore passo dopo passo",
+        "importTitle": "Importa da Excel",
+        "importDesc": "Carica un elenco di fornitori in blocco"
+      },
+      "search": {
+        "placeholder": "Cerca per nome fornitore…",
+        "noResults": "Nessun fornitore trovato sulla piattaforma",
+        "addManuallyInstead": "Aggiungi manualmente →",
+        "typeToSearch": "Digita almeno 2 caratteri per cercare",
+        "connected": "Connesso",
+        "connect": "Connetti",
+        "alreadyConnected": "Già connesso a questo fornitore.",
+        "connectedSuccess": "{{name}} aggiunto ai tuoi fornitori!",
+        "connectFailed": "Connessione non riuscita. Riprova.",
+        "emailInvitationNote": "Fornitore aggiunto! Invito email disponibile a breve."
+      },
+      "import": {
+        "step1Title": "Scarica il modello",
+        "step1Hint1": "Menu a tendina per categoria e metodo di contatto inclusi",
+        "step1Hint2": "Apri con Microsoft Excel o LibreOffice",
+        "step2Title": "Compila i tuoi fornitori",
+        "step2Hint1": "Nome azienda e categoria sono obbligatori",
+        "step2Hint2": "Elimina la riga di esempio prima di caricare",
+        "step3Title": "Carica il file completato",
+        "dropFile": "Trascina qui il file Excel",
+        "orBrowse": "o clicca per sfogliare",
+        "preparing": "Preparazione…",
+        "downloadTemplate": "Scarica modello",
+        "resultSuccess": "Importazione completata",
+        "resultFailed": "Importazione non riuscita",
+        "imported": "Importato",
+        "skipped": "Saltato",
+        "failed": "Non riuscito",
+        "rowsWithIssues": "{{count}} righe con problemi",
+        "row": "Riga {{n}}",
+        "importMore": "Importa altro",
+        "done": "Fatto",
+        "importing": "Importazione…",
+        "importSuppliers": "Importa fornitori",
+        "invalidFile": "Carica un file .xlsx.",
+        "importFailed": "Importazione non riuscita."
+      },
+      "image": {
+        "uploadPrompt": "Carica logo fornitore",
+        "fileTypes": "JPG, PNG, WebP fino a 5 MB"
+      },
+      "step1": {
+        "companyLabel": "Nome azienda",
+        "companyPlaceholder": "Inserisci il nome dell'azienda",
+        "categoryTitle": "Categoria prodotto",
+        "existingCustomerTitle": "Sei già un cliente?",
+        "yes": "Sì",
+        "no": "No",
+        "customerNumberLabel": "Numero cliente",
+        "customerNumberPlaceholder": "Inserisci il tuo numero cliente",
+        "orderRecipientTitle": "Chi riceve l'ordine?",
+        "salesRep": "Agente di vendita",
+        "orderDesk": "Ufficio ordini",
+        "both": "Entrambi"
+      },
+      "step2": {
+        "salesRepNameLabel": "Nome agente di vendita",
+        "salesRepNamePlaceholder": "Inserisci il nome dell'agente",
+        "countryLabel": "Prefisso paese",
+        "phoneNumberLabel": "Numero di telefono",
+        "phoneNumberPlaceholder": "Inserisci numero di telefono",
+        "sendViaTitle": "Come inviare gli ordini?",
+        "email": "Email",
+        "phoneCall": "Telefono",
+        "sms": "SMS",
+        "whatsapp": "WhatsApp",
+        "salesRepEmailLabel": "Email agente di vendita",
+        "salesRepEmailPlaceholder": "Inserisci indirizzo email"
+      },
+      "step3": {
+        "title": "Metodo guida ordini",
+        "description": "Come vuoi gestire la guida agli ordini?",
+        "digitalFile": "File digitale",
+        "digitalFileDescription": "Carica una guida ordini digitale",
+        "uploadPhoto": "Carica foto",
+        "uploadPhotoDescription": "Scatta una foto della tua guida ordini",
+        "manualEntry": "Inserisci manualmente"
+      },
+      "buttons": {
+        "next": "Avanti",
+        "addSupplier": "Aggiungi fornitore"
+      },
+      "error": {
+        "businessDataNotFound": "Dati aziendali non trovati.",
+        "logoUploadFailed": "Caricamento logo non riuscito: {{message}}",
+        "addFailed": "Aggiunta fornitore non riuscita."
+      }
+    },
+    "supplierCategories": {
+      "all": "Tutti",
+      "seafood": "Pesce e frutti di mare",
+      "bakeryAndPastry": "Panetteria e Pasticceria",
+      "freshProduce": "Prodotti freschi",
+      "meatAndPoultry": "Carne e Pollame",
+      "dairyAndEggs": "Latticini e Uova",
+      "cerealsAndPasta": "Cereali e Pasta",
+      "beverages": "Bevande",
+      "frozenFoods": "Alimenti surgelati",
+      "basicProducts": "Prodotti di base",
+      "snacksAndAppetizers": "Snack e Antipasti",
+      "stationery": "Cancelleria",
+      "meat": "Carne & Pollame",
+      "produce": "Frutta & Verdura",
+      "dairy": "Latticini & Uova",
+      "bakery": "Panetteria & Pane",
+      "dry_goods": "Prodotti secchi & Dispensa",
+      "frozen": "Surgelati",
+      "driedFruits": "Frutta Secca e Noci",
+      "cleaning": "Pulizia & Forniture",
+      "packaging": "Imballaggi",
+      "other": "Altro"
+    },
+    "countries": {
+      "morocco": "Marocco",
+      "saudiArabia": "Arabia Saudita",
+      "uae": "Emirati Arabi Uniti",
+      "usa": "USA",
+      "uk": "Regno Unito",
+      "france": "Francia"
+    },
+    "addTeamMember": {
+      "title": "Aggiungi membro del team",
+      "add": "Aggiungi",
+      "adding": "Aggiunta in corso...",
+      "contactNameLabel": "Nome contatto",
+      "contactNamePlaceholder": "Inserisci il nome del contatto",
+      "countryLabel": "Paese",
+      "phoneLabel": "Numero di telefono del contatto",
+      "phonePlaceholder": "Inserisci numero di telefono",
+      "addFromContactsButton": "Aggiungi dalla lista contatti",
+      "addButton": "Aggiungi",
+      "invitationMessage": "Sei stato invitato a unirti a un team su SupplyChef! Usa questo codice per unirti: {{code}}",
+      "form": {
+        "contactName": "Nome contatto",
+        "contactNamePlaceholder": "es. Mario Rossi",
+        "country": "Paese",
+        "phoneNumber": "Numero di telefono del contatto",
+        "phoneNumberPlaceholder": "123 456 789",
+        "addFromContacts": "Aggiungi dalla lista contatti",
+        "contactNameLabel": "Nome contatto",
+        "countryCodeLabel": "Prefisso paese",
+        "phoneLabel": "Numero di telefono del contatto"
+      },
+      "buttons": {
+        "addFromContacts": "Aggiungi dalla lista contatti",
+        "add": "Aggiungi"
+      },
+      "toast": {
+        "success": "Membro del team aggiunto con successo!"
+      },
+      "errors": {
+        "addFailed": "Aggiunta membro del team non riuscita"
+      },
+      "error": {
+        "nameRequired": "Il nome del contatto è obbligatorio",
+        "phoneRequired": "Il numero di telefono è obbligatorio",
+        "phoneInvalid": "Inserisci un numero di telefono valido",
+        "notAuthenticated": "Utente non autenticato.",
+        "businessNotFound": "Azienda non trovata.",
+        "duplicate": "Un membro del team con questo numero esiste già."
+      }
+    },
+    "categorySuppliers": {
+      "defaultCategory": "Categoria",
+      "error": {
+        "businessDataNotFound": "Dati aziendali non trovati",
+        "loadFailed": "Caricamento fornitori non riuscito",
+        "invalidCategory": "Categoria specificata non valida."
+      },
+      "buttons": {
+        "retry": "Riprova",
+        "addSupplier": "Aggiungi fornitore",
+        "addNewSupplier": "Aggiungi nuovo fornitore"
+      },
+      "emptyState": {
+        "alt": "Nessun fornitore",
+        "title": "Nessun fornitore ancora!",
+        "description": "Non hai ancora aggiunto fornitori alla tua lista. Connettiti con i fornitori per iniziare a gestire gli ordini in modo efficiente."
+      },
+      "empty": {
+        "imgAlt": "Nessun fornitore trovato",
+        "title": "Ancora nessun fornitore qui",
+        "description": "Non appena un fornitore si unirà a questa categoria, apparirà qui."
+      },
+      "searchPlaceholder": "Cerca fornitori...",
+      "supplierDescription": "Fornitore di {{categoryName}}",
+      "cutoffTime": "Limite alle {{time}}",
+      "search": {
+        "placeholder": "Cerca in {{category}}...",
+        "noResults": "Nessun fornitore trovato per \"{{query}}\" in {{category}}."
+      }
+    },
+    "chatSettings": {
+      "title": "Impostazioni chat",
+      "viewSupplierProfile": "Visualizza profilo fornitore",
+      "supplierDisplayName": "Nome visualizzato fornitore",
+      "customerAccountNumber": "Numero account cliente",
+      "restaurantTeam": "Membri del team {{teamName}}",
+      "addTeamMember": "Aggiungi membro del team",
+      "supplierTeam": "Membri del team {{supplierName}}",
+      "roles": {
+        "yourRole": "",
+        "staff": "Personale",
+        "salesRep": "Agente di vendita"
+      }
+    },
+    "supplierChat": {
+      "orderSent": "Il tuo ordine è stato inviato al fornitore ed è in attesa di conferma.",
+      "detailedOrderConfirmed": "L'ordine #{{orderId}} è stato confermato.",
+      "detailedOrderRejected": "L'ordine #{{orderId}} è stato rifiutato.",
+      "you": "Tu",
+      "attachment": "allegato",
+      "today": "Oggi",
+      "unnamedProduct": "Prodotto senza nome",
+      "noNotes": "Nessuna nota fornita.",
+      "whatsAppInfo": "Questo fornitore riceve messaggi e ordini tramite WhatsApp",
+      "recentOrders": "Ordini recenti",
+      "order": "Ordine",
+      "delivery": "Consegna",
+      "itemSummary": "{{count}} articolo",
+      "itemSummary_plural": "{{count}} articoli",
+      "typeMessagePlaceholder": "Scrivi messaggio..",
+      "error": {
+        "invalidSupplierId": "ID fornitore non valido",
+        "invalidIdFormat": "Formato ID fornitore non valido",
+        "businessDataNotFound": "Dati aziendali non trovati",
+        "supplierNotFound": "Fornitore non trovato",
+        "fetchNewOrderFailed": "Errore nel recupero nuovo ordine:",
+        "fetchOrdersFailed": "Errore nel recupero ordini recenti:",
+        "fetchDataFailed": "Errore nel recupero dati:",
+        "loadChatFailed": "Errore nel caricamento dati chat",
+        "notAuthenticated": "Non autenticato",
+        "sendMessageFailed": "Errore nell'invio messaggio:",
+        "sendMessageFailedUser": "Invio messaggio non riuscito. Riprova.",
+        "updateStatusFailed": "Errore nell'aggiornamento stato ordine:",
+        "updateStatusFailedUser": "Aggiornamento stato ordine non riuscito. Riprova."
+      },
+      "buttons": {
+        "goBack": "Torna indietro",
+        "confirm": "Conferma",
+        "reject": "Rifiuta",
+        "markDelivered": "Segna come consegnato",
+        "viewAllOrders": "Vedi tutti gli ordini",
+        "startNewOrder": "Inizia nuovo ordine"
+      },
+      "roles": {
+        "salesRep": "Agente di vendita",
+        "staff": "Personale"
+      },
+      "systemMessages": {
+        "newOrder": "Nuovo ordine #{{orderId}} ricevuto da {{businessName}}",
+        "statusChange": "Stato ordine #{{orderId}} cambiato da {{oldStatus}} a {{newStatus}}",
+        "statusUpdate": "Stato ordine #{{orderId}} aggiornato a {{status}}"
+      },
+      "orderStatuses": {
+        "pending": "In attesa",
+        "confirmed": "Confermato",
+        "delivered": "Consegnato",
+        "canceled": "Annullato"
+      }
+    },
+    "supplierOrderHistory": {
+      "title": "Storico ordini",
+      "titleWithSupplier": "Ordini di {{supplierName}}",
+      "searchPlaceholder": "Cerca ordini...",
+      "newOrderNotification": "È stato ricevuto un nuovo ordine! Aggiornamento...",
+      "orderCount": "{{count}} ordine",
+      "orderCount_plural": "{{count}} ordini",
+      "orderNumber": "Ordine #{{number}}",
+      "deliverBy": "Consegna entro {{date}} {{time}}",
+      "moreItems": "+{{count}} altri articoli",
+      "itemCount": "{{count}} articolo",
+      "itemCount_plural": "{{count}} articoli",
+      "viewDetails": "Vedi dettagli",
+      "customerRole": "Cliente",
+      "noNotes": "Nessuna nota fornita.",
+      "error": {
+        "noSupplierSelected": "Nessun fornitore selezionato",
+        "fetchFailed": "Errore nel recupero ordini:",
+        "loadFailed": "Caricamento ordini non riuscito. Riprova.",
+        "subscriptionFailed": "Errore nella configurazione dell'abbonamento in tempo reale:"
+      },
+      "statuses": {
+        "all": "Tutti",
+        "confirmed": "Confermati",
+        "pending": "In attesa",
+        "delivered": "Consegnati",
+        "canceled": "Annullati"
+      },
+      "timeFilters": {
+        "all": "Tutti gli ordini",
+        "today": "Oggi",
+        "this_week": "Questa settimana",
+        "this_month": "Questo mese",
+        "custom": "Intervallo personalizzato",
+        "customRangeSet": "Personalizzato: {{startDate}} - {{endDate}}"
+      },
+      "emptyState": {
+        "title": "Nessun ordine trovato",
+        "description": "Nessun ordine corrisponde ai filtri selezionati."
+      },
+      "datePicker": {
+        "title": "Seleziona intervallo di date personalizzato",
+        "startDate": "Data inizio",
+        "endDate": "Data fine",
+        "cancel": "Annulla",
+        "apply": "Applica"
+      }
+    },
+    "suppliersCategory": {
+      "title": "Fornitori",
+      "searchPlaceholder": "Cerca categoria...",
+      "appliedFilters": "Filtri applicati:",
+      "tabs": {
+        "suppliers": "Fornitori",
+        "chat": "Chat",
+        "market": "Mercato"
+      }
+    },
+    "suppliersChat": {
+      "title": "Chat fornitori",
+      "addSupplier": "+ Aggiungi fornitore",
+      "searchPlaceholder": "Cerca..",
+      "noMessagesYet": "Ancora nessun messaggio",
+      "noConversation": "Ancora nessuna conversazione",
+      "addASupplier": "Aggiungi un fornitore",
+      "error": {
+        "businessDataNotFound": "Dati aziendali non trovati",
+        "fetchFailed": "Errore nel recupero fornitori:"
+      },
+      "tabs": {
+        "suppliers": "Fornitori",
+        "chat": "Chat"
+      }
+    },
+    "whatsAppTemplates": {
+      "title": "Modelli WhatsApp",
+      "saveButton": "Salva modifiche",
+      "integrationTitle": "Integrazione WhatsApp",
+      "integrationDescription": "Personalizza come vengono inviati ordini e messaggi a {{supplierName}} tramite WhatsApp.",
+      "orderTemplate": {
+        "label": "Modello ordine",
+        "description": "Personalizza il modello usato per inviare ordini a questo fornitore.",
+        "placeholder": "Inserisci il modello ordine..."
+      },
+      "variables": {
+        "title": "Variabili disponibili",
+        "businessName": "Nome della tua azienda",
+        "deliveryDate": "Data di consegna richiesta",
+        "deliveryTime": "Orario di consegna richiesto",
+        "items": "Elenco articoli ordinati",
+        "subtotal": "Subtotale ordine",
+        "vat": "Importo IVA",
+        "total": "Totale ordine",
+        "note": "Nota ordine (se fornita)"
+      },
+      "language": {
+        "label": "Lingua preferita"
+      },
+      "languages": {
+        "en": "Inglese",
+        "ar": "Arabo",
+        "fr": "Francese",
+        "es": "Spagnolo"
+      },
+      "autoSend": {
+        "label": "Invia automaticamente gli ordini via WhatsApp",
+        "description": "Invia automaticamente gli ordini a questo fornitore tramite WhatsApp"
+      },
+      "interactiveButtons": {
+        "label": "Usa pulsanti interattivi",
+        "description": "Invia ordini con pulsanti interattivi per Conferma, Rifiuta e Consegnato"
+      },
+      "error": {
+        "businessDataNotFound": "Dati aziendali non trovati",
+        "fetchFailed": "Errore nel recupero dati:",
+        "saveFailed": "Errore nel salvataggio preferenze:"
+      }
+    },
+    "contactUs": {
+      "header": "Fai una domanda",
+      "title": "Inviaci la tua domanda!",
+      "description": "Se non hai trovato risposta alla tua domanda nel centro assistenza e nelle FAQ, compila il modulo sottostante per contattarci.",
+      "form": {
+        "topic": {
+          "label": "Seleziona un argomento",
+          "placeholder": "Seleziona un argomento",
+          "options": {
+            "managingStock": "Gestione area di stoccaggio",
+            "ordersAndDeliveries": "Ordini e consegne",
+            "supplierManagement": "Gestione fornitori",
+            "teamAndRoles": "Team e ruoli",
+            "accountAndBilling": "Account e fatturazione",
+            "technicalIssues": "Problemi tecnici",
+            "other": "Altro"
+          }
+        },
+        "message": {
+          "label": "Messaggio",
+          "placeholder": "Scrivi qui la tua domanda.."
+        },
+        "submitButton": "Invia"
+      }
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "searchPlaceholder": "Cerca",
+      "search": {
+        "placeholder": "Cerca domande..."
+      },
+      "categories": {
+        "all": "Tutte",
+        "ordering": "Ordinazione",
+        "stockCount": "Conteggio stock",
+        "wastages": "Sprechi",
+        "account": "Account",
+        "customers": "Clienti",
+        "orders": "Ordini",
+        "products": "Prodotti",
+        "pricing": "Prezzi",
+        "general": "Generale"
+      },
+      "questions": {
+        "q1": "Come creo un account su Roko?",
+        "q2": "Come aggiungo un nuovo fornitore?",
+        "q3": "Come monitoro lo stato del mio ordine?",
+        "q4": "Che tipo di aziende possono usare Roko?",
+        "q5": "Posso registrare gli sprechi nel mio inventario?",
+        "q6": "Come cambio il mio piano di abbonamento?",
+        "q7": "Come reimposto la mia password?",
+        "q8": "Come configuro gli avvisi di stock basso?"
+      },
+      "answers": {
+        "a1": "Per creare un account, scarica l'app Roko dall'App Store o da Google Play e segui il processo di onboarding per registrare la tua attività come fornitore o ristorante.",
+        "a2": "Vai alla sezione Fornitori, clicca su 'Aggiungi nuovo fornitore' e compila le informazioni richieste.",
+        "a3": "Vai alla sezione Ordini nella tua dashboard per vedere tutti i tuoi ordini. Ogni ordine mostrerà lo stato corrente, l'orario di consegna e altri dettagli.",
+        "a4": "Roko è progettato sia per ristoranti che per fornitori nel settore della ristorazione.",
+        "a5": "Sì, puoi registrare gli sprechi tramite la sezione Gestione inventario. Seleziona gli articoli sprecati, specifica la quantità e il motivo.",
+        "a6": "Vai su Impostazioni > Fatturazione e abbonamento per visualizzare e modificare il tuo piano attuale.",
+        "a7": "Clicca sul link 'Password dimenticata' nella schermata di accesso. Inserisci il tuo indirizzo email e ti invieremo le istruzioni.",
+        "a8": "Nella sezione Gestione inventario puoi impostare livelli soglia minimi per ogni articolo. Quando lo stock scende sotto questi livelli, riceverai notifiche automatiche."
+      },
+      "empty": "Nessuna domanda trovata. Prova una ricerca o categoria diversa.",
+      "items": {
+        "1": {
+          "question": "Come creo un account su Roko?",
+          "answer": "Per creare un account, scarica l'app Roko dall'App Store o da Google Play e segui il processo di onboarding per registrare la tua attività come fornitore."
+        },
+        "2": {
+          "question": "Come aggiungo un nuovo cliente?",
+          "answer": "Vai alla sezione clienti e clicca sul pulsante \"Aggiungi nuovo cliente\". Compila le informazioni richieste per connetterti con nuovi ristoranti."
+        },
+        "3": {
+          "question": "Come monitoro lo stato del mio ordine?",
+          "answer": "Puoi monitorare lo stato degli ordini in tempo reale tramite la sezione Ordini della tua dashboard."
+        },
+        "4": {
+          "question": "Che tipo di aziende possono usare Roko?",
+          "answer": "Roko è progettato per fornitori alimentari, grossisti e produttori che vogliono connettersi con ristoranti, caffè e altre attività di ristorazione."
+        },
+        "5": {
+          "question": "Come gestisco il mio catalogo prodotti?",
+          "answer": "Nella sezione \"Il mio catalogo\" puoi aggiungere nuovi prodotti, impostare prezzi e organizzarli in categorie."
+        },
+        "6": {
+          "question": "Posso impostare prezzi diversi per clienti diversi?",
+          "answer": "Sì, Roko ti permette di creare listini prezzi personalizzati per clienti o gruppi di clienti specifici."
+        }
+      }
+    },
+    "helpAndSupport": {
+      "title": "Assistenza",
+      "greeting": "Ciao, come possiamo aiutarti?",
+      "searchPlaceholder": "Cerca",
+      "topCategories": "Categorie principali",
+      "viewAll": "Vedi tutto",
+      "popularFAQs": "FAQ popolari",
+      "hero": {
+        "subtitle": "Centro assistenza",
+        "heading": "Ciao, come possiamo aiutarti?"
+      },
+      "search": {
+        "placeholder": "Cerca"
+      },
+      "topCategoriesSection": {
+        "title": "Categorie principali",
+        "viewAll": "Vedi tutto"
+      },
+      "popularFaqs": {
+        "title": "FAQ popolari",
+        "viewAll": "Vedi tutto"
+      },
+      "categories": {
+        "orders": {
+          "title": "Ordini e fornitori",
+          "description": "Monitora ordini, gestisci fornitori e gestisci le consegne"
+        },
+        "inventory": {
+          "title": "Gestione inventario",
+          "description": "Conteggi stock, aree di stoccaggio e registrazione sprechi"
+        },
+        "marketplace": {
+          "title": "Funzionalità marketplace",
+          "description": "Sfoglia prodotti, effettua ordini e gestisci il carrello"
+        },
+        "team": {
+          "title": "Gestione team e ruoli",
+          "description": "Aggiungi membri del team e gestisci le autorizzazioni"
+        },
+        "gettingStarted": "Per iniziare",
+        "payments": "Pagamenti e fatturazione"
+      }
+    },
+    "helpCenterTopics": {
+      "allTopics": "Tutti gli argomenti",
+      "searchPlaceholder": "Cerca argomenti",
+      "topics": {
+        "addingSuppliers": "Aggiunta di nuovi fornitori",
+        "rolesAndPermissions": "Comprensione di ruoli e autorizzazioni",
+        "trackOrders": "Come monitorare i tuoi ordini",
+        "setupInventory": "Come configurare l'inventario",
+        "supplierDeals": "Visualizzazione offerte e promozioni fornitori",
+        "managingStorage": "Gestione delle aree di stoccaggio",
+        "addingTeamMembers": "Aggiunta di membri del team",
+        "placingMarketplaceOrders": "Effettuare ordini tramite il marketplace",
+        "loggingWastage": "Registrazione degli sprechi",
+        "lowStockAlerts": "Configurazione avvisi stock basso",
+        "managingCommunications": "Gestione comunicazioni con i fornitori"
+      }
+    },
+    "topicDetail": {
+      "notFound": {
+        "title": "Argomento non trovato",
+        "content": "L'argomento richiesto non è stato trovato."
+      },
+      "relatedTopics": "Argomenti correlati",
+      "stillNeedHelp": {
+        "title": "Hai ancora bisogno di aiuto?",
+        "description": "Se non hai trovato quello che cercavi, il nostro team di supporto è pronto ad aiutarti.",
+        "button": "Contatta il supporto"
+      },
+      "topics": {
+        "1": {
+          "content": {
+            "intro": "Aggiungere nuovi fornitori al tuo account SupplyChef è un processo semplice. Segui questi passaggi per espandere la tua rete di fornitori:",
+            "sections": [
+              {
+                "title": "Passaggio 1: Vai a Fornitori",
+                "text": "Dalla dashboard, tocca la scheda 'Fornitori' nella barra di navigazione inferiore."
+              },
+              {
+                "title": "Passaggio 2: Aggiungi nuovo fornitore",
+                "text": "Tocca il pulsante '+' in basso a destra o il pulsante 'Aggiungi nuovo fornitore' in alto."
+              },
+              {
+                "title": "Passaggio 3: Inserisci i dettagli del fornitore",
+                "text": "Compila le informazioni richieste:",
+                "list": [
+                  "Nome azienda fornitore",
+                  "Categoria fornitore (es. Pesce, Prodotti freschi, Panetteria)",
+                  "Indica se sei già un cliente",
+                  "Numero cliente (se applicabile)",
+                  "Chi riceve i tuoi ordini (agente, ufficio ordini o entrambi)"
+                ]
+              },
+              {
+                "title": "Passaggio 4: Aggiungi informazioni di contatto",
+                "text": "Inserisci nome, numero di telefono e metodo di contatto preferito dell'agente (email, telefono, SMS o WhatsApp)."
+              },
+              {
+                "title": "Passaggio 5: Condividi guida ordini (Opzionale)",
+                "text": "Puoi scegliere di:",
+                "list": [
+                  "Inviare un file digitale (PDF, Excel, CSV)",
+                  "Caricare una foto di una guida ordini stampata",
+                  "Inserire i dettagli manualmente in seguito"
+                ]
+              },
+              {
+                "title": "Passaggio 6: Finalizza",
+                "text": "Tocca 'Aggiungi fornitore' per completare il processo. Il tuo nuovo fornitore apparirà ora nell'elenco fornitori."
+              }
+            ]
+          }
+        },
+        "3": {
+          "content": {
+            "intro": "Monitorare i tuoi ordini in SupplyChef ti aiuta a gestire al meglio l'inventario. Ecco come monitorare efficacemente gli ordini:",
+            "sections": [
+              {
+                "title": "Visualizzare tutti gli ordini",
+                "text": "Vai alla scheda 'Ordini' nella barra di navigazione inferiore per vedere tutti i tuoi ordini."
+              },
+              {
+                "title": "Tipi di stato ordine",
+                "text": "Ogni ordine mostrerà uno dei seguenti stati:",
+                "list": [
+                  "Confermato - Il fornitore ha accettato il tuo ordine",
+                  "In attesa - L'ordine è stato inviato ma non ancora confermato",
+                  "Annullato - L'ordine è stato annullato",
+                  "Consegnato - L'ordine è stato consegnato"
+                ]
+              },
+              {
+                "title": "Dettagli ordine",
+                "text": "Tocca qualsiasi ordine per visualizzarne i dettagli, tra cui:",
+                "list": [
+                  "Numero e data ordine",
+                  "Informazioni fornitore",
+                  "Articoli ordinati con quantità e prezzi",
+                  "Informazioni sulla consegna",
+                  "Note ordine"
+                ]
+              },
+              {
+                "title": "Filtrare gli ordini",
+                "text": "Usa l'icona filtro nella barra di ricerca per filtrare per:",
+                "list": [
+                  "Intervallo di date",
+                  "Fornitore",
+                  "Stato",
+                  "Valore ordine"
+                ]
+              },
+              {
+                "title": "Storico ordini nella chat fornitore",
+                "text": "Puoi visualizzare lo storico ordini per un fornitore specifico:",
+                "orderedList": [
+                  "Aprire la chat del fornitore",
+                  "Toccare l'icona orologio nella barra di navigazione superiore",
+                  "Visualizzare tutti gli ordini effettuati con quel fornitore"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "addWaste": {
+      "productImage": "Immagine prodotto",
+      "uploadImage": "Carica immagine qui",
+      "browse": "Sfoglia",
+      "productName": "Nome prodotto",
+      "searchPlaceholder": "Cerca un prodotto",
+      "loading": "Caricamento...",
+      "available": "Disponibile: {{quantity}} {{unit}}",
+      "noProductsFound": "Nessun prodotto trovato",
+      "typeToSearch": "Digita per cercare prodotti",
+      "wasteReason": "Motivo dello spreco",
+      "dateOfWaste": "Data dello spreco",
+      "productQuantity": "Quantità prodotto",
+      "enterQuantity": "Inserisci quantità",
+      "pricePerUnit": "Prezzo per unità",
+      "totalValue": "Valore totale",
+      "category": "Categoria",
+      "comment": "Commento (Opzionale)",
+      "commentPlaceholder": "Scrivi il tuo commento..",
+      "cancel": "Annulla",
+      "save": "Salva",
+      "saving": "Salvataggio...",
+      "reasons": {
+        "spoiled": "Deteriorato",
+        "expired": "Scaduto"
+      },
+      "errors": {
+        "loadUnitsFailed": "Caricamento unità non riuscito.",
+        "businessDataNotFound": "Dati aziendali non trovati",
+        "searchFailed": "Ricerca prodotti non riuscita.",
+        "negativeQuantity": "La quantità di spreco non può essere negativa.",
+        "invalidQuantity": "Quantità inserita non valida.",
+        "invalidPrice": "Il prezzo per unità non può essere negativo o non valido.",
+        "selectProduct": "Seleziona un prodotto dall'inventario.",
+        "enterQuantity": "Inserisci una quantità di spreco valida maggiore di 0.",
+        "invalidTotal": "Valore totale calcolato non valido. Controlla quantità e prezzo.",
+        "saveFailed": "Salvataggio record spreco non riuscito. Riprova."
+      }
+    },
+    "upcomingOrders": {
+      "title": "Monitoraggio ordini",
+      "searchPlaceholder": "Cerca..",
+      "itemCount": "{{count}} articolo",
+      "itemCount_plural": "{{count}} articoli",
+      "error": {
+        "loadFailed": "Caricamento ordini non riuscito. Riprova."
+      },
+      "buttons": {
+        "newOrder": "Nuovo ordine",
+        "retry": "Riprova"
+      },
+      "tabs": {
+        "upcoming": "In arrivo",
+        "past": "Passati"
+      },
+      "status": {
+        "confirmed": "Confermato",
+        "pending": "In attesa",
+        "canceled": "Annullato"
+      },
+      "emptyState": {
+        "title": "Nessun ordine in arrivo trovato."
+      }
+    },
+    "addStockCount": {
+      "uploadImageHere": "Carica immagine qui",
+      "browseButton": "Sfoglia",
+      "productNameLabel": "Nome prodotto",
+      "searchProductPlaceholder": "Cerca un prodotto",
+      "typeToSearchPlaceholder": "Digita per cercare prodotti...",
+      "searchLoading": "Caricamento...",
+      "noProductsFound": "Nessun prodotto trovato",
+      "typeAtLeastTwoChars": "Digita almeno 2 caratteri per cercare prodotti",
+      "createNewProductButton": "Crea nuovo prodotto: {{searchTerm}}",
+      "inventoryLabel": "Inventario",
+      "catalogLabel": "Catalogo",
+      "availableLabel": "{{quantity}} {{unit}} disponibili",
+      "storageAreaLabel": "Area di stoccaggio",
+      "selectStoragePlaceholder": "Seleziona stoccaggio",
+      "productCategoryLabel": "Categoria prodotto",
+      "selectCategoryPlaceholder": "Seleziona categoria",
+      "productQuantityLabel": "Quantità prodotto",
+      "enterQuantityPlaceholder": "Inserisci quantità",
+      "pricePerUnitLabel": "Prezzo per unità",
+      "totalValueLabel": "Valore totale",
+      "productBarcodeLabel": "Codice a barre prodotto",
+      "scanOrEnterBarcodePlaceholder": "Scansiona o inserisci il codice a barre",
+      "notificationsDescription": "Attiva le notifiche per ricevere avvisi su stock basso, scorte eccessive e scadenza prodotti",
+      "parLevelLabel": "Livello di pareggio",
+      "enterParLevelPlaceholder": "Inserisci livello di pareggio",
+      "minimumLevelLabel": "Livello minimo",
+      "enterMinimumLevelPlaceholder": "Inserisci livello minimo",
+      "expiryDateLabel": "Data di scadenza (Opzionale)",
+      "cancelButton": "Annulla",
+      "saveButton": "Salva",
+      "productNameRequiredError": "Il nome del prodotto è obbligatorio",
+      "storageAreaRequiredError": "L'area di stoccaggio è obbligatoria",
+      "fetchInitialDataError": "Caricamento dati iniziali non riuscito. Riprova.",
+      "searchProductsError": "Errore nella ricerca prodotti.",
+      "saveStockCountError": "Salvataggio conteggio stock non riuscito. Riprova.",
+      "userNotAuthenticatedError": "Salvataggio non riuscito: utente non autenticato.",
+      "stockCountSavedSuccess": "Conteggio stock salvato con successo!",
+      "editTitle": "Modifica articolo",
+      "editModeLabel": "Modifica: {{name}}"
+    },
+    "lowStock": {
+      "title": "Stock basso",
+      "addStock": "Aggiungi stock",
+      "item": "Articolo",
+      "endDate": "Data fine",
+      "quantity": "Quantità",
+      "totalValue": "Valore totale",
+      "totalQuantity": "Quantità totale",
+      "itemCount": "{{count}} articolo",
+      "itemCount_plural": "{{count}} articoli"
+    },
+    "notifications": {
+      "title": "Notifiche",
+      "loading": "Caricamento notifiche...",
+      "error": "Errore: {{message}}",
+      "filters": {
+        "all": "Tutte",
+        "deals": "Offerte",
+        "alerts": "Avvisi",
+        "orders": "Ordini",
+        "others": "Altro"
+      },
+      "emptyState": {
+        "title": "Non hai notifiche",
+        "description": "Gli aggiornamenti su ordini e inventario appariranno qui."
+      },
+      "titles": {
+        "critical_stock": "Avviso stock critico",
+        "overstock": "Avviso scorte eccessive",
+        "low_stock": "Avviso stock basso",
+        "expiring_soon": "In scadenza",
+        "order_created": "Ordine creato",
+        "order_confirmed": "Ordine confermato",
+        "order_delivered": "Ordine consegnato",
+        "order_canceled": "Ordine annullato"
+      },
+      "messages": {
+        "critical_stock": "Lo stock di {{itemName}} è criticamente basso. Attuale: {{currentStock}} {{unit}}, Min: {{minLevel}}.",
+        "overstock": "Hai scorte eccessive di {{itemName}}. Attuale: {{currentStock}} {{unit}}, Livello: {{parLevel}}.",
+        "low_stock": "{{itemName}} è sotto il livello di pareggio. Attuale: {{currentStock}} {{unit}}, Livello: {{parLevel}}.",
+        "order_created": "Il tuo ordine {{orderNumber}} è stato inviato al fornitore {{supplierName}}.",
+        "order_confirmed": "Il tuo ordine {{orderNumber}} è stato confermato.",
+        "order_delivered": "Il tuo ordine {{orderNumber}} è stato consegnato.",
+        "order_canceled": "Il tuo ordine {{orderNumber}} è stato annullato.",
+        "expiring_soon": "{{itemName}} scadrà tra {{daysUntilExpiry}} giorni.",
+        "expiring_soon_today": "{{itemName}} scade oggi."
+      }
+    },
+    "supportChat": {
+      "title": "Supporto SupplyChef",
+      "replyTime": "Risponde solitamente entro un'ora",
+      "initialMessage": "Ciao! Come posso aiutarti oggi?",
+      "supportResponse": "Ti aiuterò subito. Dammi un momento per verificare i dettagli.",
+      "typeMessagePlaceholder": "Scrivi messaggio..",
+      "topics": {
+        "cannotOrder": "Non riesco a effettuare un ordine",
+        "helpWithSupplier": "Ho bisogno di aiuto con un fornitore",
+        "trackInventory": "Come posso monitorare il mio inventario?",
+        "scanInvoice": "Voglio scansionare e inviare una fattura"
+      }
+    },
+    "waste": {
+      "title": "Sprechi",
+      "logWaste": "Registra spreco",
+      "wasteSpend": "Spesa per sprechi",
+      "item": "Articolo",
+      "quantity": "Quantità",
+      "value": "Valore",
+      "totalValue": "Valore totale",
+      "totalQuantity": "Quantità totale",
+      "itemCount": "{{count}} articolo",
+      "itemCount_plural": "{{count}} articoli",
+      "timeRanges": {
+        "weekly": "Settimanale",
+        "monthly": "Mensile",
+        "yearly": "Annuale"
+      }
+    },
+    "addStorage": {
+      "title": "Aggiungi area di stoccaggio",
+      "selectedStorageAlt": "Stoccaggio selezionato",
+      "uploadImage": "Carica immagine qui",
+      "nameLabel": "Nome area di stoccaggio",
+      "namePlaceholder": "Inserisci il nome dell'area di stoccaggio",
+      "commentLabel": "Commento (Opzionale)",
+      "commentPlaceholder": "Scrivi il tuo commento..",
+      "addItemsButton": "Aggiungi articoli a quest'area",
+      "cancelButton": "Annulla",
+      "saveButton": "Salva",
+      "success": "Area di stoccaggio creata con successo!",
+      "errors": {
+        "nameRequired": "Il nome dell'area di stoccaggio è obbligatorio",
+        "businessRequired": "Contesto aziendale non disponibile.",
+        "nameExists": "Un'area di stoccaggio con questo nome esiste già. Usa un nome diverso.",
+        "creationFailed": "Creazione area di stoccaggio non riuscita: {{message}}.",
+        "unknownError": "Errore sconosciuto",
+        "unexpected": "Si è verificato un errore imprevisto. Riprova."
+      }
+    },
+    "inventoryStock": {
+      "title": "Aree di stoccaggio",
+      "createNewStorage": "Crea nuova zona di stoccaggio",
+      "loading": "Caricamento aree di stoccaggio...",
+      "noStorageAreas": "Ancora nessuna zona di stoccaggio",
+      "noStorageHint": "Crea la tua prima zona di stoccaggio",
+      "itemCount": "{{count}} articolo",
+      "itemCount_plural": "{{count}} articoli",
+      "tabs": {
+        "stockCount": "Conteggio stock",
+        "wasteLogging": "Registrazione sprechi"
+      },
+      "preferences": {
+        "edit": "Modifica",
+        "export": "Esporta",
+        "delete": "Elimina"
+      },
+      "errors": {
+        "fetchFailed": "Caricamento aree di stoccaggio non riuscito.",
+        "checkContentsFailed": "Si è verificato un errore durante la verifica dei contenuti. Riprova.",
+        "notEmpty": "Impossibile eliminare — la zona contiene articoli.",
+        "deleteFailed": "Eliminazione zona di stoccaggio non riuscita.",
+        "unexpected": "Qualcosa è andato storto."
+      },
+      "bottomSheet": {
+        "zoneOptions": "Opzioni zona"
+      },
+      "stats": {
+        "zones": "Zone",
+        "articles": "Articoli",
+        "value": "Valore"
+      },
+      "myZones": "Le mie zone ({{count}})",
+      "search": {
+        "placeholder": "Cerca una zona..."
+      },
+      "panel": {
+        "newZone": "Nuova zona",
+        "addItem": "Aggiungi un articolo"
+      }
+    },
+    "stockHistory": {
+      "title": "Storico stock",
+      "loading": "Caricamento storico stock...",
+      "noHistory": "Nessuno storico stock trovato.",
+      "countedBy": "Contato da {{name}}",
+      "today": "Oggi",
+      "yesterday": "Ieri",
+      "unknownItem": "Articolo sconosciuto",
+      "unknownUser": "Utente sconosciuto",
+      "errors": {
+        "loadFailed": "Caricamento dati articolo necessari non riuscito.",
+        "serviceUnavailable": "Servizio storico stock non disponibile.",
+        "loadHistoryFailed": "Caricamento storico stock non riuscito."
+      },
+      "filter": { "added": "Aggiunto", "removed": "Rimosso" }
+
+    },
+    "storageAreaCategories": {
+      "storageArea": "Area di stoccaggio",
+      "uncategorized": "Non categorizzato",
+      "allFilter": "Tutti",
+      "countedItems": "Articoli contati {{count}}/{{total}}",
+      "noItemsInCategory": "Nessun articolo trovato in questa categoria.",
+      "noItemsInStorage": "Nessun articolo di inventario trovato per questa area di stoccaggio.",
+      "submitting": "Invio in corso...",
+      "submitCounts": "Invia conteggi",
+      "loading": "Caricamento articoli inventario...",
+      "errors": {
+        "loadFailed": "Caricamento dati inventario non riuscito.",
+        "deleteFailed": "Eliminazione articolo non riuscita.",
+        "updateFailedNoBusiness": "Aggiornamento quantità non riuscito: dati aziendali non trovati.",
+        "updateFailedNoStorage": "Aggiornamento quantità non riuscito: area di stoccaggio non specificata.",
+        "updateFailedItemNotFound": "Aggiornamento quantità non riuscito: articolo non trovato nell'elenco corrente.",
+        "updateFailedItemInconsistency": "Aggiornamento quantità non riuscito: incoerenza dati articolo.",
+        "updateFailedInvalidItem": "Aggiornamento quantità non riuscito: dati articolo non validi.",
+        "updateFailedInvalidQuantity": "Aggiornamento quantità non riuscito: quantità memorizzata non valida.",
+        "updateFailedInvalidChange": "Aggiornamento quantità non riuscito: valore di modifica non valido.",
+        "negativeQuantity": "La quantità non può essere negativa.",
+        "updateFailedNotAuthenticated": "Aggiornamento quantità non riuscito: utente non autenticato.",
+        "submitFailedNotAuthenticated": "Utente non autenticato. Impossibile inviare.",
+        "submitFailedNoBusiness": "Dati aziendali non trovati. Impossibile inviare.",
+        "submitFailedNoStorage": "ID area di stoccaggio non trovato. Impossibile inviare.",
+        "notActiveMember": "Non sei un membro attivo di questa azienda. Impossibile inviare i conteggi stock.",
+        "submitFailedForItem": "Invio modifiche per {{name}} non riuscito."
+      }
+    },
+    "transactionHistory": {
+      "title": "Storico transazioni",
+      "itemTitle": "Transazioni articolo",
+      "searchPlaceholder": "Cerca transazioni...",
+      "dateRange": "Intervallo di date",
+      "noTransactions": "Nessuna transazione trovata.",
+      "transactionId": "ID transazione",
+      "unknownItem": "Articolo sconosciuto",
+      "units": "unità",
+      "recordedBy": "Registrato da: {{name}}",
+      "loadMore": "Carica altro",
+      "filters": {
+        "allTypes": "Tutti i tipi",
+        "deliveries": "Consegne",
+        "waste": "Sprechi",
+        "stockCounts": "Conteggi stock",
+        "externalSync": "Sincronizzazione esterna"
+      },
+      "sourceTypes": {
+        "delivery": "Consegna ordine",
+        "waste": "Registrazione spreco",
+        "stock_count": "Conteggio stock",
+        "external_sync": "Sincronizzazione esterna"
+      },
+      "csvHeaders": {
+        "date": "Data",
+        "item": "Articolo",
+        "quantityChange": "Variazione quantità",
+        "sourceType": "Tipo fonte",
+        "notes": "Note",
+        "createdBy": "Creato da"
+      },
+      "errors": {
+        "loadFailed": "Caricamento storico transazioni non riuscito. Riprova."
+      }
+    },
+    "wasteLogging": {
+      "title": "Registrazione sprechi",
+      "inventory": "Inventario",
+      "stockCount": "Conteggio stock",
+      "searchPlaceholder": "Cerca articoli sprecati...",
+      "export": "Esporta registrazione sprechi",
+      "noItems": "Nessun articolo sprecato trovato.",
+      "logNewWaste": "Registra nuovo spreco",
+      "loggedBy": "Registrato da {{name}}",
+      "totalQuantity": "Quantità totale",
+      "totalValue": "Valore totale",
+      "totalQuantityValue": "{{count}} articoli",
+      "goBack": "Torna indietro",
+      "confirmDelete": "Sei sicuro di voler eliminare questo registro sprechi?",
+      "unknownItem": "Articolo sconosciuto",
+      "unit": "unità",
+      "system": "Sistema",
+      "itemCount": "{{count}} articolo",
+      "itemCount_plural": "{{count}} articoli",
+      "categories": {
+        "expired": "Scaduto",
+        "spoilage": "Deterioramento"
+      },
+      "errors": {
+        "loadFailed": "Caricamento dati sprechi non riuscito. Riprova.",
+        "deleteFailed": "Eliminazione articolo sprecato non riuscita. Riprova."
+      }
+    },
+    "addBusiness": {
+      "title": "Aggiungi nuova attività",
+      "businessNameLabel": "Nome attività",
+      "businessNamePlaceholder": "Inserisci il nome dell'attività",
+      "deliveryAddressLabel": "Indirizzo di consegna",
+      "deliveryAddressPlaceholder": "Inserisci l'indirizzo di consegna",
+      "stockLocationTitle": "Imposta dove gestirai il tuo inventario",
+      "stockAtBusinessLabel": "Scorte nella mia attività",
+      "stockAtBusinessDescription": "Gestisci l'inventario direttamente nella sede della tua attività.",
+      "stockAtWarehouseLabel": "Scorte nel mio magazzino",
+      "stockAtWarehouseDescription": "Gestisci l'inventario nella sede del magazzino.",
+      "addButton": "Aggiungi",
+      "errors": {
+        "creationFailed": "Creazione attività non riuscita"
+      }
+    },
+    "businessInfo": {
+      "loading": "Caricamento informazioni aziendali...",
+      "logoAlt": "Logo aziendale",
+      "businessNameLabel": "Nome attività",
+      "businessNamePlaceholder": "Cibo e Bevande",
+      "deliveryAddressLabel": "Indirizzo di consegna",
+      "deliveryAddressPlaceholder": "Via Roma 456, Milano..",
+      "saveButton": "Salva"
+    },
+    "businessPreferences": {
+      "title": "La mia attività",
+      "loading": "Caricamento...",
+      "businessManagement": "Gestione attività",
+      "addNewBusiness": "Aggiungi nuova attività",
+      "editBusinessInfo": "Modifica info attività",
+      "businessTeam": "Team aziendale",
+      "addTeamMember": "Aggiungi membro del team",
+      "loadingTeam": "Caricamento membri del team...",
+      "assignRoles": "Assegna ruoli",
+      "save": "Salva",
+      "saving": "Salvataggio...",
+      "banner": {
+        "alt": "Banner aziendale"
+      },
+      "logo": {
+        "alt": "Logo aziendale",
+        "placeholder": "Logo"
+      },
+      "form": {
+        "companyName": "Nome azienda",
+        "companyAddress": "Indirizzo azienda",
+        "addressPlaceholder": "Indirizzo es. Via Roma 456",
+        "description": "Descrizione",
+        "minOrder": "Ordine minimo",
+        "deliveryFee": "Spese di consegna",
+        "website": "Link al tuo sito web",
+        "websitePlaceholder": "https://tuaazienda.com"
+      },
+      "toast": {
+        "savedSuccess": "Profilo salvato con successo!"
+      },
+      "error": {
+        "notAuthenticated": "Utente non autenticato.",
+        "supplierNotFound": "Profilo fornitore non trovato.",
+        "businessNotFound": "Attività non trovata.",
+        "noUserForUpload": "Utente non trovato per il caricamento immagine.",
+        "fileTooLarge": "File troppo grande. Max 5 MB consentiti.",
+        "invalidFileType": "Tipo file non valido. Usa jpg, png o webp.",
+        "uploadFailed": "Caricamento immagine non riuscito: {{msg}}",
+        "cannotSave": "Impossibile salvare. Profilo non caricato correttamente.",
+        "nameRequired": "Il nome azienda è obbligatorio",
+        "addressRequired": "L'indirizzo è obbligatorio"
+      }
+    },
+    "orderDetails": {
+      "title": "Dettagli ordine",
+      "deliveryTimeLeft": "Tempo rimanente alla consegna",
+      "arrivingTime": "Orario di arrivo",
+      "deliveryDuration": "Durata consegna",
+      "lastOrderDuration": "Durata ultimo ordine",
+      "viewLastOrders": "Vedi ultimi ordini",
+      "updateDuration": "Aggiorna durata",
+      "callSupplier": "Chiama fornitore",
+      "confirmDelivery": "Conferma consegna ordine",
+      "orderDelivered": "Ordine consegnato",
+      "inventoryUpdated": "✓ L'inventario è stato aggiornato con gli articoli di questo ordine.",
+      "orderedFrom": "Ordinato da",
+      "placedBy": "Effettuato da",
+      "goBack": "Torna indietro",
+      "cancelOrder": "Annulla ordine",
+      "reorder": "Riordina",
+      "confirmCancel": "Sei sicuro di voler annullare questo ordine?",
+      "summary": {
+        "title": "Riepilogo ordine",
+        "quantity": "Quantità",
+        "item": "Articolo",
+        "price": "Prezzo",
+        "subtotal": "Subtotale",
+        "vat": "IVA (5.0%)",
+        "total": "Totale"
+      },
+      "delivery": {
+        "title": "Informazioni consegna",
+        "address": "Indirizzo",
+        "date": "Data",
+        "estimatedArrival": "Arrivo stimato"
+      },
+      "note": {
+        "title": "Nota ordine"
+      },
+      "alerts": {
+        "deliveredSuccess": "Ordine segnato come consegnato con successo!",
+        "notImplemented": "Questa funzione non è ancora implementata.",
+        "callingSupplier": "Chiamata a {{name}}...",
+        "cancelSuccess": "Ordine annullato con successo!"
+      },
+      "errors": {
+        "noIdOrBusiness": "ID ordine o attività non disponibile",
+        "invalidId": "Formato ID ordine non valido",
+        "notFound": "Ordine non trovato",
+        "loadFailed": "Caricamento dettagli ordine non riuscito. Riprova.",
+        "updateStatusFailed": "Aggiornamento stato ordine non riuscito. Riprova.",
+        "cancelFailed": "Annullamento ordine non riuscito. Riprova."
+      },
+      "status": {
+        "confirmed": "Confermato",
+        "pending": "In attesa",
+        "delivered": "Consegnato",
+        "canceled": "Annullato"
+      }
+    },
+    "orderGuide": {
+      "title": "Preferiti di {{supplierName}}",
+      "searchPlaceholder": "Cerca prodotti..",
+      "noFavorites": "❤️ Questo fornitore non ha ancora prodotti preferiti.",
+      "goToCatalog": "Vai al catalogo",
+      "noImage": "Nessuna immagine",
+      "supplier": "Fornitore",
+      "itemCount": "{{count}} articolo",
+      "itemCount_plural": "{{count}} articoli",
+      "browseCatalog": "Sfoglia catalogo",
+      "sendOrder": "Invia ordine"
+    },
+    "pastOrders": {
+      "title": "Monitoraggio ordini",
+      "newOrder": "Nuovo ordine",
+      "searchPlaceholder": "Cerca..",
+      "retry": "Riprova",
+      "noOrders": "Nessun ordine passato trovato.",
+      "createNewOrder": "Crea nuovo ordine",
+      "itemCount": "{{count}} articolo",
+      "itemCount_plural": "{{count}} articoli",
+      "tabs": {
+        "upcoming": "In arrivo",
+        "past": "Passati"
+      },
+      "errors": {
+        "loadFailed": "Caricamento ordini non riuscito. Riprova."
+      }
+    },
+    "sendOrder": {
+      "title": "Invia ordine",
+      "titleWithSupplier": "Invia ordine a {{supplierName}}",
+      "goBack": "Torna indietro",
+      "deliveryDate": "Data di consegna",
+      "noItems": "Nessun articolo selezionato. Torna indietro e aggiungi articoli al tuo ordine.",
+      "subtotal": "Subtotale",
+      "vat": "IVA (5.0%)",
+      "total": "Totale",
+      "note": "Nota",
+      "notePlaceholder": "Aggiungi la tua nota..",
+      "tapToOrder": "Tocca per ordinare",
+      "yourRestaurant": "Il tuo ristorante",
+      "newOrder": "Nuovo ordine",
+      "orderCreatedSuccess": "Ordine creato con successo! Reindirizzamento alla chat...",
+      "orderMessage": {
+        "title": "Nuovo ordine",
+        "delivery": "Consegna",
+        "items": "Articoli",
+        "subtotal": "Subtotale",
+        "vat": "IVA (5%)",
+        "total": "Totale",
+        "note": "Nota",
+        "confirmation": "Conferma questo ordine."
+      },
+      "whatsapp": {
+        "title": "Ordine WhatsApp con pulsanti interattivi",
+        "description": "Questo ordine verrà inviato al fornitore tramite WhatsApp con pulsanti interattivi. Il fornitore può confermare, rifiutare o segnare l'ordine come consegnato con un solo tocco."
+      },
+      "errors": {
+        "noSupplierSelected": "Nessun fornitore selezionato. Torna indietro e seleziona un fornitore.",
+        "supplierNotFound": "Fornitore non trovato. Torna indietro e seleziona un fornitore valido.",
+        "loadSupplierFailed": "Errore nel caricamento del fornitore",
+        "unexpected": "Si è verificato un errore imprevisto. Riprova.",
+        "noItemsInCart": "Nessun articolo nel carrello",
+        "noDeliveryTime": "Seleziona data e ora di consegna",
+        "fetchItemFailed": "Recupero dettagli articolo non riuscito",
+        "submitFailed": "Invio ordine non riuscito. Riprova."
+      }
+    },
+    "whatsAppStatusBadge": {
+      "whatsApp": "WhatsApp",
+      "interactive": "Interattivo"
+    },
+    "preferenceOverlay": {
+      "settings": "Impostazioni",
+      "addMember": "Aggiungi membro",
+      "whatsappTemplates": "Modelli WhatsApp",
+      "deleteChat": "Elimina chat fornitore"
+    },
+    "inventoryItemCard": {
+      "orderedFrom": "Ordinato da {{supplier}}",
+      "supplierInfoPlaceholder": "Info fornitore",
+      "unit": "unità"
+    },
+    "productCard": {
+      "unknownSupplier": "Fornitore sconosciuto"
+    },
+    "filterModal": {
+      "title": "Filtro",
+      "selectSupplier": "Seleziona il tuo fornitore",
+      "search": "Cerca",
+      "suppliers": "Fornitori",
+      "allSuppliers": "Tutti i fornitori",
+      "clearAll": "Cancella tutto",
+      "applyFilter": "Applica filtro",
+      "sortBy": {
+        "title": "Ordina per",
+        "requestedDelivery": "Consegna richiesta",
+        "orderDate": "Data ordine"
+      },
+      "orderStatus": {
+        "title": "Stato ordini",
+        "all": "Tutti",
+        "confirmed": "Confermati",
+        "pending": "In attesa",
+        "canceled": "Annullati",
+        "delivered": "Consegnati"
+      },
+      "orderValue": {
+        "title": "Valore ordini",
+        "all": "Tutti",
+        "lowest": "Valore più basso",
+        "highest": "Valore più alto"
+      }
+    },
+    "orderConfirmationModal": {
+      "title": "Ordine effettuato con successo!",
+      "message": "Il tuo ordine è stato inviato a {{supplierName}} e verrà notificato tramite {{notificationMethod}}.",
+      "orderNumber": "Numero ordine",
+      "delivery": "Consegna",
+      "items": "Articoli",
+      "total": "Totale",
+      "viewInChat": "Vedi nella chat"
+    },
+    "orderDetailsOverlay": {
+      "title": "Dettagli ordine",
+      "orderedFrom": "Ordinato da",
+      "placedBy": "Effettuato da",
+      "updating": "Aggiornamento...",
+      "confirmOrder": "Conferma ordine",
+      "rejectOrder": "Rifiuta ordine",
+      "markAsDelivered": "Segna come consegnato",
+      "summary": {
+        "title": "Riepilogo ordine",
+        "subtotal": "Subtotale",
+        "vat": "IVA (5.0%)",
+        "total": "Totale"
+      },
+      "delivery": {
+        "title": "Informazioni consegna",
+        "address": "Indirizzo",
+        "date": "Data",
+        "estimatedArrival": "Arrivo stimato"
+      },
+      "note": {
+        "title": "Nota ordine"
+      },
+      "errors": {
+        "updateFailed": "Aggiornamento stato ordine non riuscito. Riprova."
+      }
+    },
+    "orderErrorModal": {
+      "title": "Ordine non riuscito",
+      "message": "Si è verificato un errore durante l'elaborazione del tuo ordine. Riprova.",
+      "errorDetails": "Dettagli errore",
+      "cancel": "Annulla",
+      "retry": "Riprova"
+    },
+    "currencyOverlay": {
+      "title": "Scegli la tua valuta"
+    },
+    "currencies": {
+      "usd": "Dollaro statunitense",
+      "eur": "Euro",
+      "sar": "Riyal saudita",
+      "aed": "Dirham degli Emirati Arabi Uniti",
+      "qar": "Riyal qatariota",
+      "mad": "Dirham marocchino"
+    },
+    "languageOverlay": {
+      "title": "Scegli la tua lingua"
+    },
+    "languages": {
+      "en": "Inglese",
+      "ar": "Arabo",
+      "es": "Spagnolo",
+      "fr": "Francese",
+      "ru": "Russo",
+      "ja": "Giapponese",
+      "it": "Italiano",
+      "device": "(Dispositivo)"
+    },
+    "supplierFilterModal": {
+      "title": "Filtro",
+      "clearAll": "Cancella tutto",
+      "applyFilter": "Applica filtro",
+      "category": {
+        "title": "Categoria"
+      },
+      "city": {
+        "title": "Città",
+        "all": "Tutte le città"
+      },
+      "distance": {
+        "title": "Distanza",
+        "value": "{{distance}} km"
+      },
+      "supplierType": {
+        "title": "Tipo fornitore",
+        "all": "Tutti",
+        "platform": "Piattaforma",
+        "internal": "Interno"
+      },
+      "cutoffTime": "Orario limite",
+      "rating": {
+        "title": "Valutazione"
+      },
+      "availableNow": "Disponibile ora"
+    },
+    "cities": {
+      "nashville": "Nashville",
+      "memphis": "Memphis",
+      "knoxville": "Knoxville",
+      "chattanooga": "Chattanooga",
+      "clarksville": "Clarksville"
+    },
+    "assignRoles": {
+      "title": "Assegna ruoli",
+      "search": {
+        "placeholder": "Cerca membri del team..."
+      },
+      "roles": {
+        "contributor": {
+          "title": "Collaboratore",
+          "name": "Collaboratore",
+          "description": "Visualizza chat e storico ordini."
+        },
+        "staff": {
+          "title": "Personale",
+          "name": "Agente di vendita",
+          "description": "Rispondi ai messaggi e effettua ordini."
+        },
+        "chef": {
+          "title": "Chef",
+          "name": "Chef",
+          "description": "Ordina prodotti dall'inventario."
+        },
+        "admin": {
+          "title": "Admin",
+          "name": "Admin",
+          "description": "Accesso completo a tutte le funzionalità e impostazioni."
+        }
+      },
+      "empty": {
+        "noMatch": "Nessun membro corrisponde alla tua ricerca.",
+        "noMembers": "Nessun membro del team a cui assegnare ruoli."
+      },
+      "toast": {
+        "roleUpdated": "Ruolo aggiornato con successo.",
+        "memberRemoved": "Membro del team rimosso."
+      },
+      "error": {
+        "notAuthenticated": "Utente non autenticato.",
+        "businessNotFound": "Attività non trovata."
+      }
+    },
+    "navigation": {
+      "home": "Home",
+      "orders": "Ordini",
+      "market": "Mercato",
+      "suppliers": "Fornitori",
+      "more": "Altro",
+      "marketing": "Marketing",
+      "customers": "Clienti"
+    },
+    "calendar": {
+      "title": "Orario di consegna",
+      "doneButton": "Fatto"
+    },
+    "moreMenu": {
+      "inventory": "Inventario",
+      "myBusiness": "La mia attività",
+      "favorites": "Preferiti",
+      "helpAndSupport": "Assistenza",
+      "settings": "Impostazioni"
+    },
+    "addProduct": {
+      "title": "Aggiungi prodotto",
+      "titleWithSupplier": "Aggiungi prodotto a {{supplierName}}",
+      "success": "Prodotto \"{{productName}}\" aggiunto con successo!",
+      "image": {
+        "uploadPrompt": "Clicca per caricare o trascina qui",
+        "fileTypes": "PNG, JPG o GIF"
+      },
+      "form": {
+        "name": {
+          "label": "Nome prodotto*",
+          "placeholder": "Inserisci il nome del prodotto"
+        },
+        "description": {
+          "label": "Descrizione (Opzionale)",
+          "placeholder": "Inserisci la descrizione del prodotto"
+        },
+        "unit": {
+          "label": "Unità prodotto*"
+        },
+        "price": {
+          "label": "Prezzo*"
+        },
+        "tva": {
+          "label": "IVA (%)",
+          "placeholder": "Es: 22 o 10"
+        },
+        "category": {
+          "label": "Categoria (Opzionale)",
+          "placeholder": "Seleziona categoria"
+        },
+        "brand": {
+          "label": "Marca (Opzionale)",
+          "placeholder": "Inserisci il nome della marca"
+        },
+        "minimumOrder": {
+          "label": "Ordine minimo (Opzionale)",
+          "placeholder": "es. 5 kg, 10 pezzi"
+        },
+        "parLevel": {
+          "label": "Livello di pareggio (Opzionale)",
+          "placeholder": "Inserisci livello di pareggio"
+        },
+        "barcode": {
+          "label": "Codice a barre (Opzionale)",
+          "placeholder": "Inserisci il codice a barre del prodotto"
+        },
+        "subUnit": {
+          "label": "Sotto-unità",
+          "placeholder": "Seleziona..."
+        },
+        "piecesPerPacket": {
+          "label": "Pezzi per unità",
+          "placeholder": "es. 12"
+        },
+        "subUnitPrice": {
+          "label": "Prezzo sotto-unità"
+        },
+        "item": "articolo"
+      },
+      "buttons": {
+        "addProduct": "Aggiungi prodotto"
+      },
+      "errors": {
+        "dbConnection": "Impossibile connettersi al database. Controlla la connessione e riprova.",
+        "noSupplier": "Nessun fornitore selezionato. Torna indietro e seleziona un fornitore.",
+        "invalidSupplierId": "Formato ID fornitore non valido. Torna indietro e seleziona un fornitore valido.",
+        "unexpected": "Si è verificato un errore imprevisto. Riprova.",
+        "requiredFields": "Compila tutti i campi obbligatori.",
+        "imageUploadFailed": "Caricamento immagine non riuscito: {{message}}",
+        "supplierNotFound": "Impossibile verificare il tipo di fornitore. ID fornitore: {{supplierId}}",
+        "dataIntegrity": "Errore di integrità dati: il fornitore esterno non è collegato a un ristorante/attività."
+      }
+    },
+    "settings": {
+      "loading": "Caricamento impostazioni...",
+      "title": "Impostazioni",
+      "general": {
+        "title": "Generale",
+        "notification": "Notifiche",
+        "language": "Lingua",
+        "currency": "Valuta",
+        "manageTvaCategories": "Gestisci categorie IVA"
+      },
+      "support": {
+        "title": "Supporto",
+        "askQuestion": "Fai una domanda",
+        "helpCenter": "Centro assistenza",
+        "faqs": "FAQ",
+        "liveChat": "Chat dal vivo"
+      },
+      "legal": {
+        "title": "Legale",
+        "privacyPolicy": "Privacy e Policy",
+        "termsAndConditions": "Termini e condizioni"
+      },
+      "logout": "Esci",
+      "language": {
+        "english": "Inglese",
+        "french": "Francese"
+      },
+      "profile": {
+        "title": "Dettagli account",
+        "personalAccount": "Account personale",
+        "businessAccount": "Account aziendale",
+        "manageBusinessDetails": "Gestisci dettagli aziendali",
+        "changePicture": "Cambia immagine",
+        "details": "Dettagli profilo",
+        "name": "Nome",
+        "email": "Indirizzo email",
+        "phone": "Numero di telefono"
+      },
+      "security": {
+        "title": "Sicurezza",
+        "changePassword": "Cambia password"
+      }
+    },
+    "tvaCategories": {
+      "title": "Categorie IVA",
+      "addCategory": "Aggiungi categoria IVA",
+      "confirmDelete": "Sei sicuro di voler eliminare questa categoria IVA? Questa azione non può essere annullata.",
+      "deleteError": "Eliminazione categoria IVA non riuscita. Riprova.",
+      "deleteErrorGeneric": "Eliminazione categoria IVA non riuscita.",
+      "noBusinessError": "Informazioni aziendali non disponibili. Riprova più tardi.",
+      "emptyFieldsError": "Compila tutti i campi.",
+      "invalidRateError": "Il tasso IVA deve essere un numero positivo valido.",
+      "saveError": "Salvataggio categoria IVA non riuscito. Riprova.",
+      "noCategories": "Nessuna categoria IVA aggiunta. Clicca su 'Aggiungi categoria IVA' per iniziare.",
+      "editCategory": "Modifica categoria IVA",
+      "categoryName": "Nome categoria",
+      "namePlaceholder": "es. Aliquota ordinaria, Aliquota ridotta",
+      "rate": "Aliquota IVA (%)",
+      "ratePlaceholder": "es. 22.0 o 10.0",
+      "edit": "Modifica",
+      "delete": "Elimina"
+    },
+    "notFound": {
+      "title": "Pagina non trovata",
+      "description": "La pagina che stai cercando potrebbe essere stata rimossa, rinominata o è temporaneamente non disponibile.",
+      "goBackButton": "Torna indietro",
+      "goToDashboardButton": "Vai alla dashboard"
+    },
+    "detailedOrderSent": "📦 Nuovo ordine #{{orderId}} inviato a {{supplierName}}.\nConsegna prevista: {{deliveryDate}}.\nTotale: {{total}}.",
+    "detailedOrderConfirmed": "✅ L'ordine #{{orderId}} è stato accettato dal fornitore.",
+    "detailedOrderRejected": "❌ L'ordine #{{orderId}} è stato rifiutato dal fornitore.",
+    "dateLocale": "it-IT",
+    "categories": {
+      "all": "Tutti",
+      "seafood": "Pesce e frutti di mare",
+      "bakeryAndPastry": "Panetteria e Pasticceria",
+      "freshProduce": "Prodotti freschi",
+      "meatAndPoultry": "Carne e Pollame",
+      "dairyAndEggs": "Latticini e Uova",
+      "cerealsAndPasta": "Cereali e Pasta",
+      "beverages": "Bevande",
+      "frozenFoods": "Alimenti surgelati",
+      "basicProducts": "Prodotti di base",
+      "snacksAndAppetizers": "Snack e Antipasti",
+      "stationery": "Cancelleria",
+      "driedFruits": "Dried Fruits and Nuts",
+      "cleaningProducts": "Cleaning Products"
+    },
+    "units": {
+      "piece": "Pezzo",
+      "packet": "Pacchetto",
+      "box": "Scatola",
+      "case": "Cassa",
+      "bag": "Sacco",
+      "bottle": "Bottiglia",
+      "liter": "Litro (L)",
+      "milliliter": "Millilitro (mL)",
+      "kilogram": "Chilogrammo (Kg)",
+      "gram": "Grammo (g)",
+      "dozen": "Dozzina"
+    },
+    "wasteReasons": {
+      "expired": "Scaduto",
+      "spoilage": "Deterioramento",
+      "overproduction": "Sovrapproduzione",
+      "breakage": "Rottura",
+      "other": "Altro"
+    },
+    "roles": {
+      "owner": {
+        "name": "Proprietario",
+        "description": "Accesso completo a tutte le funzionalità e impostazioni"
+      },
+      "admin": {
+        "name": "Admin",
+        "description": "Accesso completo a tutte le funzionalità e impostazioni"
+      },
+      "chef": {
+        "name": "Chef",
+        "description": "Ordina prodotti dall'inventario"
+      },
+      "staff": {
+        "name": "Personale",
+        "description": "Rispondi ai messaggi e effettua ordini"
+      },
+      "contributor": {
+        "name": "Collaboratore",
+        "description": "Visualizza chat e storico ordini"
+      }
+    },
+    "businessContext": {
+      "failedToFetch": "Recupero attività non riuscito.",
+      "userMustBeLoggedIn": "L'utente deve essere connesso.",
+      "failedToAdd": "Aggiunta attività non riuscita.",
+      "failedToUpdate": "Aggiornamento attività non riuscito.",
+      "failedToDelete": "Eliminazione attività non riuscita."
+    },
+    "newCampaign": {
+      "title": "Nuova campagna",
+      "subtitle": "Crea una campagna promozionale per i tuoi clienti",
+      "campaignImage": "Immagine campagna",
+      "uploadHint": "Carica un'immagine per la tua campagna",
+      "uploadSize": "Max 5 MB · JPG, PNG",
+      "titleLabel": "Titolo campagna",
+      "titlePlaceholder": "Inserisci il titolo della campagna",
+      "messageLabel": "Messaggio",
+      "messagePlaceholder": "Inserisci il messaggio della campagna",
+      "deadlineLabel": "Scadenza",
+      "discountSettings": "Impostazioni sconto",
+      "discountType": "Tipo sconto",
+      "percentageDiscount": "Sconto percentuale",
+      "saving": "Salvataggio...",
+      "discountPercentage": "Percentuale sconto",
+      "customerSaving": "Risparmio cliente",
+      "scheduleLabel": "Pianificazione",
+      "scheduleOptional": "Opzionale",
+      "cancel": "Annulla",
+      "next": "Avanti",
+      "uploading": "Caricamento...",
+      "error": {
+        "noActiveBusiness": "Nessuna attività attiva trovata.",
+        "noTitle": "Inserisci un titolo per la campagna.",
+        "imageUploadFailed": "Caricamento immagine non riuscito."
+      }
+    },
+    "editCampaign": {
+      "title": "Modifica campagna",
+      "subtitle": "Aggiorna i dettagli della tua campagna",
+      "clickToChangeImage": "Clicca per cambiare immagine",
+      "titlePlaceholder": "Inserisci il titolo della campagna",
+      "messagePlaceholder": "Inserisci il messaggio della campagna",
+      "startDate": "Data inizio",
+      "cancel": "Annulla",
+      "next": "Avanti",
+      "saving": "Salvataggio...",
+      "error": {
+        "campaignIdMissing": "ID campagna mancante.",
+        "noActiveBusiness": "Nessuna attività attiva trovata.",
+        "noTitle": "Inserisci un titolo per la campagna.",
+        "invalidDiscount": "Inserisci uno sconto valido.",
+        "imageUploadFailed": "Caricamento immagine non riuscito.",
+        "failedToLoad": "Caricamento campagna non riuscito.",
+        "saveFailed": "Salvataggio campagna non riuscito."
+      }
+    },
+    "myCampaigns": {
+      "title": "Le mie campagne",
+      "newCampaign": "Nuova campagna",
+      "searchPlaceholder": "Cerca campagne...",
+      "filters": {
+        "all": "Tutte",
+        "active": "Attiva",
+        "scheduled": "Pianificata",
+        "inactive": "Inattiva",
+        "ended": "Terminata"
+      },
+      "table": {
+        "performance": "Performance",
+        "campaign": "Campagna",
+        "status": "Stato",
+        "products": "Prodotti",
+        "recipients": "Destinatari",
+        "viewed": "Visualizzati",
+        "clicked": "Cliccati",
+        "orders": "Ordini",
+        "revenue": "Ricavi",
+        "actions": "Azioni"
+      },
+      "actions": {
+        "activate": "Attiva",
+        "deactivate": "Disattiva",
+        "details": "Dettagli",
+        "edit": "Modifica",
+        "delete": "Elimina"
+      },
+      "status": {
+        "expired": "Scaduta",
+        "ends": "Termina",
+        "starts": "Inizia",
+        "since": "Da"
+      },
+      "empty": {
+        "noCampaigns": "Ancora nessuna campagna",
+        "noMatch": "Nessuna campagna corrisponde alla tua ricerca",
+        "createFirst": "Crea la tua prima campagna"
+      },
+      "rightPanel": {
+        "selectCampaign": "Seleziona una campagna",
+        "hint": "Clicca su una campagna per vedere i dettagli"
+      },
+      "confirm": {
+        "delete": "Sei sicuro di voler eliminare questa campagna?"
+      },
+      "error": {
+        "loadFailed": "Caricamento campagne non riuscito.",
+        "campaignExpired": "La campagna è scaduta.",
+        "activateFailed": "Attivazione campagna non riuscita.",
+        "deactivateFailed": "Disattivazione campagna non riuscita.",
+        "deleteFailed": "Eliminazione campagna non riuscita."
+      }
+    },
+    "selectProduct": {
+      "title": "Seleziona prodotti",
+      "subtitle": "Scegli i prodotti da includere nella campagna",
+      "campaignDiscount": "Sconto campagna",
+      "discountAppliedPercent": "Sconto del {{pct}}% applicato",
+      "discountAppliedAmount": "Sconto di {{amount}} applicato",
+      "discountLabelPercent": "-{{pct}}%",
+      "discountLabelAmount": "-{{amount}}",
+      "searchPlaceholder": "Cerca prodotti...",
+      "categoryAll": "Tutte le categorie",
+      "uncategorized": "Non categorizzato",
+      "selectedCount": "{{count}} selezionato/i",
+      "selectAll": "Seleziona tutto",
+      "noProducts": "Nessun prodotto trovato",
+      "footerSelected": "{{count}} prodotti selezionati",
+      "footerNone": "Nessun prodotto selezionato",
+      "cancel": "Annulla",
+      "next": "Avanti",
+      "error": {
+        "noCampaignData": "Nessun dato campagna trovato.",
+        "failedToLoad": "Caricamento prodotti non riuscito."
+      }
+    },
+    "selectCustomer": {
+      "title": "Seleziona clienti",
+      "subtitle": "Scegli i clienti che riceveranno questa campagna",
+      "preview": "Anteprima",
+      "searchPlaceholder": "Cerca clienti...",
+      "categoryAll": "Tutti",
+      "categoryTransactional": "Transazionale",
+      "categoryInvited": "Invitato",
+      "selectedCount": "{{count}} selezionato/i",
+      "selectAll": "Seleziona tutto",
+      "noCustomers": "Nessun cliente trovato",
+      "footerSelected": "{{count}} clienti selezionati",
+      "footerNone": "Nessun cliente selezionato",
+      "cancel": "Annulla",
+      "saving": "Salvataggio...",
+      "sending": "Invio...",
+      "saveChanges": "Salva modifiche",
+      "sendCampaign": "Invia campagna",
+      "error": {
+        "noCampaignData": "Nessun dato campagna trovato.",
+        "noActiveBusiness": "Nessuna attività attiva trovata.",
+        "failedToLoad": "Caricamento clienti non riuscito.",
+        "failedToSend": "Invio campagna non riuscito."
+      }
+    },
+    "campaignInsights": {
+      "defaultTitle": "Analisi campagna",
+      "productPerformance": "Performance prodotti",
+      "tabs": {
+        "customers": "Clienti",
+        "products": "Prodotti"
+      },
+      "filters": {
+        "all": "Tutti",
+        "placedOrder": "Ordine effettuato",
+        "clicked": "Cliccato",
+        "viewed": "Visualizzato"
+      },
+      "table": {
+        "customer": "Cliente",
+        "orders": "Ordini",
+        "revenue": "Ricavi",
+        "product": "Prodotto"
+      },
+      "empty": {
+        "noCustomers": "Nessun dato clienti",
+        "noProducts": "Nessun dato prodotti"
+      },
+      "error": {
+        "noId": "ID campagna mancante.",
+        "failedToLoad": "Caricamento analisi non riuscito."
+      }
+    },
+    "campaignCard": {
+      "scheduledFor": "Pianificata per",
+      "sentOn": "Inviata il",
+      "promotedProducts": "Prodotti promossi",
+      "expired": "Scaduta",
+      "editCampaign": "Modifica campagna",
+      "deleteCampaign": "Elimina campagna",
+      "deactivate": "Disattiva",
+      "activate": "Attiva",
+      "expiredOn": "Scaduta il",
+      "endsOn": "Termina il",
+      "noDeadline": "Nessuna scadenza",
+      "expiredBanner": "Questa campagna è scaduta il",
+      "expiredBannerSuffix": "e non è più attiva.",
+      "viewDetails": "Vedi dettagli",
+      "stats": {
+        "recipients": "Destinatari",
+        "viewed": "Visualizzati",
+        "clicked": "Cliccati",
+        "orders": "Ordini",
+        "revenue": "Ricavi"
+      },
+      "error": {
+        "expired": "Questa campagna è scaduta.",
+        "activateFailed": "Attivazione campagna non riuscita.",
+        "deactivateFailed": "Disattivazione campagna non riuscita."
+      }
+    },
+    "addNewCategory": {
+      "title": "Aggiungi categoria",
+      "searchPlaceholder": "Cerca categorie...",
+      "active": "Attiva",
+      "categoriesSelected": "{{count}} categoria selezionata",
+      "categoriesSelected_plural": "{{count}} categorie selezionate",
+      "saving": "Salvataggio...",
+      "saveCategories": "Salva categorie",
+      "error": {
+        "selectAtLeastOne": "Seleziona almeno una categoria.",
+        "businessSessionNotFound": "Sessione aziendale non trovata."
+      },
+      "success": {
+        "updated": "Categorie aggiornate con successo."
+      }
+    },
+    "myCatalog": {
+      "title": "Il mio catalogo",
+      "loading": "Caricamento...",
+      "categoriesCount": "{{count}} categoria",
+      "categoriesCount_plural": "{{count}} categorie",
+      "newCategory": "Nuova categoria",
+      "addManually": "Aggiungi manualmente",
+      "bulkUpload": "Caricamento in blocco",
+      "categoriesSection": "Categorie",
+      "productCount": "{{count}} prodotto",
+      "productCount_plural": "{{count}} prodotti",
+      "addProductTo": "Aggiungi prodotto a",
+      "searchPlaceholder": "Cerca prodotti...",
+      "panel": {
+        "nothingSelected": "Niente selezionato",
+        "nothingSelectedHint": "Seleziona una categoria o un prodotto",
+        "addProduct": "Aggiungi prodotto",
+        "editProduct": "Modifica prodotto",
+        "manageCategories": "Gestisci categorie"
+      },
+      "empty": {
+        "noMatch": "Nessun prodotto corrisponde alla tua ricerca",
+        "noCategories": "Ancora nessuna categoria",
+        "addFirst": "Aggiungi la tua prima categoria"
+      },
+      "error": {
+        "noActiveBusiness": "Nessuna attività attiva trovata.",
+        "actionRequired": "Azione richiesta.",
+        "goBack": "Torna indietro"
+      }
+    },
+    "addInternalProduct": {
+      "title": {
+        "add": "Aggiungi prodotto",
+        "edit": "Modifica prodotto"
+      },
+      "uploadImage": "Carica immagine",
+      "saving": "Salvataggio...",
+      "saveChanges": "Salva modifiche",
+      "addProduct": "Aggiungi prodotto",
+      "form": {
+        "productName": "Nome prodotto",
+        "productNamePlaceholder": "Inserisci il nome del prodotto",
+        "productUnit": "Unità",
+        "price": "Prezzo",
+        "pricePlaceholder": "0.00",
+        "productId": "ID prodotto",
+        "productIdPlaceholder": "SKU o codice a barre",
+        "category": "Categoria",
+        "selectCategory": "Seleziona categoria",
+        "noCategories": "Nessuna categoria",
+        "addOne": "Aggiungine una",
+        "tva": "Aliquota IVA",
+        "selectTva": "Seleziona aliquota IVA",
+        "minimumOrder": "Ordine minimo",
+        "minimumOrderPlaceholder": "0",
+        "description": "Descrizione",
+        "descriptionPlaceholder": "Inserisci la descrizione del prodotto",
+        "stockQuantity": "Quantità in stock",
+        "stockQuantityPlaceholder": "0",
+        "shareInMarketplace": "Condividi nel marketplace",
+        "yes": "Sì",
+        "no": "No",
+        "availableInCatalog": "Disponibile nel catalogo"
+      },
+      "error": {
+        "failedToLoad": "Caricamento prodotto non riuscito.",
+        "sessionNotFound": "Sessione non trovata.",
+        "fillRequired": "Compila tutti i campi obbligatori."
+      },
+      "success": {
+        "updated": "Prodotto aggiornato con successo.",
+        "added": "Prodotto aggiunto con successo."
+      }
+    },
+    "internalCategoryProducts": {
+      "unknownCategory": "Categoria sconosciuta",
+      "loadingCategory": "Caricamento...",
+      "productCount": "{{count}} prodotto",
+      "productCount_plural": "{{count}} prodotti",
+      "select": "Seleziona",
+      "cancel": "Annulla",
+      "searchPlaceholder": "Cerca prodotti...",
+      "addManually": "Aggiungi manualmente",
+      "uploadProduct": "Carica prodotto",
+      "featureComingSoon": "Funzione disponibile a breve",
+      "addToOrderGuideComingSoon": "Aggiungi alla guida ordini — disponibile a breve",
+      "addToGuide": "Aggiungi alla guida",
+      "deleteSelected": "Elimina selezionati",
+      "tryAgain": "Riprova",
+      "goBack": "Torna indietro",
+      "empty": {
+        "noResults": "Nessun risultato",
+        "noProducts": "Nessun prodotto",
+        "noResultsDesc": "Nessun prodotto corrisponde alla tua ricerca.",
+        "noProductsDesc": "Ancora nessun prodotto in questa categoria."
+      },
+      "error": {
+        "fetchFailed": "Caricamento prodotti non riuscito.",
+        "updateStatusFailed": "Aggiornamento stato prodotto non riuscito.",
+        "deleteFailed": "Eliminazione prodotti non riuscita.",
+        "somethingWentWrong": "Qualcosa è andato storto."
+      },
+      "success": {
+        "deleted": "Prodotti eliminati con successo."
+      }
+    },
+    "customers": {
+      "title": "Clienti",
+      "newCustomer": "Nuovo cliente",
+      "totalLabel": "Totale",
+      "searchPlaceholder": "Cerca clienti...",
+      "searchMobilePlaceholder": "Cerca...",
+      "searchPrompt": "Cerca clienti",
+      "retry": "Riprova",
+      "tabs": {
+        "customers": "Clienti",
+        "chat": "Chat"
+      },
+      "stats": {
+        "customers": "Clienti",
+        "totalOrders": "Totale ordini",
+        "new": "Nuovo"
+      },
+      "card": {
+        "newCustomer": "Nuovo cliente",
+        "ordersLabel": "Ordini",
+        "revenueLabel": "Ricavi",
+        "lastOrderLabel": "Ultimo ordine",
+        "orders": "Ordini",
+        "analytics": "Analisi",
+        "chat": "Chat",
+        "profile": "Profilo"
+      },
+      "panel": {
+        "profile": "Profilo",
+        "orderHistory": "Storico ordini",
+        "chat": "Chat",
+        "orderAnalytics": "Analisi ordini"
+      },
+      "empty": {
+        "title": "Ancora nessun cliente",
+        "description": "Aggiungi il tuo primo cliente per iniziare.",
+        "noResults": "Nessun cliente corrisponde alla tua ricerca."
+      },
+      "error": {
+        "loadFailed": "Caricamento clienti non riuscito."
+      }
+    },
+    "customersChat": {
+      "title": "Clienti",
+      "newCustomer": "Nuovo cliente",
+      "searchPlaceholder": "Cerca...",
+      "selectConversation": "Seleziona una conversazione",
+      "selectConversationHint": "Scegli una conversazione per iniziare a chattare",
+      "tabs": {
+        "customers": "Clienti",
+        "chat": "Chat"
+      },
+      "conversations": {
+        "title": "Conversazioni",
+        "empty": "Ancora nessuna conversazione",
+        "emptyHint": "Inizia una conversazione con un cliente",
+        "noMessagesYet": "Ancora nessun messaggio"
+      },
+      "chat": {
+        "online": "Online",
+        "noMessages": "Nessun messaggio",
+        "startChatting": "Inizia a chattare",
+        "orderGuide": "Guida ordini",
+        "messagePlaceholder": "Digita un messaggio...",
+        "me": "Io"
+      },
+      "rightPanel": {
+        "customerLabel": "Cliente",
+        "quickActions": "Azioni rapide",
+        "viewOrders": "Vedi ordini",
+        "orderGuide": "Guida ordini",
+        "chatSettings": "Impostazioni chat",
+        "messages": "Messaggi"
+      },
+      "error": {
+        "loadFailed": "Caricamento conversazioni non riuscito."
+      }
+    },
+    "customerOrders": {
+      "title": "Ordini cliente",
+      "titleEmbedded": "Analisi ordini",
+      "empty": "Nessun ordine trovato.",
+      "infoBanner": {
+        "and": "e",
+        "text": "ordini solo. Le consegne confermate passano automaticamente a Fatturato.",
+        "fullText": "Qui ci sono solo ordini fatturati e pagati. Quando una consegna viene confermata, l'ordine passa automaticamente allo stato Fatturato."
+      },
+      "summary": {
+        "orders": "Ordini",
+        "items": "Articoli",
+        "revenue": "Ricavi"
+      },
+      "filters": {
+        "all": "Tutti",
+        "invoiced": "Fatturato",
+        "paid": "Pagato"
+      },
+      "table": {
+        "orderId": "ID ordine",
+        "items": "Articoli",
+        "date": "Data",
+        "status": "Stato",
+        "revenue": "Ricavi",
+        "total": "Totale"
+      },
+      "status": {
+        "invoiced": "Fatturato",
+        "paid": "Pagato"
+      },
+      "export": {
+        "pdf": "Esporta PDF",
+        "excel": "Esporta Excel",
+        "asPdf": "Esporta come PDF",
+        "asExcel": "Esporta come Excel",
+        "downloadOptions": "Opzioni download"
+      },
+      "error": {
+        "missingInfo": "Informazioni obbligatorie mancanti."
+      }
+    },
+    "customerProfile": {
+      "newCustomer": "Nuovo cliente",
+      "noDescription": "Nessuna descrizione disponibile.",
+      "noAddress": "Nessun indirizzo fornito",
+      "noEmail": "Nessuna email",
+      "noPhone": "Nessun telefono",
+      "chart": {
+        "title": "Analisi vendite",
+        "weekly": "Settimanale",
+        "monthly": "Mensile",
+        "annually": "Annuale"
+      },
+      "stats": {
+        "orders": "Ordini",
+        "revenue": "Ricavi",
+        "revenueHint": "Consegnato · Pagato",
+        "lastOrder": "Ultimo ordine",
+        "ordersPlaced": "Ordini effettuati",
+        "ordersValue": "{{count}} ordini",
+        "totalRevenue": "Ricavi totali",
+        "revenueHintFull": "Consegnato · Fatturato · Pagato",
+        "lastOrdered": "Ultimo ordine"
+      },
+      "error": {
+        "missingInfo": "Informazioni obbligatorie mancanti.",
+        "notFound": "Cliente non trovato.",
+        "couldNotLoad": "Impossibile caricare il cliente."
+      }
+    },
+    "editCustomerProfile": {
+      "title": "Modifica cliente",
+      "save": "Salva",
+      "saving": "Salvataggio...",
+      "goBack": "Torna indietro",
+      "noData": "Nessun dato cliente trovato.",
+      "addressNotAvailable": "Indirizzo non disponibile",
+      "tagsTitle": "Etichette",
+      "form": {
+        "accountNumber": "Numero account cliente",
+        "description": "Descrizione interna"
+      },
+      "tags": {
+        "newCustomer": "Nuovo cliente",
+        "loyalCustomer": "Cliente fedele",
+        "atRiskCustomer": "Cliente a rischio",
+        "preferredCustomer": "Cliente preferito",
+        "nearbyCustomer": "Cliente vicino",
+        "highlyEngaged": "Molto coinvolto",
+        "inactiveCustomer": "Cliente inattivo",
+        "reactivatedCustomer": "Cliente riattivato"
+      },
+      "error": {
+        "failedToSave": "Salvataggio modifiche non riuscito.",
+        "prefix": "Errore: "
+      }
+    },
+    "addCustomer": {
+      "title": {
+        "menu": "Aggiungi cliente",
+        "search": "Cerca sulla piattaforma",
+        "import": "Importa da Excel",
+        "manual": "Aggiungi cliente"
+      },
+      "menu": {
+        "prompt": "Come vuoi aggiungere un cliente?",
+        "searchTitle": "Cerca sulla piattaforma",
+        "searchDesc": "Trova ristoranti già registrati su SupplyChef",
+        "manualTitle": "Aggiungi manualmente",
+        "manualDesc": "Inserisci i dettagli del cliente e invia un invito WhatsApp",
+        "importTitle": "Importa da Excel",
+        "importDesc": "Carica un elenco di clienti in blocco"
+      },
+      "search": {
+        "placeholder": "Cerca per nome attività…",
+        "noResults": "Nessun cliente trovato sulla piattaforma",
+        "addManuallyInstead": "Aggiungi manualmente →",
+        "connected": "Connesso",
+        "connect": "Connetti",
+        "typeToSearch": "Digita almeno 2 caratteri per cercare"
+      },
+      "import": {
+        "step1Title": "Scarica il modello",
+        "step1Hint1": "Menu a tendina per tipo attività e contatto preferito inclusi",
+        "step1Hint2": "Apri con Excel, Google Sheets o LibreOffice",
+        "step2Title": "Compila i tuoi clienti",
+        "step2Hint1": "Nome attività, nome contatto e telefono sono obbligatori",
+        "step2Hint2": "Invito WhatsApp inviato automaticamente se preferito",
+        "step2Hint3": "Elimina la riga di esempio prima di caricare",
+        "step3Title": "Carica il file completato",
+        "preparing": "Preparazione…",
+        "downloadTemplate": "Scarica modello",
+        "dropFile": "Trascina qui il file",
+        "resultSuccess": "Importazione completata",
+        "resultFailed": "Importazione non riuscita",
+        "imported": "Importato",
+        "skipped": "Saltato",
+        "failed": "Non riuscito",
+        "rowsWithIssues": "{{count}} righe con problemi",
+        "row": "Riga {{n}}",
+        "importMore": "Importa altro",
+        "done": "Fatto",
+        "importing": "Importazione…",
+        "importCustomers": "Importa clienti",
+        "invalidFile": "Carica un file .xlsx.",
+        "importFailed": "Importazione non riuscita."
+      },
+      "manual": {
+        "contactName": "Nome contatto",
+        "contactNamePlaceholder": "Inserisci il nome del contatto",
+        "email": "Email",
+        "emailPlaceholder": "Inserisci indirizzo email",
+        "code": "Codice",
+        "phoneNumber": "Numero di telefono",
+        "phoneNumberPlaceholder": "612345678",
+        "preferredContact": "Metodo di contatto preferito",
+        "whatsAppNote": "Verrà inviato un invito tramite WhatsApp",
+        "businessName": "Nome attività",
+        "businessNamePlaceholder": "Inserisci il nome dell'attività",
+        "deliveryAddress": "Indirizzo di consegna",
+        "deliveryAddressPlaceholder": "Inserisci l'indirizzo di consegna",
+        "accountNumber": "Numero account",
+        "accountNumberPlaceholder": "ACC-001",
+        "summary": "Riepilogo",
+        "summaryContact": "Contatto",
+        "summaryPhone": "Telefono",
+        "summaryVia": "Tramite",
+        "next": "Avanti",
+        "addCustomer": "Aggiungi cliente",
+        "sendWhatsApp": "+ invia WhatsApp"
+      },
+      "success": {
+        "title": "Cliente aggiunto!",
+        "subtitle": "Invito inviato tramite WhatsApp",
+        "connected": "{{name}} aggiunto ai tuoi clienti!",
+        "addedWhatsApp": "Cliente aggiunto e invito WhatsApp inviato!",
+        "added": "Cliente aggiunto con successo!"
+      },
+      "error": {
+        "alreadyConnected": "Già connesso a questo cliente.",
+        "failedToConnect": "Connessione non riuscita. Riprova.",
+        "invalidFileType": "Carica un file .xlsx, .xls, .csv o .ods.",
+        "importFailed": "Importazione non riuscita.",
+        "fillContactAndPhone": "Inserisci il nome del contatto e il numero di telefono.",
+        "businessNameRequired": "Il nome dell'attività è obbligatorio."
+      }
+    },
+    "chatScreen": {
+      "you": "Tu",
+      "them": "Loro",
+      "me": "IO",
+      "goBack": "Torna indietro",
+      "orderGuide": "Guida ordini",
+      "noMessages": "Ancora nessun messaggio",
+      "messages": "Messaggi",
+      "tapToOpen": "Tocca per aprire",
+      "header": {
+        "online": "Online",
+        "call": "Chiama",
+        "orderHistory": "Storico ordini",
+        "more": "Altro"
+      },
+      "empty": {
+        "title": "Ancora nessun messaggio",
+        "subtitle": "I messaggi e gli ordini del cliente appariranno qui."
+      },
+      "reply": {
+        "voiceMessage": "🎤 Messaggio vocale",
+        "photo": "📷 Foto",
+        "document": "Documento"
+      },
+      "sidebar": {
+        "conversations": "Conversazioni",
+        "selectHint": "Seleziona una conversazione dall'elenco",
+        "customerLabel": "Cliente",
+        "quickActions": "Azioni rapide",
+        "viewOrders": "Vedi ordini",
+        "orderGuide": "Guida ordini",
+        "chatSettings": "Impostazioni chat"
+      },
+      "error": {
+        "supplierNotFound": "Account fornitore non trovato.",
+        "noConversation": "Nessuna conversazione trovata con questo cliente.",
+        "failedToLoad": "Caricamento conversazione non riuscito."
+      }
+    },
+    "customerOrderHistory": {
+      "title": "Storico ordini",
+      "titleWithCustomer": "Storico ordini — {{name}}",
+      "search": {
+        "placeholder": "Cerca per numero ordine o articolo"
+      },
+      "status": {
+        "all": "Tutti",
+        "confirmed": "Confermato",
+        "pending": "In attesa",
+        "delivered": "Consegnato",
+        "canceled": "Annullato"
+      },
+      "timeFilter": {
+        "all": "Tutti",
+        "today": "Oggi",
+        "thisWeek": "Questa settimana",
+        "thisMonth": "Questo mese",
+        "custom": "Personalizzato"
+      },
+      "orders": {
+        "count": "{{count}} ordini",
+        "number": "Ordine #{{number}}",
+        "deliverBy": "Consegna entro {{date}}",
+        "moreItems": "+{{count}} altri articoli",
+        "itemCount": "{{count}} articolo/i",
+        "viewDetails": "Vedi dettagli"
+      },
+      "empty": {
+        "title": "Nessun ordine trovato",
+        "description": "Questo cliente non ha ancora effettuato ordini con te."
+      },
+      "datePicker": {
+        "title": "Seleziona intervallo di date",
+        "startDate": "Data inizio",
+        "endDate": "Data fine",
+        "cancel": "Annulla",
+        "apply": "Applica"
+      },
+      "error": {
+        "missingData": "Dati obbligatori mancanti."
+      }
+    },
+    "supplierOrderDetails": {
+      "loading": "Caricamento dettagli ordine...",
+      "theRestaurant": "il ristorante",
+      "waiting": "✏ In attesa della risposta di {{name}}…",
+      "waitingStandalone": "✏ Ordine inviato per approvazione — in attesa di {{name}}…",
+      "error": {
+        "title": "Qualcosa è andato storto",
+        "noId": "Nessun ID ordine fornito.",
+        "notFound": "Ordine non trovato.",
+        "goBack": "Torna indietro"
+      },
+      "header": {
+        "orderDetails": "Dettagli ordine",
+        "orderFrom": "Ordine da",
+        "unknownRestaurant": "Ristorante sconosciuto",
+        "editOrder": "Modifica questo ordine"
+      },
+      "sections": {
+        "orderSummary": "Riepilogo ordine",
+        "deliveryDetails": "Dettagli consegna",
+        "itemCount": "{{count}} articoli"
+      },
+      "table": {
+        "item": "Articolo",
+        "qty": "Qtà",
+        "tva": "IVA",
+        "subtotal": "Subtotale",
+        "unitPrice": "Prezzo unitario",
+        "total": "Totale",
+        "was": "era {{qty}} {{unit}}"
+      },
+      "delivery": {
+        "address": "Indirizzo",
+        "date": "Data",
+        "arrival": "Arrivo"
+      },
+      "note": {
+        "label": "Nota"
+      },
+      "activityLog": {
+        "title": "Registro attività"
+      },
+      "tva": {
+        "subtotalHT": "Subtotale IVA esclusa",
+        "label": "IVA",
+        "rateOnBase": "IVA {{rate}}% su {{base}}",
+        "totalTva": "Totale IVA",
+        "totalTTC": "Totale IVA inclusa"
+      },
+      "actions": {
+        "updating": "Aggiornamento…"
+      },
+      "editModal": {
+        "title": "Modifica ordine",
+        "subtitle": "Le modifiche richiedono l'approvazione del ristorante prima di procedere",
+        "deliveryDate": "Data di consegna",
+        "deliveryTime": "Orario di consegna",
+        "noteLabel": "Nota (opzionale)",
+        "notePlaceholder": "Istruzioni speciali per il ristorante...",
+        "approvalNote": "Dopo il salvataggio, il ristorante deve approvare queste modifiche prima che l'ordine proceda.",
+        "cancel": "Annulla",
+        "saveApproval": "✓ Salva e invia per approvazione"
+      },
+      "resolveDialog": {
+        "title": "Risolvi disputa",
+        "subtitle": "Scegli come risolvere questo con il ristorante.",
+        "cancel": "Annulla",
+        "confirm": "Conferma risoluzione"
+      }
+    },
+    "editOrder": {
+      "title": "Modifica ordine",
+      "addProduct": "Aggiungi prodotto",
+      "deliveryDate": "Data di consegna",
+      "messageLabel": "Messaggio per aggiornamenti",
+      "messagePlaceholder": "Scrivi un messaggio al tuo cliente..",
+      "openChat": "Apri chat",
+      "cancel": "Annulla",
+      "update": "Aggiorna",
+      "updating": "Aggiornamento...",
+      "error": {
+        "noId": "Nessun ID ordine fornito.",
+        "notFound": "Ordine non trovato.",
+        "notFoundStatic": "Ordine non trovato nei dati.",
+        "prefix": "Errore: "
+      }
+    },
+    "addProductOverlay": {
+      "title": "Aggiungi prodotti",
+      "searchPlaceholder": "Cerca prodotti...",
+      "loading": "Caricamento prodotti...",
+      "addButton": "Aggiungi ({{count}}) prodotti"
+    },
+    "supplierProfile": {
+      "title": "Crea il tuo profilo fornitore",
+      "description": "Configuriamo la tua attività di fornitore. Compila i dettagli per creare il tuo nuovo profilo aziendale.",
+      "creating": "Creazione in corso...",
+      "createButton": "Crea la mia attività",
+      "form": {
+        "businessName": "Nome attività",
+        "businessNamePlaceholder": "Inserisci il nome della tua attività",
+        "businessAddress": "Indirizzo attività",
+        "businessAddressPlaceholder": "Inserisci l'indirizzo della tua attività",
+        "supplierTypeQuestion": "Che tipo di fornitore sei?"
+      },
+      "types": {
+        "producer": {
+          "title": "Produttore",
+          "description": "Coltivi o produci i tuoi prodotti."
+        },
+        "distributor": {
+          "title": "Distributore",
+          "description": "Distribuisci prodotti di vari produttori."
+        }
+      },
+      "error": {
+        "failedToCreate": "Creazione attività non riuscita. Riprova."
+      }
+    },
+    "supplierCatalog": {
+      "nav": {
+        "defaultTitle": "Catalogo",
+        "productCount": "{{count}} prodotto/i"
+      },
+      "search": {
+        "placeholder": "Cerca un prodotto…"
+      },
+      "actions": {
+        "addManually": "Aggiungi manualmente",
+        "uploadInvoice": "Carica fattura"
+      },
+      "categories": {
+        "all": "Tutti"
+      },
+      "empty": {
+        "noResults": "Nessun risultato per \"{{query}}\"",
+        "noProducts": "Nessun prodotto disponibile",
+        "hint": "Prova un'altra categoria o ricerca"
+      },
+      "cart": {
+        "itemCount": "{{count}} articolo/i",
+        "browseCatalog": "Sfoglia catalogo",
+        "sendOrder": "Invia ordine"
+      },
+      "error": {
+        "noSupplier": "Nessun fornitore valido selezionato.",
+        "supplierNotFound": "Fornitore non trovato. Controlla l'ID.",
+        "unexpected": "Errore imprevisto. Riprova."
+      }
+    },
+    "categoryProducts": {
+      "title": "{{supplier}} — {{category}}",
+      "noImage": "Nessuna immagine",
+      "search": {
+        "placeholder": "Cerca.."
+      },
+      "actions": {
+        "addManually": "Aggiungi prodotto manualmente",
+        "uploadInvoice": "Carica fattura"
+      },
+      "tabs": {
+        "all": "Tutti gli articoli",
+        "frequentlyOrdered": "Ordinati frequentemente"
+      },
+      "empty": {
+        "noProducts": "Nessun prodotto trovato per questa categoria.",
+        "noFrequent": "Nessun prodotto ordinato frequentemente.",
+        "addNew": "Aggiungi nuovo prodotto"
+      },
+      "cart": {
+        "itemCount": "{{count}} articoli",
+        "browseCatalog": "Sfoglia catalogo",
+        "sendOrder": "Invia ordine"
+      },
+      "error": {
+        "noSupplier": "Nessun fornitore selezionato. Torna indietro e seleziona un fornitore.",
+        "invalidSupplierId": "Formato ID fornitore non valido. Torna indietro e seleziona un fornitore valido.",
+        "supplierNotFound": "Fornitore non trovato. Torna indietro e seleziona un fornitore valido."
+      }
+    },
+    "supplierProfileInfo": {
+      "loading": "Caricamento...",
+      "cutoffAt": "Limite alle {{time}}",
+      "minimumOrder": "Ordine minimo",
+      "deliveryFees": "Spese di consegna",
+      "contactInfo": "Informazioni di contatto",
+      "browseCategories": "Sfoglia categorie",
+      "browseCatalog": "Sfoglia catalogo",
+      "delivery": {
+        "days": "Giorni di consegna",
+        "cutoff": "Orario limite"
+      },
+      "error": {
+        "prefix": "Errore: ",
+        "noSupplierId": "ID fornitore non trovato nell'URL.",
+        "noActiveBusiness": "Nessuna attività attiva. Seleziona un'attività.",
+        "failedToFetch": "Recupero profilo fornitore non riuscito."
+      }
+    },
+    "inventoryDashboard": {
+      "title": "Dashboard inventario",
+      "search": {
+        "placeholder": "Cerca nell'inventario..."
+      },
+      "stats": {
+        "totalItems": "Totale articoli",
+        "totalValue": "Valore totale",
+        "lowStock": "Articoli stock basso",
+        "expiringSoon": "In scadenza"
+      },
+      "chart": {
+        "title": "Movimenti inventario",
+        "week": "Settimana",
+        "month": "Mese",
+        "incoming": "In entrata",
+        "outgoing": "In uscita"
+      },
+      "transactions": {
+        "title": "Transazioni recenti",
+        "viewAll": "Vedi tutto",
+        "noActivity": "Nessuna attività recente",
+        "unknownItem": "Articolo sconosciuto",
+        "orderReceived": "Ordine ricevuto",
+        "wasteLogged": "Spreco registrato",
+        "stockAdjusted": "Stock aggiustato",
+        "by": "da {{user}}"
+      },
+      "categories": {
+        "title": "Categorie",
+        "uncategorized": "Non categorizzato",
+        "itemCount": "{{count}} articoli • {{value}}"
+      },
+      "error": {
+        "loadFailed": "Caricamento dati inventario non riuscito. Riprova.",
+        "retry": "Riprova"
+      }
+    },
+    "warehouseSetup": {
+      "title": "Aggiungi il tuo magazzino",
+      "description": "Tutti i prodotti dell'inventario verranno stoccati manualmente o automaticamente in questo magazzino.",
+      "addMoreBusiness": "Aggiungi altra attività",
+      "createBusiness": "Crea la mia attività",
+      "form": {
+        "warehouseName": {
+          "label": "Nome magazzino",
+          "placeholder": "Inserisci il nome del magazzino"
+        },
+        "warehouseLocation": {
+          "label": "Posizione magazzino",
+          "placeholder": "Inserisci l'indirizzo del magazzino"
+        },
+        "deliverToLocation": {
+          "title": "Consegna i tuoi ordini in questa posizione"
+        }
+      }
+    },
+    "restaurantOrderDetails": {
+      "loading": "Caricamento dettagli ordine...",
+      "waiting": "In attesa di {{name}}...",
+      "header": {
+        "orderFrom": "Ordine da",
+        "supplier": "Fornitore",
+        "yourRestaurant": "Il tuo ristorante",
+        "whatsappOrder": "📲 Ordine WhatsApp"
+      },
+      "sections": {
+        "orderSummary": "Riepilogo ordine",
+        "deliveryDetails": "Dettagli consegna"
+      },
+      "table": {
+        "item": "Articolo",
+        "qty": "Qtà",
+        "unitPrice": "Prezzo unitario",
+        "tva": "IVA",
+        "total": "Totale",
+        "ordered": "ordinato {{qty}} {{unit}}"
+      },
+      "delivery": {
+        "address": "Indirizzo",
+        "date": "Data",
+        "arrival": "Arrivo",
+        "note": "Nota"
+      },
+      "tva": {
+        "subtotalHT": "Subtotale IVA esclusa",
+        "label": "IVA",
+        "rateOnBase": "IVA {{rate}}% su {{base}}",
+        "totalTva": "Totale IVA",
+        "totalTTC": "Totale IVA inclusa"
+      },
+      "activityLog": {
+        "title": "Registro attività"
+      },
+      "note": {
+        "title": "Aggiungi una nota",
+        "placeholder": "es. 3 bottiglie di olio d'oliva mancanti...",
+        "cancel": "Annulla",
+        "submit": "Invia nota",
+        "sent": "Nota inviata.",
+        "sendFailed": "Invio nota non riuscito."
+      },
+      "actions": {
+        "updating": "Aggiornamento...",
+        "canceled": "Ordine annullato.",
+        "delivered": "Consegna confermata.",
+        "invoiced": "Ordine segnato come fatturato.",
+        "paid": "Ordine segnato come pagato.",
+        "changesAccepted": "Modifiche accettate.",
+        "changesRejected": "Modifiche rifiutate.",
+        "receiptConfirmed": "Ricevuta confermata.",
+        "issueReported": "Problema segnalato.",
+        "qtyApproved": "Quantità approvate.",
+        "qtyDisputed": "Quantità contestate.",
+        "reorderSoon": "Riordina disponibile a breve.",
+        "actionFailed": "Azione non riuscita. Riprova."
+      },
+      "banners": {
+        "editPending": {
+          "title": "Il fornitore ha modificato il tuo ordine",
+          "subtitle": "Esamina le modifiche di seguito, poi accettale o rifiutale.",
+          "noDetails": "Riepilogo modifiche non disponibile.",
+          "deliveryChanges": "Modifiche consegna",
+          "itemChanges": "Modifiche articoli",
+          "removed": "Rimosso",
+          "added": "Aggiunto",
+          "originalTotal": "Totale IVA inclusa originale",
+          "newTotal": "Nuovo totale IVA inclusa"
+        },
+        "partialReview": {
+          "title": "Esamina consegna parziale",
+          "subtitle": "Il fornitore ha consegnato meno articoli del previsto.",
+          "adjustedTotal": "Totale IVA inclusa aggiustato"
+        },
+        "invoiced": {
+          "title": "Fattura ricevuta",
+          "subtitle": "Segna come pagato una volta saldato questo importo.",
+          "due": "Da pagare"
+        }
+      },
+      "error": {
+        "noId": "Nessun ID ordine specificato.",
+        "notFound": "Ordine non trovato.",
+        "backToOrders": "Torna agli ordini"
+      }
+    },
+    "bulkImportModal": {
+      "header": {
+        "title": "Importazione in blocco prodotti",
+        "subtitle": "Carica Excel per aggiungere più prodotti contemporaneamente"
+      },
+      "steps": {
+        "step1": {
+          "title": "Scarica il modello",
+          "hint1": "Tutte le 11 categorie prodotto come menu a tendina",
+          "hint2": "Tutte le unità come menu a tendina",
+          "hint3": "Le tue aliquote IVA come menu a tendina",
+          "hint4": "Apri con Microsoft Excel o LibreOffice per i migliori risultati",
+          "preparing": "Preparazione…",
+          "downloadButton": "Scarica modello"
+        },
+        "step2": {
+          "title": "Compila i tuoi prodotti",
+          "hint1": "Le colonne contrassegnate con * sono obbligatorie",
+          "hint2": "Le nuove categorie verranno aggiunte automaticamente al catalogo",
+          "hint3": "Elimina la riga di esempio prima di caricare",
+          "hint4": "I nomi prodotto duplicati verranno saltati"
+        },
+        "step3": {
+          "title": "Carica il file completato"
+        }
+      },
+      "upload": {
+        "dropHere": "Trascina qui il file Excel",
+        "orBrowse": "o clicca per sfogliare · .xlsx / .xls",
+        "clickToChange": "Clicca per cambiare"
+      },
+      "footer": {
+        "cancel": "Annulla",
+        "importing": "Importazione…",
+        "importButton": "Importa prodotti"
+      },
+      "results": {
+        "nothingFound": "Nessun prodotto trovato nel file",
+        "failed": "Importazione non completata",
+        "complete": "Importazione completata",
+        "nothingHint": "Assicurati di aver aggiunto prodotti sotto la riga di intestazione e di aver eliminato la riga di esempio.",
+        "imported": "Importato",
+        "skipped": "Saltato",
+        "failedLabel": "Non riuscito",
+        "newCategories": "{{count}} nuova/e categoria/e aggiunta/e al tuo catalogo",
+        "rowsWithIssues": "{{count}} riga/e con problemi",
+        "row": "Riga {{n}}",
+        "importMore": "Importa altro",
+        "done": "Fatto"
+      },
+      "toast": {
+        "templateDownloaded": "Modello scaricato!"
+      },
+      "error": {
+        "noActiveBusiness": "Nessuna attività attiva trovata.",
+        "templateFailed": "Generazione modello non riuscita. Riprova.",
+        "invalidFile": "Carica un file Excel (.xlsx o .xls).",
+        "noSupplier": "Record fornitore interno non trovato.",
+        "importFailed": "Importazione non riuscita. Riprova."
+      }
+    },
+    "connectionMonitor": {
+      "status": {
+        "connected": "Connesso a Supabase",
+        "disconnected": "Disconnesso da Supabase",
+        "reconnecting": "Riconnessione a Supabase...",
+        "error": "Errore connessione Supabase"
+      },
+      "actions": {
+        "refresh": "Aggiorna connessione",
+        "showDetails": "Mostra dettagli",
+        "hideDetails": "Nascondi dettagli",
+        "close": "Chiudi",
+        "forceReconnect": "Forza riconnessione",
+        "runDiagnostics": "Esegui diagnostica",
+        "diagnosticsLogged": "Risultati diagnostica registrati nella console"
+      },
+      "details": {
+        "status": "Stato:",
+        "latency": "Latenza:",
+        "latencyMs": "{{ms}}ms",
+        "lastChecked": "Ultimo controllo:",
+        "retryAttempt": "Tentativo di riconnessione:",
+        "retryOf": "{{count}} di {{max}}"
+      }
+    },
+    "supplierHome": {
+      "dashboard": "Dashboard fornitore",
+      "insight": {
+        "label": "Suggerimento intelligente",
+        "analysing": "Analisi dei dati di vendita…",
+        "noOrders": "Nessun ordine registrato per questo periodo. Condividi il tuo catalogo per attirare acquirenti.",
+        "loyaltyTip": "{{name}} ha generato il {{share}}% dei tuoi ricavi confermati — considera un programma fedeltà.",
+        "topProduct": "\"{{name}}\" guida tutti i prodotti con il {{pct}}% degli articoli consegnati — monitora i livelli di stock.",
+        "deliveryWarning": "Il tasso di consegna è del {{rate}}% — sotto l'obiettivo del 90%. Rivedi le consegne in sospeso.",
+        "deliveryGood": "Il tasso di consegna è solido al {{rate}}%. Continua così e verifica lo stock dei prodotti principali."
+      },
+      "metrics": {
+        "allStatuses": "tutti gli stati",
+        "salesSub": "consegnato + fatturato + pagato",
+        "avgSub": "per ordine completato",
+        "pendingSub": "non ancora confermato"
+      },
+      "keyMetrics": {
+        "title": "Metriche chiave",
+        "avgOrderValue": "Valore medio ordine",
+        "avgOrderValueTip": "Vendite totali ÷ ordini completati (consegnati/fatturati/pagati)",
+        "pendingRevenue": "Ricavi in sospeso",
+        "pendingRevenueTip": "SOMMA dei totali DOVE stato = 'in attesa'",
+        "deliveryRate": "Tasso di consegna",
+        "deliveryRateTip": "(consegnato + fatturato + pagato) ÷ totale ordini × 100",
+        "perCompleted": "per ordine completato",
+        "atRisk": "a rischio",
+        "allClear": "tutto ok",
+        "aboveTarget": "sopra l'obiettivo",
+        "belowTarget": "sotto l'obiettivo del 90%"
+      },
+      "customers": {
+        "noData": "Nessun ordine consegnato in questo periodo",
+        "topBuyer": "miglior acquirente"
+      },
+      "sales": {
+        "noData": "Nessuna vendita confermata in questo periodo",
+        "peakDay": "Giorno di punta"
+      },
+      "products": {
+        "noData": "Nessun dato prodotto in questo periodo",
+        "donutLabel": "ORDINI",
+        "donutTooltip": "delle qtà consegnate"
+      },
+      "delivery": {
+        "title": "Performance consegne",
+        "formula": "(consegnato + fatturato + pagato) ÷ tutti gli ordini",
+        "completed": "Completati",
+        "belowTarget": "Sotto l'obiettivo del 90%. Rivedi le consegne in sospeso per ridurre il tasso di abbandono.",
+        "aboveTarget": "Il tasso puntuale è sopra l'obiettivo del 90%. Ottimo lavoro."
+      }
+    },
+    "notificationPage": {
+      "title": "Notifica",
+      "selectPrompt": "Seleziona una notifica per vedere i dettagli",
+      "filters": {
+        "all": "Tutte",
+        "orders": "Ordini",
+        "invitations": "Inviti",
+        "others": "Altro"
+      },
+      "types": {
+        "orderCanceled": "Ordine annullato",
+        "orderReceived": "Ordine ricevuto"
+      },
+      "sampleDescription": "Il tuo ordine #1049 da Seafood Direct è stato confermato.",
+      "sampleTime": {
+        "tenMin": "10 minuti fa",
+        "twentyTwoMin": "22 minuti fa"
+      }
+    }
+  }

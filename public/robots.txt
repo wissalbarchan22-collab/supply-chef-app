@@ -1,0 +1,9 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow sensitive routes
+Disallow: /settings
+Disallow: /orders
+Disallow: /restaurant
+Disallow: /supplier

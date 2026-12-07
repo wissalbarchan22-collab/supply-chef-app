@@ -1,0 +1,2 @@
+ALTER TABLE businesses
+ADD COLUMN is_owner BOOLEAN DEFAULT FALSE;

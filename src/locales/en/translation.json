@@ -1,0 +1,3203 @@
+{
+  "app": {
+    "title": "My Application"
+  },
+  "button": {
+    "submit": "Submit",
+    "cancel": "Cancel"
+  },
+  "language": {
+    "english": "English",
+    "french": "French"
+  },
+  "general": {
+    "backButton": "Back",
+    "viewAllButton": "View All",
+    "continueButton": "Continue",
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "add": "Add",
+    "saveChanges": "Save Changes",
+    "cancel": "Cancel",
+    "errorFetchingData": "Error fetching data. Please try again.",
+    "notAvailable": "Not Available",
+    "save": "Save",
+    "optional": "Optional",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "error": {
+    "connection": "Unable to connect to the server. Please check your internet connection and try again.",
+    "emailInUse": "This email is already registered. Please use a different email or sign in.",
+    "unexpected": "An unexpected error occurred. Please try again."
+  },
+  "today": "Today",
+  "thisWeek": "This Week",
+  "thisMonth": "This Month",
+  "other": "Other",
+  "ordersSummary": "Orders Summary",
+  "totalOrders": "Total Orders",
+  "totalSales": "Total Sales",
+  "avgOrder": "Avg. Order",
+  "pendingRev": "Pending Rev.",
+  "confirmed": "Confirmed",
+  "pending": "Pending",
+  "canceled": "Cancelled",
+  "topCustomers": "Top Customers",
+  "salesInsights": "Sales Insights",
+  "mostOrderedProducts": "Most Ordered Products",
+  "auth": {
+    "accountSetup": {
+      "title": "Set Up Your Account Profile",
+      "description": "Creating your profile helps us tailor the app to your needs and ensures smooth communication with your suppliers and customers.",
+      "form": {
+        "fullName": {
+          "label": "Full name",
+          "placeholder": "Enter your first name and last name"
+        },
+        "email": {
+          "label": "Email address",
+          "placeholder": "Enter your email address"
+        },
+        "phone": {
+          "label": "Phone number",
+          "placeholder": "Enter your phone number"
+        },
+        "terms": {
+          "prefix": "I agree to the",
+          "termsLink": "Terms & Conditions",
+          "and": "and",
+          "privacyLink": "Privacy Policy"
+        },
+        "password": {
+          "label": "Password",
+          "placeholder": "Create a password"
+        }
+      },
+      "error": {
+        "userRegistrationFailed": "User registration failed.",
+        "termsRequired": "You must accept the terms to continue."
+      }
+    },
+    "joinTeam": {
+      "title": "Join Your Team",
+      "description": "Enter the invite code provided by your team administrator to join their business.",
+      "form": {
+        "inviteCodeLabel": "Invite Code",
+        "inviteCodePlaceholder": "Enter invite code"
+      },
+      "button": {
+        "join": "Join Team"
+      }
+    },
+    "verification": {
+      "title": "Verify Your Phone Number",
+      "description": "We've sent a verification code to your phone. Please enter it below to continue.",
+      "noCode": "Didn't receive the code?",
+      "backButton": "Back",
+      "verifyButton": "Verify",
+      "resendButton": "Resend",
+      "button": {
+        "verify": "Verify",
+        "resend": "Resend"
+      }
+    }
+  },
+  "login": {
+    "title": "LOG IN OR SIGN UP",
+    "mobile": "Mobile",
+    "morocco": "Morocco",
+    "or": "or",
+    "continueWithEmail": "CONTINUE WITH EMAIL",
+    "createAccount": "Create an account / Sign up",
+    "help": "HELP",
+    "next": "NEXT",
+    "back": "Back",
+    "codeSent": "WE SENT YOU A CODE",
+    "enterCodeSentTo": "Enter the code sent to",
+    "enterPhoneNumber": "Please enter your phone number.",
+    "enterVerificationCode": "Please enter the verification code.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Enter your email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "loggingIn": "Logging in...",
+    "loginButton": "Log In",
+    "verifyEmailInfo": "Please verify your email before logging in.",
+    "failedToRetrieveRole": "Failed to retrieve user role."
+  },
+  "onboarding": {
+    "slides": {
+      "slide1": {
+        "title": "Receive & Track Orders Easily",
+        "description": "Manage all your customer orders in one place. Get real-time insights on your sales to optimize your supply chain."
+      },
+      "slide2": {
+        "title": "Stay on Top of Your Stock",
+        "description": "Monitor inventory levels and reduce waste effortlessly. Keep your restaurant running smoothly with real-time tracking."
+      },
+      "slide3": {
+        "title": "Find the Best Suppliers",
+        "description": "Compare prices and explore the latest deals in our marketplace. Maximize your savings with every order."
+      },
+      "slide4": {
+        "title": "Order Smarter, Not Harder",
+        "description": "Place orders effortlessly. Send via Email, WhatsApp, or SMS, and scan invoices right in the app's chat."
+      }
+    },
+    "button": {
+      "getStarted": "Get Started",
+      "next": "Next"
+    },
+    "businessType": {
+      "title": "Select Your Business Type",
+      "description": "Pick the option that best describes your business to tailor the app experience.",
+      "supplierOption": {
+        "label": "Supplier, Producer",
+        "description": "For businesses that supply products or ingredients to restaurants, cafes, bars, or similar establishments."
+      },
+      "restaurantOption": {
+        "label": "Restaurant, Cafe",
+        "description": "For food service businesses that prepare and serve food or drinks to customers."
+      }
+    },
+    "businessSetup": {
+      "title": "Choose Your Business Setup",
+      "description": "Are you starting fresh or joining an existing team? Choose how you want to get started.",
+      "createOption": {
+        "label": "Create New Business",
+        "description": "Build your own business profile from scratch."
+      },
+      "joinOption": {
+        "label": "Join Existing Team",
+        "description": "Connect with your team to manage orders together."
+      },
+      "addMoreBusinessButton": "Add More Business",
+      "createBusinessButton": "Create My Business"
+    }
+  },
+  "restaurantProfile": {
+    "title": "Create Your Restaurant Profile",
+    "description": "Let's get your restaurant up and running. Fill in the details to create your new business profile.",
+    "error": {
+      "authMissing": "Authentication or signup data missing. Please sign in again.",
+      "signupDataMissing": "Could not retrieve signup data. Please try signing in again.",
+      "createBusinessFailed": "Failed to create business profile",
+      "setupFailedPrefix": "Failed to complete setup: "
+    },
+    "form": {
+      "restaurantName": {
+        "label": "Restaurant name",
+        "placeholder": "Enter your restaurant name"
+      },
+      "deliveryAddress": {
+        "label": "Delivery address",
+        "placeholder": "Enter your restaurant address"
+      },
+      "stockLocation": {
+        "title": "Set where you will stock your inventory",
+        "restaurant": {
+          "label": "Stock products at my restaurant",
+          "description": "Store your inventory directly at your restaurant location."
+        },
+        "warehouse": {
+          "label": "Stock products at my warehouse",
+          "description": "Store your inventory at your warehouse location."
+        }
+      }
+    },
+    "button": {
+      "createRestaurant": "Create My Restaurant"
+    }
+  },
+  "restaurantStockOverview": {
+    "ordersOverviewButton": "Orders Overview",
+    "stockOverviewButton": "Stock Overview",
+    "inventorySummaryTitle": "Inventory Summary",
+    "totalStockLabel": "Total Stock",
+    "totalValueLabel": "Total Value",
+    "lowStockSectionTitle": "Low stock",
+    "lowStockTable": {
+      "itemHeader": "Item",
+      "endDateHeader": "End date",
+      "quantityHeader": "Quantity"
+    },
+    "wasteSectionTitle": "Waste",
+    "wasteTable": {
+      "itemHeader": "Item",
+      "quantityHeader": "Quantity",
+      "valueHeader": "Value"
+    }
+  },
+  "homeScreen": {
+      "header": {
+        "logoAlt": "Restaurant",
+        "defaultName": "My Restaurant",
+        "chatAria": "Support chat",
+        "notificationsAria": "Notifications"
+      },
+      "period": {
+        "today": "Today",
+        "week": "Week",
+        "month": "Month"
+      },
+      "ordersSummary": {
+        "title": "Orders summary",
+        "totalOrdersLabel": "Total orders",
+        "totalValueLabel": "Total value"
+      },
+      "orderStatus": {
+        "confirmed": "Conf.",
+        "pending": "Pending",
+        "canceled": "Cancelled",
+        "delivered": "Delivered",
+        "edit_pending": "Edit Pending",
+        "processing": "Processing",
+        "shipped": "Shipped",
+        "partial_pending": "Partial Pending",
+        "partial_review": "Partial Review",
+        "disputed": "Disputed",
+        "invoiced": "Invoiced",
+        "paid": "Paid"
+      },
+      "banner": {
+        "dlcCritical": "critical expiry dates",
+        "atRisk": "at risk",
+        "articles": "items",
+        "belowThreshold": "below threshold",
+        "score": "Score",
+        "savings": "in savings"
+      },
+      "insights": {
+        "foodCost": "Food cost {{fc}}% — target {{target}}%",
+        "dlcCritical": "{{count}} critical expiry dates",
+        "budgetOver": "Budget +{{pct}}%",
+        "punctuality": "{{name}} punctuality {{score}}%",
+        "savings": "{{amount}} potential savings"
+      },
+      "kpi": {
+        "title": "Key indicators",
+        "spending": "Spending",
+        "budget": "budget",
+        "dlc": "Critical dates",
+        "dlcUseTonight": "Use tonight",
+        "none": "None",
+        "lowStock": "Low stock",
+        "lowStockSub": "Items below threshold",
+        "allOk": "All good",
+        "articles": "items",
+        "suppliers": "Suppliers",
+        "champions": "champion(s)",
+        "atRisk": "at risk",
+        "allReliable": "All reliable"
+      },
+      "spendChart": {
+        "title": "Costs vs budget",
+        "actual": "Actual",
+        "budget": "Budget",
+        "legendOk": "OK",
+        "legendOver": "Over budget",
+        "legendBudget": "Budget"
+      },
+      "priority": {
+        "title": "Priority reorders"
+      },
+      "decisions": {
+        "title": "Priority decisions",
+        "noAction": "No urgent actions",
+        "exp": "exp.",
+        "cta": "View plan"
+      },
+      "topProducts": {
+        "title": "Most consumed products",
+        "subtitle": "Purchase volume",
+        "top": "top",
+        "articles": "items",
+        "legend": {
+          "top": "Top product",
+          "others": "Others"
+        },
+        "tooltip": {
+          "spend": "Spending",
+          "qty": "Quantity",
+          "orders": "Orders"
+        },
+        "cmd": "order"
+      },
+      "savings": {
+        "title": "Potential savings",
+        "dlc": "Avoided expiries",
+        "perWeek": "/ week estimated"
+      },
+      "noData": "No data"
+    },
+  "procurementCosts": {
+    "title": "Procurements cost",
+    "label": "Procurement Costs"
+  },
+  "stockOverview": {
+    "loadingLowStock": "Loading low stock items...",
+    "fetchInventoryError": "Failed to fetch inventory data.",
+    "noLowStockItems": "No low stock items.",
+    "lowStockTable": {
+      "itemHeader": "Item",
+      "endDateHeader": "End date",
+      "quantityHeader": "Quantity"
+    },
+    "recentWasteSectionTitle": "Recent Waste",
+    "loadingWasteLogs": "Loading recent waste logs...",
+    "fetchWasteError": "Failed to fetch waste logs.",
+    "noRecentWasteLogs": "No recent waste logs.",
+    "wasteTable": {
+      "itemHeader": "Item",
+      "quantityHeader": "Quantity",
+      "valueHeader": "Value"
+    },
+    "addStockCount": {
+      "uploadImageHere": "Upload image here",
+      "browseButton": "Browse",
+      "productNameLabel": "Product name",
+      "searchProductPlaceholder": "Search for a product",
+      "typeToSearchPlaceholder": "Type to search products...",
+      "searchLoading": "Loading...",
+      "noProductsFound": "No products found",
+      "typeAtLeastTwoChars": "Type at least 2 characters to search products",
+      "createNewProductButton": "Create New Product: {{searchTerm}}",
+      "inventoryLabel": "Inventory",
+      "catalogLabel": "Catalog",
+      "availableLabel": "{{quantity}} {{unit}} available",
+      "storageAreaLabel": "Storage area",
+      "selectStoragePlaceholder": "Select storage",
+      "productCategoryLabel": "Product category",
+      "selectCategoryPlaceholder": "Select category",
+      "productQuantityLabel": "Product quantity",
+      "enterQuantityPlaceholder": "Enter quantity",
+      "pricePerUnitLabel": "Price per unit",
+      "totalValueLabel": "Total value",
+      "productBarcodeLabel": "Product barcode",
+      "scanOrEnterBarcodePlaceholder": "Scan or enter barcode",
+      "notificationsDescription": "Turn on notifications to get alerts for low stock, overstock, and product expiration",
+      "parLevelLabel": "Par level",
+      "enterParLevelPlaceholder": "Enter par level",
+      "minimumLevelLabel": "Minimum level",
+      "enterMinimumLevelPlaceholder": "Enter minimum level",
+      "expiryDateLabel": "Expiry date (Optional)",
+      "cancelButton": "Cancel",
+      "saveButton": "Save",
+      "productNameRequiredError": "Product name is required",
+      "storageAreaRequiredError": "Storage area is required",
+      "fetchInitialDataError": "Failed to load initial data. Please try again.",
+      "searchProductsError": "Error searching products.",
+      "saveStockCountError": "Failed to save stock count. Please try again.",
+      "userNotAuthenticatedError": "Failed to save stock count: User not authenticated.",
+      "stockCountSavedSuccess": "Stock count saved successfully!",
+      "editTitle": "Edit Item",
+      "editModeLabel": "Editing: {{name}}"
+    }
+  },
+  "addExternalSupplier": {
+    "title": "Add Supplier",
+    "successMessage": "Supplier Added!",
+    "lastMessage": "Started working with {{companyName}}",
+    "header": {
+      "search": "Search on Platform",
+      "import": "Import from Excel"
+    },
+    "menu": {
+      "prompt": "How would you like to add a supplier?",
+      "searchTitle": "Search on platform",
+      "searchDesc": "Find suppliers already registered on SupplyChef",
+      "manualTitle": "Add manually",
+      "manualDesc": "Enter supplier details step by step",
+      "importTitle": "Import from Excel",
+      "importDesc": "Upload a list of suppliers in bulk"
+    },
+    "search": {
+      "placeholder": "Search by supplier name…",
+      "noResults": "No suppliers found on platform",
+      "addManuallyInstead": "Add manually instead →",
+      "typeToSearch": "Type at least 2 characters to search",
+      "connected": "Connected",
+      "connect": "Connect",
+      "alreadyConnected": "Already connected to this supplier.",
+      "connectedSuccess": "{{name}} added to your suppliers!",
+      "connectFailed": "Failed to connect. Please try again.",
+      "emailInvitationNote": "Supplier added! Email invitation coming soon."
+    },
+    "import": {
+      "step1Title": "Download the template",
+      "step1Hint1": "Category and Contact Method dropdowns included",
+      "step1Hint2": "Open with Microsoft Excel or LibreOffice",
+      "step2Title": "Fill in your suppliers",
+      "step2Hint1": "Company Name and Category are required",
+      "step2Hint2": "Delete the example row before uploading",
+      "step3Title": "Upload completed file",
+      "dropFile": "Drop your Excel file here",
+      "orBrowse": "or click to browse",
+      "preparing": "Preparing…",
+      "downloadTemplate": "Download Template",
+      "resultSuccess": "Import complete",
+      "resultFailed": "Import failed",
+      "imported": "Imported",
+      "skipped": "Skipped",
+      "failed": "Failed",
+      "rowsWithIssues": "{{count}} rows with issues",
+      "row": "Row {{n}}",
+      "importMore": "Import more",
+      "done": "Done",
+      "importing": "Importing…",
+      "importSuppliers": "Import Suppliers",
+      "invalidFile": "Please upload an .xlsx file.",
+      "importFailed": "Import failed."
+    },
+    "image": {
+      "uploadPrompt": "Upload supplier logo",
+      "fileTypes": "JPG, PNG, WebP up to 5MB"
+    },
+    "step1": {
+      "companyLabel": "Company name",
+      "companyPlaceholder": "Enter company name",
+      "categoryTitle": "Product category",
+      "existingCustomerTitle": "Are you an existing customer?",
+      "yes": "Yes",
+      "no": "No",
+      "customerNumberLabel": "Customer number",
+      "customerNumberPlaceholder": "Enter your customer number",
+      "orderRecipientTitle": "Who receives the order?",
+      "salesRep": "Sales Rep",
+      "orderDesk": "Order Desk",
+      "both": "Both"
+    },
+    "step2": {
+      "salesRepNameLabel": "Sales rep name",
+      "salesRepNamePlaceholder": "Enter sales rep name",
+      "countryLabel": "Country code",
+      "phoneNumberLabel": "Phone number",
+      "phoneNumberPlaceholder": "Enter phone number",
+      "sendViaTitle": "How to send orders?",
+      "email": "Email",
+      "phoneCall": "Phone",
+      "sms": "SMS",
+      "whatsapp": "WhatsApp",
+      "salesRepEmailLabel": "Sales rep email",
+      "salesRepEmailPlaceholder": "Enter email address"
+    },
+    "step3": {
+      "title": "Order Guide Method",
+      "description": "How would you like to manage your order guide?",
+      "digitalFile": "Digital File",
+      "digitalFileDescription": "Upload a digital order guide",
+      "uploadPhoto": "Upload Photo",
+      "uploadPhotoDescription": "Take a photo of your order guide",
+      "manualEntry": "Enter manually instead"
+    },
+    "buttons": {
+      "next": "Next",
+      "addSupplier": "Add Supplier"
+    },
+    "error": {
+      "businessDataNotFound": "Business data not found.",
+      "logoUploadFailed": "Logo upload failed: {{message}}",
+      "addFailed": "Failed to add supplier."
+    }
+  },
+  "supplierCategories": {
+    "all": "All",
+    "seafood": "Seafood",
+    "bakeryAndPastry": "Bakery and Pastry",
+    "freshProduce": "Fresh Produce",
+    "meatAndPoultry": "Meat and Poultry",
+    "dairyAndEggs": "Dairy and Eggs",
+    "cerealsAndPasta": "Cereals and Pasta",
+    "beverages": "Beverages",
+    "frozenFoods": "Frozen Foods",
+    "basicProducts": "Basic Products",
+    "snacksAndAppetizers": "Snacks and Appetizers",
+    "stationery": "Stationery",
+    "meat": "Meat & Poultry",
+    "produce": "Fruits & Vegetables",
+    "dairy": "Dairy & Eggs",
+    "bakery": "Bakery & Bread",
+    "dry_goods": "Dry Goods & Pantry",
+    "driedFruits": "Dried Fruits and Nuts",
+    "frozen": "Frozen Foods",
+    "cleaning": "Cleaning & Supplies",
+    "packaging": "Packaging",
+    "other": "Other"
+  },
+  "countries": {
+    "morocco": "Morocco",
+    "saudiArabia": "Saudi Arabia",
+    "uae": "UAE",
+    "usa": "USA",
+    "uk": "UK",
+    "france": "France"
+  },
+  "addTeamMember": {
+    "title": "Add team member",
+    "add": "Add",
+    "adding": "Adding...",
+    "contactNameLabel": "Contact name",
+    "contactNamePlaceholder": "Enter contact name",
+    "countryLabel": "Country",
+    "phoneLabel": "Contact phone number",
+    "phonePlaceholder": "Enter phone number",
+    "addFromContactsButton": "Add From Your Contact List",
+    "addButton": "Add",
+    "invitationMessage": "You've been invited to join a team on SupplyChef! Use this code to join: {{code}}",
+    "form": {
+      "contactName": "Contact name",
+      "contactNamePlaceholder": "e.g. Adam Richard",
+      "country": "Country",
+      "phoneNumber": "Contact phone number",
+      "phoneNumberPlaceholder": "123 456 789",
+      "addFromContacts": "Add From Your Contact List",
+      "contactNameLabel": "Contact Name",
+      "countryCodeLabel": "Country Code",
+      "phoneLabel": "Contact Phone Number"
+    },
+    "buttons": {
+      "addFromContacts": "Add From Your Contact List",
+      "add": "Add"
+    },
+    "toast": {
+      "success": "Team member added successfully!"
+    },
+    "errors": {
+      "addFailed": "Failed to add team member"
+    },
+    "error": {
+      "nameRequired": "Contact name is required",
+      "phoneRequired": "Phone number is required",
+      "phoneInvalid": "Enter a valid phone number",
+      "notAuthenticated": "User not authenticated.",
+      "businessNotFound": "Business not found.",
+      "duplicate": "A team member with this phone number already exists."
+    }
+  },
+  "categorySuppliers": {
+    "defaultCategory": "Category",
+    "error": {
+      "businessDataNotFound": "Business data not found",
+      "loadFailed": "Failed to load suppliers",
+      "invalidCategory": "Invalid category specified."
+    },
+    "buttons": {
+      "retry": "Retry",
+      "addSupplier": "Add Supplier",
+      "addNewSupplier": "Add New Supplier"
+    },
+    "emptyState": {
+      "alt": "No suppliers",
+      "title": "No Suppliers Yet!",
+      "description": "It looks like you haven't added any suppliers to your list. Connect with suppliers to start managing your orders efficiently by adding your suppliers to this category."
+    },
+    "empty": {
+      "imgAlt": "No Suppliers Found",
+      "title": "No Suppliers Here Yet",
+      "description": "As soon as a supplier joins this category, they will appear here."
+    },
+    "searchPlaceholder": "Search suppliers...",
+    "supplierDescription": "{{categoryName}} supplier",
+    "cutoffTime": "Cut-off at {{time}}",
+    "search": {
+      "placeholder": "Search in {{category}}...",
+      "noResults": "No suppliers found for \"{{query}}\" in {{category}}."
+    }
+  },
+  "chatSettings": {
+    "title": "Chat settings",
+    "viewSupplierProfile": "View Supplier Profile",
+    "supplierDisplayName": "Supplier Display Name",
+    "customerAccountNumber": "Customer Account Number",
+    "restaurantTeam": "{{teamName}} team members",
+    "addTeamMember": "Add team member",
+    "supplierTeam": "{{supplierName}} team members",
+    "roles": {
+      "yourRole": "",
+      "staff": "Staff",
+      "salesRep": "Sales rep"
+    }
+  },
+  "supplierChat": {
+    "orderSent": "Your order has been sent to the supplier and is pending confirmation.",
+    "detailedOrderConfirmed": "Order #{{orderId}} has been confirmed.",
+    "detailedOrderRejected": "Order #{{orderId}} has been rejected.",
+    "you": "You",
+    "attachment": "attachment",
+    "today": "Today",
+    "unnamedProduct": "Unnamed Product",
+    "noNotes": "No notes provided.",
+    "whatsAppInfo": "This supplier receives messages and orders via WhatsApp",
+    "recentOrders": "Recent Orders",
+    "order": "Order",
+    "delivery": "Delivery",
+    "itemSummary": "{{count}} items",
+    "itemSummary_plural": "{{count}} items",
+    "typeMessagePlaceholder": "Type message..",
+    "error": {
+      "invalidSupplierId": "Invalid supplier ID",
+      "invalidIdFormat": "Invalid supplier ID format",
+      "businessDataNotFound": "Business data not found",
+      "supplierNotFound": "Supplier not found",
+      "fetchNewOrderFailed": "Error fetching new order:",
+      "fetchOrdersFailed": "Error fetching recent orders:",
+      "fetchDataFailed": "Error fetching data:",
+      "loadChatFailed": "Error loading chat data",
+      "notAuthenticated": "Not authenticated",
+      "sendMessageFailed": "Error sending message:",
+      "sendMessageFailedUser": "Failed to send message. Please try again.",
+      "updateStatusFailed": "Error updating order status:",
+      "updateStatusFailedUser": "Failed to update order status. Please try again."
+    },
+    "buttons": {
+      "goBack": "Go Back",
+      "confirm": "Confirm",
+      "reject": "Reject",
+      "markDelivered": "Mark Delivered",
+      "viewAllOrders": "View All Orders",
+      "startNewOrder": "Start New Order"
+    },
+    "roles": {
+      "salesRep": "Sales rep",
+      "staff": "Staff"
+    },
+    "systemMessages": {
+      "newOrder": "New order #{{orderId}} received from {{businessName}}",
+      "statusChange": "Order #{{orderId}} status changed from {{oldStatus}} to {{newStatus}}",
+      "statusUpdate": "Order #{{orderId}} status updated to {{status}}"
+    },
+    "orderStatuses": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "delivered": "Delivered",
+      "canceled": "Canceled"
+    }
+  },
+  "supplierOrderHistory": {
+    "title": "Order History",
+    "titleWithSupplier": "{{supplierName}} Orders",
+    "searchPlaceholder": "Search orders...",
+    "newOrderNotification": "A new order has been received! Refreshing...",
+    "orderCount": "{{count}} Order",
+    "orderCount_plural": "{{count}} Orders",
+    "orderNumber": "Order #{{number}}",
+    "deliverBy": "Deliver by {{date}} {{time}}",
+    "moreItems": "+{{count}} more items",
+    "itemCount": "{{count}} Item",
+    "itemCount_plural": "{{count}} Items",
+    "viewDetails": "View Details",
+    "customerRole": "Customer",
+    "noNotes": "No notes provided.",
+    "error": {
+      "noSupplierSelected": "No supplier selected",
+      "fetchFailed": "Error fetching orders:",
+      "loadFailed": "Failed to load orders. Please try again.",
+      "subscriptionFailed": "Error setting up real-time subscription:"
+    },
+    "statuses": {
+      "all": "All",
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "delivered": "Delivered",
+      "canceled": "Canceled"
+    },
+    "timeFilters": {
+      "all": "All Orders",
+      "today": "Today",
+      "this_week": "This Week",
+      "this_month": "This Month",
+      "custom": "Custom Range",
+      "customRangeSet": "Custom: {{startDate}} - {{endDate}}"
+    },
+    "emptyState": {
+      "title": "No orders found",
+      "description": "No orders match the selected filters."
+    },
+    "datePicker": {
+      "title": "Select Custom Date Range",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "cancel": "Cancel",
+      "apply": "Apply"
+    }
+  },
+  "suppliersCategory": {
+    "title": "Suppliers",
+    "searchPlaceholder": "Search category...",
+    "appliedFilters": "Applied filters:",
+    "tabs": {
+      "suppliers": "Suppliers",
+      "chat": "Chat",
+      "market": "Market"
+    }
+  },
+  "suppliersChat": {
+    "title": "Suppliers Chat",
+    "addSupplier": "+ Add Supplier",
+    "searchPlaceholder": "Search..",
+    "noMessagesYet": "No messages yet",
+    "noConversation": "No conversation yet",
+    "addASupplier": "Add a Supplier",
+    "error": {
+      "businessDataNotFound": "Business data not found",
+      "fetchFailed": "Error fetching suppliers:"
+    },
+    "tabs": {
+      "suppliers": "Suppliers",
+      "chat": "Chat"
+    }
+  },
+  "whatsAppTemplates": {
+    "title": "WhatsApp Templates",
+    "saveButton": "Save Changes",
+    "integrationTitle": "WhatsApp Integration",
+    "integrationDescription": "Customize how your orders and messages are sent to {{supplierName}} via WhatsApp.",
+    "orderTemplate": {
+      "label": "Order Template",
+      "description": "Customize the template used when sending orders to this supplier.",
+      "placeholder": "Enter order template..."
+    },
+    "variables": {
+      "title": "Available variables",
+      "businessName": "Your business name",
+      "deliveryDate": "Requested delivery date",
+      "deliveryTime": "Requested delivery time",
+      "items": "List of ordered items",
+      "subtotal": "Order subtotal",
+      "vat": "VAT amount",
+      "total": "Order total",
+      "note": "Order note (if provided)"
+    },
+    "language": {
+      "label": "Preferred Language"
+    },
+    "languages": {
+      "en": "English",
+      "ar": "Arabic",
+      "fr": "French",
+      "es": "Spanish"
+    },
+    "autoSend": {
+      "label": "Auto-send orders via WhatsApp",
+      "description": "Automatically send orders to this supplier via WhatsApp"
+    },
+    "interactiveButtons": {
+      "label": "Use interactive buttons",
+      "description": "Send orders with interactive buttons for Confirm, Reject, and Delivered"
+    },
+    "error": {
+      "businessDataNotFound": "Business data not found",
+      "fetchFailed": "Error fetching data:",
+      "saveFailed": "Error saving preferences:"
+    }
+  },
+  "contactUs": {
+    "header": "Ask a question",
+    "title": "Send us your question!",
+    "description": "If you haven't found an answer to your question in our help center and FAQ's, fill out the form below to contact us.",
+    "form": {
+      "topic": {
+        "label": "Select a topic",
+        "placeholder": "Select a topic",
+        "options": {
+          "managingStock": "Managing stock storage area",
+          "ordersAndDeliveries": "Orders and deliveries",
+          "supplierManagement": "Supplier management",
+          "teamAndRoles": "Team and roles",
+          "accountAndBilling": "Account and billing",
+          "technicalIssues": "Technical issues",
+          "other": "Other"
+        }
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Write your question here.."
+      },
+      "submitButton": "Send"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "searchPlaceholder": "Search",
+    "search": {
+      "placeholder": "Search for questions..."
+    },
+    "categories": {
+      "all": "All",
+      "ordering": "Ordering",
+      "stockCount": "Stock count",
+      "wastages": "Wastages",
+      "account": "Account",
+      "customers": "Customers",
+      "orders": "Orders",
+      "products": "Products",
+      "pricing": "Pricing",
+      "general": "General"
+    },
+    "questions": {
+      "q1": "How do I create an account on Roko?",
+      "q2": "How do I add a new supplier?",
+      "q3": "How do I track my order status?",
+      "q4": "What types of businesses can use Roko?",
+      "q5": "Can I log wastage in my inventory?",
+      "q6": "How do I change my subscription plan?",
+      "q7": "How do I reset my password?",
+      "q8": "How do I set up low stock alerts?"
+    },
+    "answers": {
+      "a1": "To create an account, download the Roko app from the App Store or Google Play, and follow the onboarding process to register your business as a supplier or restaurant. You'll need to provide basic information such as your business name, email, and phone number.",
+      "a2": "Navigate to the Suppliers section, click 'Add New Supplier', and fill in the required information including supplier name, contact details, and delivery preferences.",
+      "a3": "Go to the Orders section in your dashboard to view all your orders. Each order will show its current status, delivery time, and other relevant details.",
+      "a4": "Roko is designed for both restaurants and suppliers in the food service industry. Restaurants can manage their inventory and orders, while suppliers can list their products and manage their customer base.",
+      "a5": "Yes, you can log wastage through the Inventory Management section. Select the items that were wasted, specify the quantity and reason, and the system will automatically update your inventory levels.",
+      "a6": "Go to Settings > Billing & Subscription to view and modify your current plan. You can upgrade, downgrade, or cancel your subscription from this section.",
+      "a7": "Click on the 'Forgot Password' link on the login screen. Enter your email address, and we'll send you instructions to reset your password.",
+      "a8": "In the Inventory Management section, you can set minimum threshold levels for each item. When stock falls below these levels, you'll receive automatic notifications."
+    },
+    "empty": "No questions found. Try a different search or category.",
+    "items": {
+      "1": {
+        "question": "How do I create an account on Roko?",
+        "answer": "To create an account, download the Roko app from the App Store or Google Play, and follow the onboarding process to register your business as a supplier. You'll need to provide basic information such as your business name, email, and phone number."
+      },
+      "2": {
+        "question": "How do I add a new customer?",
+        "answer": "Navigate to your customers section and click the \"Add New Customer\" button. Fill in the required information to connect with new restaurants."
+      },
+      "3": {
+        "question": "How do I track my order status?",
+        "answer": "You can track your order status in real-time through the Orders section of your dashboard. Each order shows the current status, delivery time, and customer information."
+      },
+      "4": {
+        "question": "What types of businesses can use Roko?",
+        "answer": "Roko is designed for food suppliers, wholesalers, and producers to connect with restaurants, cafes, and other food-service businesses."
+      },
+      "5": {
+        "question": "How do I manage my product catalog?",
+        "answer": "In the \"My Catalog\" section, you can add new products, set prices, and organize them into categories for easy browsing by your customers."
+      },
+      "6": {
+        "question": "Can I set different prices for different customers?",
+        "answer": "Yes, Roko allows you to create custom price lists for specific customers or customer groups, giving you flexibility in your pricing strategy."
+      }
+    }
+  },
+  "helpAndSupport": {
+    "title": "Help & support",
+    "greeting": "Hi, how can we help you?",
+    "searchPlaceholder": "Search",
+    "topCategories": "Top categories",
+    "viewAll": "View All",
+    "popularFAQs": "Popular FAQ's",
+    "hero": {
+      "subtitle": "Help center",
+      "heading": "Hi, how can we help you?"
+    },
+    "search": {
+      "placeholder": "Search"
+    },
+    "topCategoriesSection": {
+      "title": "Top categories",
+      "viewAll": "View All"
+    },
+    "popularFaqs": {
+      "title": "Popular FAQ's",
+      "viewAll": "View all"
+    },
+    "categories": {
+      "orders": {
+        "title": "Orders and suppliers",
+        "description": "Track orders, manage suppliers, and handle deliveries"
+      },
+      "inventory": {
+        "title": "Inventory management",
+        "description": "Stock counts, storage areas, and waste logging"
+      },
+      "marketplace": {
+        "title": "Marketplace features",
+        "description": "Browse products, place orders, and manage cart"
+      },
+      "team": {
+        "title": "Team and roles management",
+        "description": "Add team members and manage permissions"
+      },
+      "gettingStarted": "Getting Started",
+      "payments": "Payments & Billing"
+    }
+  },
+  "helpCenterTopics": {
+    "allTopics": "All topics",
+    "searchPlaceholder": "Search topics",
+    "topics": {
+      "addingSuppliers": "Adding new suppliers",
+      "rolesAndPermissions": "Understanding roles and permissions",
+      "trackOrders": "How to track your orders",
+      "setupInventory": "How to set up inventory",
+      "supplierDeals": "Viewing supplier deals and promotions",
+      "managingStorage": "Managing stock storage areas",
+      "addingTeamMembers": "Adding team members",
+      "placingMarketplaceOrders": "Placing orders through the marketplace",
+      "loggingWastage": "Logging wastage",
+      "lowStockAlerts": "Setting up low stock alerts",
+      "managingCommunications": "Managing supplier communications"
+    }
+  },
+  "topicDetail": {
+    "notFound": {
+      "title": "Topic not found",
+      "content": "The requested topic could not be found."
+    },
+    "relatedTopics": "Related topics",
+    "stillNeedHelp": {
+      "title": "Still need help?",
+      "description": "If you couldn't find what you're looking for, our support team is ready to assist you.",
+      "button": "Contact Support"
+    },
+    "topics": {
+      "1": {
+        "content": {
+          "intro": "Adding new suppliers to your SupplyChef account is a straightforward process. Follow these steps to expand your supplier network:",
+          "sections": [
+            {
+              "title": "Step 1: Navigate to Suppliers",
+              "text": "From your dashboard, tap on the 'Suppliers' tab in the bottom navigation bar."
+            },
+            {
+              "title": "Step 2: Add New Supplier",
+              "text": "Tap the '+' button in the bottom right corner or the 'Add New Supplier' button at the top of the screen."
+            },
+            {
+              "title": "Step 3: Enter Supplier Details",
+              "text": "Fill in the required information:",
+              "list": [
+                "Supplier company name",
+                "Supplier category (e.g., Seafood, Produce, Bakery)",
+                "Indicate if you're already a customer",
+                "Customer number (if applicable)",
+                "Who receives your orders (sales rep, order desk, or both)"
+              ]
+            },
+            {
+              "title": "Step 4: Add Contact Information",
+              "text": "Enter your sales rep's name, phone number, and preferred contact method (email, phone call, SMS, or WhatsApp)."
+            },
+            {
+              "title": "Step 5: Share Order Guide (Optional)",
+              "text": "You can choose to:",
+              "list": [
+                "Send a digital file (PDF, Excel, CSV)",
+                "Upload a photo of a printed order guide",
+                "Enter details manually later"
+              ]
+            },
+            {
+              "title": "Step 6: Finalize",
+              "text": "Tap 'Add Supplier' to complete the process. Your new supplier will now appear in your suppliers list."
+            }
+          ]
+        }
+      },
+      "3": {
+        "content": {
+          "intro": "Tracking your orders in SupplyChef helps you stay on top of your inventory management. Here's how to effectively track your orders:",
+          "sections": [
+            {
+              "title": "Viewing All Orders",
+              "text": "Navigate to the 'Orders' tab in the bottom navigation bar to see all your orders. You can toggle between 'Upcoming' and 'Past' orders using the tabs at the top."
+            },
+            {
+              "title": "Order Status Types",
+              "text": "Each order will display one of the following statuses:",
+              "list": [
+                "Confirmed - The supplier has accepted your order",
+                "Pending - Your order has been sent but not yet confirmed",
+                "Canceled - The order has been canceled",
+                "Delivered - The order has been delivered to your location"
+              ]
+            },
+            {
+              "title": "Order Details",
+              "text": "Tap on any order to view its details, including:",
+              "list": [
+                "Order number and date",
+                "Supplier information",
+                "Items ordered with quantities and prices",
+                "Delivery information",
+                "Order notes"
+              ]
+            },
+            {
+              "title": "Filtering Orders",
+              "text": "Use the filter icon in the search bar to filter orders by:",
+              "list": [
+                "Date range",
+                "Supplier",
+                "Status",
+                "Order value"
+              ]
+            },
+            {
+              "title": "Order History in Supplier Chat",
+              "text": "You can also view order history for a specific supplier by:",
+              "orderedList": [
+                "Opening the supplier's chat",
+                "Tapping the clock icon in the top navigation bar",
+                "Viewing all orders placed with that supplier"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "addWaste": {
+    "productImage": "Product image",
+    "uploadImage": "Upload image here",
+    "browse": "Browse",
+    "productName": "Product name",
+    "searchPlaceholder": "Search for a product",
+    "loading": "Loading...",
+    "available": "Available: {{quantity}} {{unit}}",
+    "noProductsFound": "No products found",
+    "typeToSearch": "Type to search products",
+    "wasteReason": "Waste reason",
+    "dateOfWaste": "Date of waste",
+    "productQuantity": "Product quantity",
+    "enterQuantity": "Enter quantity",
+    "pricePerUnit": "Price per unit",
+    "totalValue": "Total value",
+    "category": "Category",
+    "comment": "Comment (Optional)",
+    "commentPlaceholder": "Write your comment..",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving...",
+    "reasons": {
+      "spoiled": "Spoiled",
+      "expired": "Expired"
+    },
+    "errors": {
+      "loadUnitsFailed": "Failed to load units.",
+      "businessDataNotFound": "Business data not found",
+      "searchFailed": "Failed to search products.",
+      "negativeQuantity": "Waste quantity cannot be negative.",
+      "invalidQuantity": "Invalid quantity entered.",
+      "invalidPrice": "Price per unit cannot be negative or invalid.",
+      "selectProduct": "Please select a product from the inventory.",
+      "enterQuantity": "Please enter a valid waste quantity greater than 0.",
+      "invalidTotal": "Invalid total value calculated. Please check quantity and price.",
+      "saveFailed": "Failed to save waste record. Please try again."
+    }
+  },
+  "upcomingOrders": {
+    "title": "Track Orders",
+    "searchPlaceholder": "Search..",
+    "itemCount": "{{count}} Item",
+    "itemCount_plural": "{{count}} Items",
+    "error": {
+      "loadFailed": "Failed to load orders. Please try again."
+    },
+    "buttons": {
+      "newOrder": "New Order",
+      "retry": "Retry"
+    },
+    "tabs": {
+      "upcoming": "Upcoming",
+      "past": "Past"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "canceled": "Canceled"
+    },
+    "emptyState": {
+      "title": "No upcoming orders found."
+    }
+  },
+  "addStockCount": {
+    "uploadImageHere": "Upload image here",
+    "browseButton": "Browse",
+    "productNameLabel": "Product name",
+    "searchProductPlaceholder": "Search for a product",
+    "typeToSearchPlaceholder": "Type to search products...",
+    "searchLoading": "Loading...",
+    "noProductsFound": "No products found",
+    "typeAtLeastTwoChars": "Type at least 2 characters to search products",
+    "createNewProductButton": "Create New Product: {{searchTerm}}",
+    "inventoryLabel": "Inventory",
+    "catalogLabel": "Catalog",
+    "availableLabel": "{{quantity}} {{unit}} available",
+    "storageAreaLabel": "Storage area",
+    "selectStoragePlaceholder": "Select storage",
+    "productCategoryLabel": "Product category",
+    "selectCategoryPlaceholder": "Select category",
+    "productQuantityLabel": "Product quantity",
+    "enterQuantityPlaceholder": "Enter quantity",
+    "pricePerUnitLabel": "Price per unit",
+    "totalValueLabel": "Total value",
+    "productBarcodeLabel": "Product barcode",
+    "scanOrEnterBarcodePlaceholder": "Scan or enter barcode",
+    "notificationsDescription": "Turn on notifications to get alerts for low stock, overstock, and product expiration",
+    "parLevelLabel": "Par level",
+    "enterParLevelPlaceholder": "Enter par level",
+    "minimumLevelLabel": "Minimum level",
+    "enterMinimumLevelPlaceholder": "Enter minimum level",
+    "expiryDateLabel": "Expiry date (Optional)",
+    "cancelButton": "Cancel",
+    "saveButton": "Save",
+    "productNameRequiredError": "Product name is required",
+    "storageAreaRequiredError": "Storage area is required",
+    "fetchInitialDataError": "Failed to load initial data. Please try again.",
+    "searchProductsError": "Error searching products.",
+    "saveStockCountError": "Failed to save stock count. Please try again.",
+    "userNotAuthenticatedError": "Failed to save stock count: User not authenticated.",
+    "stockCountSavedSuccess": "Stock count saved successfully!",
+    "editTitle": "Edit Item",
+    "editModeLabel": "Editing: {{name}}"
+  },
+  "lowStock": {
+    "title": "Low stock",
+    "addStock": "Add Stock",
+    "item": "Item",
+    "endDate": "End date",
+    "quantity": "Quantity",
+    "totalValue": "Total Value",
+    "totalQuantity": "Total Quantity",
+    "itemCount": "{{count}} Item",
+    "itemCount_plural": "{{count}} Items"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "loading": "Loading notifications...",
+    "error": "Error: {{message}}",
+    "filters": {
+      "all": "All",
+      "deals": "Deals",
+      "alerts": "Alerts",
+      "orders": "Orders",
+      "others": "Others"
+    },
+    "emptyState": {
+      "title": "You have no notifications",
+      "description": "Updates about your orders and inventory will appear here."
+    },
+    "titles": {
+      "critical_stock": "Critical Stock Alert",
+      "overstock": "Overstock Alert",
+      "low_stock": "Low Stock Alert",
+      "expiring_soon": "Expiring Soon",
+      "order_created": "Order Created",
+      "order_confirmed": "Order Confirmed",
+      "order_delivered": "Order Delivered",
+      "order_canceled": "Order Canceled"
+    },
+    "messages": {
+      "critical_stock": "{{itemName}} stock is critically low. Current: {{currentStock}} {{unit}}, Min: {{minLevel}}.",
+      "overstock": "You have an overstock of {{itemName}}. Current: {{currentStock}} {{unit}}, Par: {{parLevel}}.",
+      "low_stock": "{{itemName}} is below its par level. Current: {{currentStock}} {{unit}}, Par: {{parLevel}}.",
+      "order_created": "Your order {{orderNumber}} has been sent to supplier {{supplierName}}.",
+      "order_confirmed": "Your order {{orderNumber}} has been confirmed.",
+      "order_delivered": "Your order {{orderNumber}} has been delivered.",
+      "order_canceled": "Your order {{orderNumber}} has been canceled.",
+      "expiring_soon": "{{itemName}} will expire in {{daysUntilExpiry}} days.",
+      "expiring_soon_today": "{{itemName}} expires today."
+    }
+  },
+  "supportChat": {
+    "title": "SupplyChef Support",
+    "replyTime": "Typically replies within an hour",
+    "initialMessage": "Hello! How can I assist you today?",
+    "supportResponse": "I'll help you with that right away. Please allow me a moment to check the details.",
+    "typeMessagePlaceholder": "Type message..",
+    "topics": {
+      "cannotOrder": "I can't place an order",
+      "helpWithSupplier": "I need help with a supplier",
+      "trackInventory": "How can I track my inventory?",
+      "scanInvoice": "I want to scan and send an invoice"
+    }
+  },
+  "waste": {
+    "title": "Waste",
+    "logWaste": "Log Waste",
+    "wasteSpend": "Waste spend",
+    "item": "Item",
+    "quantity": "Quantity",
+    "value": "Value",
+    "totalValue": "Total Value",
+    "totalQuantity": "Total Quantity",
+    "itemCount": "{{count}} Item",
+    "itemCount_plural": "{{count}} Items",
+    "timeRanges": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "yearly": "Yearly"
+    }
+  },
+  "addStorage": {
+    "title": "Add storage area",
+    "selectedStorageAlt": "Selected storage",
+    "uploadImage": "Upload image here",
+    "nameLabel": "Storage area name",
+    "namePlaceholder": "Enter storage area name",
+    "commentLabel": "Comment (Optional)",
+    "commentPlaceholder": "Write your comment..",
+    "addItemsButton": "Add Items To This Area",
+    "cancelButton": "Cancel",
+    "saveButton": "Save",
+    "success": "Storage area created successfully!",
+    "errors": {
+      "nameRequired": "Storage area name is required",
+      "businessRequired": "Business context not available.",
+      "nameExists": "A storage area with this name already exists. Please use a different name.",
+      "creationFailed": "Failed to create storage area: {{message}}.",
+      "unknownError": "Unknown error",
+      "unexpected": "An unexpected error occurred. Please try again."
+    }
+  },
+  "inventoryStock": {
+    "title": "Storage Areas",
+    "createNewStorage": "Create New Storage Zone",
+    "loading": "Loading storage areas...",
+    "noStorageAreas": "No storage zones yet",
+    "noStorageHint": "Create your first storage zone",
+    "itemCount": "{{count}} Item",
+    "itemCount_plural": "{{count}} Items",
+    "tabs": {
+      "stockCount": "Stock Count",
+      "wasteLogging": "Waste Logging"
+    },
+    "preferences": {
+      "edit": "Edit",
+      "export": "Export",
+      "delete": "Delete"
+    },
+    "errors": {
+      "fetchFailed": "Failed to load storage areas.",
+      "checkContentsFailed": "An error occurred while checking storage contents. Please try again.",
+      "notEmpty": "Cannot delete — zone contains items.",
+      "deleteFailed": "Failed to delete storage zone.",
+      "unexpected": "Something went wrong."
+    },
+    "bottomSheet": {
+      "zoneOptions": "Zone options"
+    },
+    "stats": {
+      "zones": "Zones",
+      "articles": "Articles",
+      "value": "Value"
+    },
+    "myZones": "My zones ({{count}})",
+    "search": {
+      "placeholder": "Search a zone..."
+    },
+    "panel": {
+      "newZone": "New zone",
+      "addItem": "Add an item"
+    }
+  },
+  "stockHistory": {
+    "title": "Stock history",
+    "loading": "Loading stock history...",
+    "noHistory": "No stock history found.",
+    "countedBy": "Counted by {{name}}",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "unknownItem": "Unknown Item",
+    "unknownUser": "Unknown User",
+    "errors": {
+      "loadFailed": "Failed to load necessary item data.",
+      "serviceUnavailable": "Stock history service is not available.",
+      "loadHistoryFailed": "Failed to load stock history."
+    },
+    "filter": { "added": "Added", "removed": "Removed" }
+  },
+  "storageAreaCategories": {
+    "storageArea": "Storage Area",
+    "uncategorized": "Uncategorized",
+    "countedItems": "Counted Items {{count}}/{{total}}",
+    "noItemsInCategory": "No items found in this category.",
+    "noItemsInStorage": "No inventory items found for this storage area.",
+    "submitting": "Submitting...",
+    "submitCounts": "Submit Counts",
+    "allFilter": "All",
+    "loading": "Loading inventory items...",
+    "errors": {
+      "loadFailed": "Failed to load inventory data.",
+      "deleteFailed": "Failed to delete item.",
+      "updateFailedNoBusiness": "Failed to update quantity: Business data not found.",
+      "updateFailedNoStorage": "Failed to update quantity: Storage area not specified.",
+      "updateFailedItemNotFound": "Failed to update quantity: Item not found in current list.",
+      "updateFailedItemInconsistency": "Failed to update quantity: Item inconsistency in data.",
+      "updateFailedInvalidItem": "Failed to update quantity: Item data is invalid.",
+      "updateFailedInvalidQuantity": "Failed to update quantity: Stored quantity is invalid.",
+      "updateFailedInvalidChange": "Failed to update quantity: Invalid change value provided.",
+      "negativeQuantity": "Quantity cannot be negative.",
+      "updateFailedNotAuthenticated": "Failed to update quantity: User not authenticated.",
+      "submitFailedNotAuthenticated": "User not authenticated. Cannot submit.",
+      "submitFailedNoBusiness": "Business data not found. Cannot submit.",
+      "submitFailedNoStorage": "Storage Area ID not found. Cannot submit.",
+      "notActiveMember": "You are not an active team member of this business. Cannot submit stock counts.",
+      "submitFailedForItem": "Failed to submit changes for {{name}}."
+    }
+  },
+  "transactionHistory": {
+    "title": "Transaction History",
+    "itemTitle": "Item Transactions",
+    "searchPlaceholder": "Search transactions...",
+    "dateRange": "Date Range",
+    "noTransactions": "No transactions found.",
+    "transactionId": "Transaction ID",
+    "unknownItem": "Unknown Item",
+    "units": "units",
+    "recordedBy": "Recorded by: {{name}}",
+    "loadMore": "Load More",
+    "filters": {
+      "allTypes": "All Types",
+      "deliveries": "Deliveries",
+      "waste": "Waste",
+      "stockCounts": "Stock Counts",
+      "externalSync": "External Sync"
+    },
+    "sourceTypes": {
+      "delivery": "Order Delivery",
+      "waste": "Waste Logging",
+      "stock_count": "Stock Count",
+      "external_sync": "External Sync"
+    },
+    "csvHeaders": {
+      "date": "Date",
+      "item": "Item",
+      "quantityChange": "Quantity Change",
+      "sourceType": "Source Type",
+      "notes": "Notes",
+      "createdBy": "Created By"
+    },
+    "errors": {
+      "loadFailed": "Failed to load transaction history. Please try again."
+    }
+  },
+  "wasteLogging": {
+    "title": "Waste logging",
+    "inventory": "Inventory",
+    "stockCount": "Stock count",
+    "searchPlaceholder": "Search waste items...",
+    "export": "Export your waste logging",
+    "noItems": "No waste items found.",
+    "logNewWaste": "Log New Waste",
+    "loggedBy": "Logged by {{name}}",
+    "totalQuantity": "Total Quantity",
+    "totalValue": "Total Value",
+    "totalQuantityValue": "{{count}} Items",
+    "goBack": "Go Back",
+    "confirmDelete": "Are you sure you want to delete this waste log?",
+    "unknownItem": "Unknown Item",
+    "unit": "unit",
+    "system": "System",
+    "itemCount": "{{count}} Item",
+    "itemCount_plural": "{{count}} Items",
+    "categories": {
+      "expired": "Expired",
+      "spoilage": "Spoilage"
+    },
+    "errors": {
+      "loadFailed": "Failed to load waste data. Please try again.",
+      "deleteFailed": "Failed to delete waste item. Please try again."
+    }
+  },
+  "addBusiness": {
+    "title": "Add new business",
+    "businessNameLabel": "Business name",
+    "businessNamePlaceholder": "Enter business name",
+    "deliveryAddressLabel": "Delivery address",
+    "deliveryAddressPlaceholder": "Enter delivery address",
+    "stockLocationTitle": "Set where you will stock your inventory",
+    "stockAtBusinessLabel": "Stock products at my business",
+    "stockAtBusinessDescription": "Store your inventory directly at your business location.",
+    "stockAtWarehouseLabel": "Stock products at my warehouse",
+    "stockAtWarehouseDescription": "Store your inventory at your warehouse location.",
+    "addButton": "Add",
+    "errors": {
+      "creationFailed": "Failed to create business"
+    }
+  },
+  "businessInfo": {
+    "loading": "Loading business information...",
+    "logoAlt": "Business logo",
+    "businessNameLabel": "Business name",
+    "businessNamePlaceholder": "Food & Drink",
+    "deliveryAddressLabel": "Delivery address",
+    "deliveryAddressPlaceholder": "456 Elm Street, Springfield, IL..",
+    "saveButton": "Save"
+  },
+  "businessPreferences": {
+    "title": "My Business",
+    "loading": "Loading...",
+    "businessManagement": "Business management",
+    "addNewBusiness": "Add new business",
+    "editBusinessInfo": "Edit business info",
+    "businessTeam": "Business team",
+    "addTeamMember": "Add team member",
+    "loadingTeam": "Loading team members...",
+    "assignRoles": "Assign roles",
+    "save": "Save",
+    "saving": "Saving...",
+    "banner": {
+      "alt": "Company banner"
+    },
+    "logo": {
+      "alt": "Company logo",
+      "placeholder": "Logo"
+    },
+    "form": {
+      "companyName": "Company name",
+      "companyAddress": "Company address",
+      "addressPlaceholder": "Street address e.g. 456 Elm Street",
+      "description": "Description",
+      "minOrder": "Minimum Order",
+      "deliveryFee": "Delivery fees",
+      "website": "Your website link",
+      "websitePlaceholder": "https://yourbusiness.com"
+    },
+    "toast": {
+      "savedSuccess": "Profile saved successfully!"
+    },
+    "error": {
+      "notAuthenticated": "User not authenticated.",
+      "supplierNotFound": "Supplier profile not found.",
+      "businessNotFound": "Business not found.",
+      "noUserForUpload": "User not found for image upload.",
+      "fileTooLarge": "File too large. Max 5MB allowed.",
+      "invalidFileType": "Invalid file type. Use jpg, png, or webp.",
+      "uploadFailed": "Image upload failed: {{msg}}",
+      "cannotSave": "Cannot save. Profile not loaded correctly.",
+      "nameRequired": "Company name is required",
+      "addressRequired": "Street address is required"
+    }
+  },
+  "orderDetails": {
+    "title": "Order details",
+    "deliveryTimeLeft": "Left to successful order delivery",
+    "arrivingTime": "Arriving time",
+    "deliveryDuration": "Delivery duration",
+    "lastOrderDuration": "Last order duration",
+    "viewLastOrders": "View Last Orders",
+    "updateDuration": "Update Duration",
+    "callSupplier": "Call Supplier",
+    "confirmDelivery": "Confirm Order Delivered",
+    "orderDelivered": "Order Delivered",
+    "inventoryUpdated": "✓ Inventory has been updated with the items from this order.",
+    "orderedFrom": "Ordered from",
+    "placedBy": "Placed by",
+    "goBack": "Go Back",
+    "cancelOrder": "Cancel Order",
+    "reorder": "Reorder",
+    "confirmCancel": "Are you sure you want to cancel this order?",
+    "summary": {
+      "title": "Order summary",
+      "quantity": "Quantity",
+      "item": "Item",
+      "price": "Price",
+      "subtotal": "Subtotal",
+      "vat": "VAT (5.0%)",
+      "total": "Total"
+    },
+    "delivery": {
+      "title": "Delivery info",
+      "address": "Address",
+      "date": "Date",
+      "estimatedArrival": "Estimated arrival"
+    },
+    "note": {
+      "title": "Order note"
+    },
+    "alerts": {
+      "deliveredSuccess": "Order marked as delivered successfully!",
+      "notImplemented": "This feature is not implemented yet.",
+      "callingSupplier": "Calling {{name}}...",
+      "cancelSuccess": "Order canceled successfully!"
+    },
+    "errors": {
+      "noIdOrBusiness": "Order ID or Business not available",
+      "invalidId": "Invalid order ID format",
+      "notFound": "Order not found",
+      "loadFailed": "Failed to load order details. Please try again.",
+      "updateStatusFailed": "Failed to update order status. Please try again.",
+      "cancelFailed": "Failed to cancel order. Please try again."
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "delivered": "Delivered",
+      "canceled": "Canceled"
+    }
+  },
+  "orderGuide": {
+    "title": "{{supplierName}} Favorites",
+    "searchPlaceholder": "Search products..",
+    "noFavorites": "❤️ This supplier has no favorite products yet.",
+    "goToCatalog": "Go to Catalog",
+    "noImage": "No Image",
+    "supplier": "Supplier",
+    "itemCount": "{{count}} Item",
+    "itemCount_plural": "{{count}} Items",
+    "browseCatalog": "Browse Catalog",
+    "sendOrder": "Send Order"
+  },
+  "pastOrders": {
+    "title": "Track Orders",
+    "newOrder": "New Order",
+    "searchPlaceholder": "Search..",
+    "retry": "Retry",
+    "noOrders": "No past orders found.",
+    "createNewOrder": "Create New Order",
+    "itemCount": "{{count}} Item",
+    "itemCount_plural": "{{count}} Items",
+    "tabs": {
+      "upcoming": "Upcoming",
+      "past": "Past"
+    },
+    "errors": {
+      "loadFailed": "Failed to load orders. Please try again."
+    }
+  },
+  "sendOrder": {
+    "title": "Send order",
+    "titleWithSupplier": "Send order to {{supplierName}}",
+    "goBack": "Go Back",
+    "deliveryDate": "Delivery date",
+    "noItems": "No items selected. Please go back and add items to your order.",
+    "subtotal": "Subtotal",
+    "vat": "VAT (5.0%)",
+    "total": "Total",
+    "note": "Note",
+    "notePlaceholder": "Add your note..",
+    "tapToOrder": "Tap To Order",
+    "yourRestaurant": "Your Restaurant",
+    "newOrder": "New Order",
+    "orderCreatedSuccess": "Order created successfully! Redirecting to chat...",
+    "orderMessage": {
+      "title": "New Order",
+      "delivery": "Delivery",
+      "items": "Items",
+      "subtotal": "Subtotal",
+      "vat": "VAT (5%)",
+      "total": "Total",
+      "note": "Note",
+      "confirmation": "Please confirm this order."
+    },
+    "whatsapp": {
+      "title": "WhatsApp Order with Interactive Buttons",
+      "description": "This order will be sent to the supplier via WhatsApp with interactive buttons. The supplier can confirm, reject, or mark the order as delivered with a single tap."
+    },
+    "errors": {
+      "noSupplierSelected": "No supplier selected. Please go back and select a supplier.",
+      "supplierNotFound": "Supplier not found. Please go back and select a valid supplier.",
+      "loadSupplierFailed": "Error loading supplier",
+      "unexpected": "An unexpected error occurred. Please try again.",
+      "noItemsInCart": "No items in cart",
+      "noDeliveryTime": "Please select a delivery date and time",
+      "fetchItemFailed": "Failed to fetch item details",
+      "submitFailed": "Failed to submit order. Please try again."
+    }
+  },
+  "whatsAppStatusBadge": {
+    "whatsApp": "WhatsApp",
+    "interactive": "Interactive"
+  },
+  "preferenceOverlay": {
+    "settings": "Settings",
+    "addMember": "Add member",
+    "whatsappTemplates": "WhatsApp Templates",
+    "deleteChat": "Delete supplier chat"
+  },
+  "inventoryItemCard": {
+    "orderedFrom": "Ordered from {{supplier}}",
+    "supplierInfoPlaceholder": "Supplier Info",
+    "unit": "unit"
+  },
+  "productCard": {
+    "unknownSupplier": "Unknown Supplier"
+  },
+  "filterModal": {
+    "title": "Filter",
+    "selectSupplier": "Select your supplier",
+    "search": "Search",
+    "suppliers": "Suppliers",
+    "allSuppliers": "All suppliers",
+    "clearAll": "Clear All",
+    "applyFilter": "Apply Filter",
+    "sortBy": {
+      "title": "Sort by",
+      "requestedDelivery": "Requested delivery",
+      "orderDate": "Order date"
+    },
+    "orderStatus": {
+      "title": "Orders status",
+      "all": "All",
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "canceled": "Canceled",
+      "delivered": "Delivered"
+    },
+    "orderValue": {
+      "title": "Orders value",
+      "all": "All",
+      "lowest": "Lowest value",
+      "highest": "Highest value"
+    }
+  },
+  "orderConfirmationModal": {
+    "title": "Order Placed Successfully!",
+    "message": "Your order has been sent to {{supplierName}} and they will be notified via {{notificationMethod}}.",
+    "orderNumber": "Order Number",
+    "delivery": "Delivery",
+    "items": "Items",
+    "total": "Total",
+    "viewInChat": "View in Chat"
+  },
+  "orderDetailsOverlay": {
+    "title": "Order details",
+    "orderedFrom": "Ordered from",
+    "placedBy": "Placed by",
+    "updating": "Updating...",
+    "confirmOrder": "Confirm Order",
+    "rejectOrder": "Reject Order",
+    "markAsDelivered": "Mark as Delivered",
+    "summary": {
+      "title": "Order summary",
+      "subtotal": "Subtotal",
+      "vat": "VAT (5.0%)",
+      "total": "Total"
+    },
+    "delivery": {
+      "title": "Delivery info",
+      "address": "Address",
+      "date": "Date",
+      "estimatedArrival": "Estimated arrival"
+    },
+    "note": {
+      "title": "Order note"
+    },
+    "errors": {
+      "updateFailed": "Failed to update order status. Please try again."
+    }
+  },
+  "orderErrorModal": {
+    "title": "Order Failed",
+    "message": "We encountered an error while processing your order. Please try again.",
+    "errorDetails": "Error Details",
+    "cancel": "Cancel",
+    "retry": "Retry"
+  },
+  "currencyOverlay": {
+    "title": "Choose your currency"
+  },
+  "currencies": {
+    "usd": "United States Dollar",
+    "eur": "Euro",
+    "sar": "Saudi Riyal",
+    "aed": "United Arab Emirates Dirham",
+    "qar": "Qatari Riyal",
+    "mad": "Moroccan Dirham"
+  },
+  "languageOverlay": {
+    "title": "Choose your language"
+  },
+  "languages": {
+    "en": "English",
+    "ar": "Arabic",
+    "es": "Spanish",
+    "fr": "French",
+    "ru": "Russian",
+    "ja": "Japanese",
+    "it": "Italian",
+    "device": "(Device)"
+  },
+  "supplierFilterModal": {
+    "title": "Filter",
+    "clearAll": "Clear All",
+    "applyFilter": "Apply Filter",
+    "category": {
+      "title": "Category"
+    },
+    "city": {
+      "title": "City",
+      "all": "All cities"
+    },
+    "distance": {
+      "title": "Distance",
+      "value": "{{distance}} km"
+    },
+    "supplierType": {
+      "title": "Supplier Type",
+      "all": "All",
+      "platform": "Platform",
+      "internal": "Internal"
+    },
+    "cutoffTime": "Cutoff Time",
+    "rating": {
+      "title": "Rating"
+    },
+    "availableNow": "Available Now"
+  },
+  "cities": {
+    "nashville": "Nashville",
+    "memphis": "Memphis",
+    "knoxville": "Knoxville",
+    "chattanooga": "Chattanooga",
+    "clarksville": "Clarksville"
+  },
+  "assignRoles": {
+    "title": "Assign roles",
+    "search": {
+      "placeholder": "Search team members..."
+    },
+    "roles": {
+      "contributor": {
+        "title": "Contributor",
+        "name": "Contributor",
+        "description": "View chats and orders history."
+      },
+      "staff": {
+        "title": "Staff",
+        "name": "Sales rep",
+        "description": "Reply to messages and place orders."
+      },
+      "chef": {
+        "title": "Chef",
+        "name": "Chef",
+        "description": "Order products from inventory."
+      },
+      "admin": {
+        "title": "Admin",
+        "name": "Admin",
+        "description": "Full access to all features and settings."
+      }
+    },
+    "empty": {
+      "noMatch": "No members match your search.",
+      "noMembers": "No team members to assign roles to."
+    },
+    "toast": {
+      "roleUpdated": "Role updated successfully.",
+      "memberRemoved": "Team member removed."
+    },
+    "error": {
+      "notAuthenticated": "User not authenticated.",
+      "businessNotFound": "Business not found."
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "orders": "Orders",
+    "market": "Market",
+    "suppliers": "Suppliers",
+    "more": "More",
+    "marketing": "Marketing",
+    "customers": "Customers"
+  },
+  "calendar": {
+    "title": "Delivery time",
+    "doneButton": "Done"
+  },
+  "moreMenu": {
+    "inventory": "Inventory",
+    "myBusiness": "My Business",
+    "favorites": "Favorites",
+    "helpAndSupport": "Help & Support",
+    "settings": "Settings"
+  },
+  "addProduct": {
+    "title": "Add Product",
+    "titleWithSupplier": "Add Product to {{supplierName}}",
+    "success": "Product \"{{productName}}\" has been added successfully!",
+    "image": {
+      "uploadPrompt": "Click to upload or drag and drop",
+      "fileTypes": "PNG, JPG, or GIF"
+    },
+    "form": {
+      "name": {
+        "label": "Product Name*",
+        "placeholder": "Enter product name"
+      },
+      "description": {
+        "label": "Description (Optional)",
+        "placeholder": "Enter product description"
+      },
+      "unit": {
+        "label": "Product Unit*"
+      },
+      "price": {
+        "label": "Price*"
+      },
+      "tva": {
+        "label": "TVA (%)",
+        "placeholder": "Ex: 20 or 7.5"
+      },
+      "category": {
+        "label": "Category (Optional)",
+        "placeholder": "Select category"
+      },
+      "brand": {
+        "label": "Brand (Optional)",
+        "placeholder": "Enter brand name"
+      },
+      "minimumOrder": {
+        "label": "Minimum Order (Optional)",
+        "placeholder": "e.g., 5 kg, 10 pieces"
+      },
+      "parLevel": {
+        "label": "Par Level (Optional)",
+        "placeholder": "Enter par level"
+      },
+      "barcode": {
+        "label": "Barcode (Optional)",
+        "placeholder": "Enter product barcode"
+      },
+      "subUnit": {
+        "label": "Sub Unit",
+        "placeholder": "Select..."
+      },
+      "piecesPerPacket": {
+        "label": "Pieces per Unit",
+        "placeholder": "e.g., 12"
+      },
+      "subUnitPrice": {
+        "label": "Sub Unit Price"
+      },
+      "item": "item"
+    },
+    "buttons": {
+      "addProduct": "Add Product"
+    },
+    "errors": {
+      "dbConnection": "Unable to connect to the database. Please check your connection and try again.",
+      "noSupplier": "No supplier selected. Please go back and select a supplier.",
+      "invalidSupplierId": "Invalid supplier ID format. Please go back and select a valid supplier.",
+      "unexpected": "An unexpected error occurred. Please try again.",
+      "requiredFields": "Please fill in all required fields.",
+      "imageUploadFailed": "Failed to upload image: {{message}}",
+      "supplierNotFound": "Could not verify supplier type. Supplier ID: {{supplierId}}",
+      "dataIntegrity": "Data integrity error: The external supplier is not linked to a restaurant/business."
+    }
+  },
+  "settings": {
+    "loading": "Loading settings...",
+    "title": "Settings",
+    "general": {
+      "title": "General",
+      "notification": "Notification",
+      "language": "Language",
+      "currency": "Currency",
+      "manageTvaCategories": "Manage TVA Categories"
+    },
+    "support": {
+      "title": "Support",
+      "askQuestion": "Ask a question",
+      "helpCenter": "Help center",
+      "faqs": "FAQ's",
+      "liveChat": "Live chat"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacyPolicy": "Privacy and Policy",
+      "termsAndConditions": "Terms and conditions"
+    },
+    "logout": "Log out",
+    "language": {
+      "english": "English",
+      "french": "French"
+    },
+    "profile": {
+      "title": "Account details",
+      "personalAccount": "Personal account",
+      "businessAccount": "Business account",
+      "manageBusinessDetails": "Manage business details",
+      "changePicture": "Change picture",
+      "details": "Profile Details",
+      "name": "Name",
+      "email": "Email address",
+      "phone": "Phone number"
+    },
+    "security": {
+      "title": "Security",
+      "changePassword": "Change password"
+    }
+  },
+  "tvaCategories": {
+    "title": "TVA Categories",
+    "addCategory": "Add TVA Category",
+    "confirmDelete": "Are you sure you want to delete this TVA category? This action cannot be undone.",
+    "deleteError": "Failed to delete TVA category. Please try again.",
+    "deleteErrorGeneric": "Failed to delete TVA category.",
+    "noBusinessError": "Business information not available. Please try again later.",
+    "emptyFieldsError": "Please fill in all fields.",
+    "invalidRateError": "TVA rate must be a valid positive number.",
+    "saveError": "Failed to save TVA category. Please try again.",
+    "noCategories": "No TVA categories added yet. Click 'Add TVA Category' to get started.",
+    "editCategory": "Edit TVA Category",
+    "categoryName": "Category Name",
+    "namePlaceholder": "e.g., Standard Rate, Reduced Rate",
+    "rate": "TVA Rate (%)",
+    "ratePlaceholder": "e.g., 20.0 or 7.5",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
+    "goBackButton": "Go Back",
+    "goToDashboardButton": "Go to Dashboard"
+  },
+  "detailedOrderSent": "📦 New order #{{orderId}} sent to {{supplierName}}.\nExpected Delivery: {{deliveryDate}}.\nTotal: {{total}}.",
+  "detailedOrderConfirmed": "✅ Order #{{orderId}} has been accepted by the supplier.",
+  "detailedOrderRejected": "❌ Order #{{orderId}} has been rejected by the supplier.",
+  "dateLocale": "en-US",
+  "categories": {
+    "all": "All",
+    "seafood": "Seafood",
+    "bakeryAndPastry": "Bakery and Pastry",
+    "freshProduce": "Fresh Products",
+    "meatAndPoultry": "Meat and Poultry",
+    "dairyAndEggs": "Dairy Products and Eggs",
+    "cerealsAndPasta": "Cereals and Pasta",
+    "beverages": "Beverages",
+    "frozenFoods": "Frozen Foods",
+    "basicProducts": "Basic Products",
+    "snacksAndAppetizers": "Snacks and Appetizers",
+    "stationery": "Stationery",
+    "driedFruits": "Dried Fruits and Nuts",
+    "cleaningProducts": "Cleaning Products"
+  },
+  "units": {
+    "piece": "Piece",
+    "packet": "Packet",
+    "box": "Box",
+    "case": "Case",
+    "bag": "Bag",
+    "bottle": "Bottle",
+    "liter": "Liter (L)",
+    "milliliter": "Milliliter (mL)",
+    "kilogram": "Kilogram (Kg)",
+    "gram": "Gram (g)",
+    "dozen": "Dozen"
+  },
+  "wasteReasons": {
+    "expired": "Expired",
+      "spoilage": "Spoilage",
+      "overproduction": "Overproduction",
+      "breakage": "Breakage",
+      "other": "Other"
+  },
+  "roles": {
+    "owner": {
+      "name": "Owner",
+      "description": "Full access to all features and settings"
+    },
+    "admin": {
+      "name": "Admin",
+      "description": "Full access to all features and settings"
+    },
+    "chef": {
+      "name": "Chef",
+      "description": "Order products from inventory"
+    },
+    "staff": {
+      "name": "Staff",
+      "description": "Reply to messages and place orders"
+    },
+    "contributor": {
+      "name": "Contributor",
+      "description": "View chats and orders history"
+    }
+  },
+  "businessContext": {
+    "failedToFetch": "Failed to fetch businesses.",
+    "userMustBeLoggedIn": "User must be logged in.",
+    "failedToAdd": "Failed to add business.",
+    "failedToUpdate": "Failed to update business.",
+    "failedToDelete": "Failed to delete business."
+  },
+  "newCampaign": {
+    "title": "New Campaign",
+    "subtitle": "Create a promotional campaign for your customers",
+    "campaignImage": "Campaign Image",
+    "uploadHint": "Upload an image for your campaign",
+    "uploadSize": "Max 5MB · JPG, PNG",
+    "titleLabel": "Campaign Title",
+    "titlePlaceholder": "Enter campaign title",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Enter campaign message",
+    "deadlineLabel": "Deadline",
+    "discountSettings": "Discount Settings",
+    "discountType": "Discount Type",
+    "percentageDiscount": "Percentage Discount",
+    "saving": "Saving...",
+    "discountPercentage": "Discount Percentage",
+    "customerSaving": "Customer Saving",
+    "scheduleLabel": "Schedule",
+    "scheduleOptional": "Optional",
+    "cancel": "Cancel",
+    "next": "Next",
+    "uploading": "Uploading...",
+    "error": {
+      "noActiveBusiness": "No active business found.",
+      "noTitle": "Please enter a campaign title.",
+      "imageUploadFailed": "Image upload failed."
+    }
+  },
+  "editCampaign": {
+    "title": "Edit Campaign",
+    "subtitle": "Update your campaign details",
+    "clickToChangeImage": "Click to change image",
+    "titlePlaceholder": "Enter campaign title",
+    "messagePlaceholder": "Enter campaign message",
+    "startDate": "Start Date",
+    "cancel": "Cancel",
+    "next": "Next",
+    "saving": "Saving...",
+    "error": {
+      "campaignIdMissing": "Campaign ID is missing.",
+      "noActiveBusiness": "No active business found.",
+      "noTitle": "Please enter a campaign title.",
+      "invalidDiscount": "Please enter a valid discount.",
+      "imageUploadFailed": "Image upload failed.",
+      "failedToLoad": "Failed to load campaign.",
+      "saveFailed": "Failed to save campaign."
+    }
+  },
+  "myCampaigns": {
+    "title": "My Campaigns",
+    "newCampaign": "New Campaign",
+    "searchPlaceholder": "Search campaigns...",
+    "filters": {
+      "all": "All",
+      "active": "Active",
+      "scheduled": "Scheduled",
+      "inactive": "Inactive",
+      "ended": "Ended"
+    },
+    "table": {
+      "performance": "Performance",
+      "campaign": "Campaign",
+      "status": "Status",
+      "products": "Products",
+      "recipients": "Recipients",
+      "viewed": "Viewed",
+      "clicked": "Clicked",
+      "orders": "Orders",
+      "revenue": "Revenue",
+      "actions": "Actions"
+    },
+    "actions": {
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "details": "Details",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "status": {
+      "expired": "Expired",
+      "ends": "Ends",
+      "starts": "Starts",
+      "since": "Since"
+    },
+    "empty": {
+      "noCampaigns": "No campaigns yet",
+      "noMatch": "No campaigns match your search",
+      "createFirst": "Create your first campaign"
+    },
+    "rightPanel": {
+      "selectCampaign": "Select a campaign",
+      "hint": "Click on a campaign to view details"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this campaign?"
+    },
+    "error": {
+      "loadFailed": "Failed to load campaigns.",
+      "campaignExpired": "Campaign has expired.",
+      "activateFailed": "Failed to activate campaign.",
+      "deactivateFailed": "Failed to deactivate campaign.",
+      "deleteFailed": "Failed to delete campaign."
+    }
+  },
+  "selectProduct": {
+    "title": "Select Products",
+    "subtitle": "Choose products to include in your campaign",
+    "campaignDiscount": "Campaign Discount",
+    "discountAppliedPercent": "{{pct}}% discount applied",
+    "discountAppliedAmount": "{{amount}} discount applied",
+    "discountLabelPercent": "-{{pct}}%",
+    "discountLabelAmount": "-{{amount}}",
+    "searchPlaceholder": "Search products...",
+    "categoryAll": "All Categories",
+    "uncategorized": "Uncategorized",
+    "selectedCount": "{{count}} selected",
+    "selectAll": "Select All",
+    "noProducts": "No products found",
+    "footerSelected": "{{count}} products selected",
+    "footerNone": "No products selected",
+    "cancel": "Cancel",
+    "next": "Next",
+    "error": {
+      "noCampaignData": "No campaign data found.",
+      "failedToLoad": "Failed to load products."
+    }
+  },
+  "selectCustomer": {
+    "title": "Select Customers",
+    "subtitle": "Choose customers to receive this campaign",
+    "preview": "Preview",
+    "searchPlaceholder": "Search customers...",
+    "categoryAll": "All",
+    "categoryTransactional": "Transactional",
+    "categoryInvited": "Invited",
+    "selectedCount": "{{count}} selected",
+    "selectAll": "Select All",
+    "noCustomers": "No customers found",
+    "footerSelected": "{{count}} customers selected",
+    "footerNone": "No customers selected",
+    "cancel": "Cancel",
+    "saving": "Saving...",
+    "sending": "Sending...",
+    "saveChanges": "Save Changes",
+    "sendCampaign": "Send Campaign",
+    "error": {
+      "noCampaignData": "No campaign data found.",
+      "noActiveBusiness": "No active business found.",
+      "failedToLoad": "Failed to load customers.",
+      "failedToSend": "Failed to send campaign."
+    }
+  },
+  "campaignInsights": {
+    "defaultTitle": "Campaign Insights",
+    "productPerformance": "Product Performance",
+    "tabs": {
+      "customers": "Customers",
+      "products": "Products"
+    },
+    "filters": {
+      "all": "All",
+      "placedOrder": "Placed Order",
+      "clicked": "Clicked",
+      "viewed": "Viewed"
+    },
+    "table": {
+      "customer": "Customer",
+      "orders": "Orders",
+      "revenue": "Revenue",
+      "product": "Product"
+    },
+    "empty": {
+      "noCustomers": "No customer data",
+      "noProducts": "No product data"
+    },
+    "error": {
+      "noId": "Campaign ID is missing.",
+      "failedToLoad": "Failed to load insights."
+    }
+  },
+  "campaignCard": {
+    "scheduledFor": "Scheduled for",
+    "sentOn": "Sent on",
+    "promotedProducts": "Promoted products",
+    "expired": "Expired",
+    "editCampaign": "Edit Campaign",
+    "deleteCampaign": "Delete Campaign",
+    "deactivate": "Deactivate",
+    "activate": "Activate",
+    "expiredOn": "Expired on",
+    "endsOn": "Ends on",
+    "noDeadline": "No deadline",
+    "expiredBanner": "This campaign expired on",
+    "expiredBannerSuffix": "and is no longer active.",
+    "viewDetails": "View Details",
+    "stats": {
+      "recipients": "Recipients",
+      "viewed": "Viewed",
+      "clicked": "Clicked",
+      "orders": "Orders",
+      "revenue": "Revenue"
+    },
+    "error": {
+      "expired": "This campaign has expired.",
+      "activateFailed": "Failed to activate campaign.",
+      "deactivateFailed": "Failed to deactivate campaign."
+    }
+  },
+  "addNewCategory": {
+    "title": "Add Category",
+    "searchPlaceholder": "Search categories...",
+    "active": "Active",
+    "categoriesSelected": "{{count}} category selected",
+    "categoriesSelected_plural": "{{count}} categories selected",
+    "saving": "Saving...",
+    "saveCategories": "Save Categories",
+    "error": {
+      "selectAtLeastOne": "Please select at least one category.",
+      "businessSessionNotFound": "Business session not found."
+    },
+    "success": {
+      "updated": "Categories updated successfully."
+    }
+  },
+  "myCatalog": {
+    "title": "My Catalog",
+    "loading": "Loading...",
+    "categoriesCount": "{{count}} category",
+    "categoriesCount_plural": "{{count}} categories",
+    "newCategory": "New Category",
+    "addManually": "Add Manually",
+    "bulkUpload": "Bulk Upload",
+    "categoriesSection": "Categories",
+    "productCount": "{{count}} product",
+    "productCount_plural": "{{count}} products",
+    "addProductTo": "Add product to",
+    "searchPlaceholder": "Search products...",
+    "panel": {
+      "nothingSelected": "Nothing selected",
+      "nothingSelectedHint": "Select a category or product",
+      "addProduct": "Add Product",
+      "editProduct": "Edit Product",
+      "manageCategories": "Manage Categories"
+    },
+    "empty": {
+      "noMatch": "No products match your search",
+      "noCategories": "No categories yet",
+      "addFirst": "Add your first category"
+    },
+    "error": {
+      "noActiveBusiness": "No active business found.",
+      "actionRequired": "Action required.",
+      "goBack": "Go Back"
+    }
+  },
+  "addInternalProduct": {
+    "title": {
+      "add": "Add Product",
+      "edit": "Edit Product"
+    },
+    "uploadImage": "Upload Image",
+    "saving": "Saving...",
+    "saveChanges": "Save Changes",
+    "addProduct": "Add Product",
+    "form": {
+      "productName": "Product Name",
+      "productNamePlaceholder": "Enter product name",
+      "productUnit": "Unit",
+      "price": "Price",
+      "pricePlaceholder": "0.00",
+      "productId": "Product ID",
+      "productIdPlaceholder": "SKU or barcode",
+      "category": "Category",
+      "selectCategory": "Select category",
+      "noCategories": "No categories",
+      "addOne": "Add one",
+      "tva": "TVA Rate",
+      "selectTva": "Select TVA rate",
+      "minimumOrder": "Minimum Order",
+      "minimumOrderPlaceholder": "0",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter product description",
+      "stockQuantity": "Stock Quantity",
+      "stockQuantityPlaceholder": "0",
+      "shareInMarketplace": "Share in Marketplace",
+      "yes": "Yes",
+      "no": "No",
+      "availableInCatalog": "Available in Catalog"
+    },
+    "error": {
+      "failedToLoad": "Failed to load product.",
+      "sessionNotFound": "Session not found.",
+      "fillRequired": "Please fill in all required fields."
+    },
+    "success": {
+      "updated": "Product updated successfully.",
+      "added": "Product added successfully."
+    }
+  },
+  "internalCategoryProducts": {
+    "unknownCategory": "Unknown Category",
+    "loadingCategory": "Loading...",
+    "productCount": "{{count}} product",
+    "productCount_plural": "{{count}} products",
+    "select": "Select",
+    "cancel": "Cancel",
+    "searchPlaceholder": "Search products...",
+    "addManually": "Add Manually",
+    "uploadProduct": "Upload Product",
+    "featureComingSoon": "Feature coming soon",
+    "addToOrderGuideComingSoon": "Add to Order Guide — coming soon",
+    "addToGuide": "Add to Guide",
+    "deleteSelected": "Delete Selected",
+    "tryAgain": "Try Again",
+    "goBack": "Go Back",
+    "empty": {
+      "noResults": "No results",
+      "noProducts": "No products",
+      "noResultsDesc": "No products match your search.",
+      "noProductsDesc": "No products in this category yet."
+    },
+    "error": {
+      "fetchFailed": "Failed to load products.",
+      "updateStatusFailed": "Failed to update product status.",
+      "deleteFailed": "Failed to delete products.",
+      "somethingWentWrong": "Something went wrong."
+    },
+    "success": {
+      "deleted": "Products deleted successfully."
+    }
+  },
+  "customers": {
+    "title": "Customers",
+    "newCustomer": "New Customer",
+    "totalLabel": "Total",
+    "searchPlaceholder": "Search customers...",
+    "searchMobilePlaceholder": "Search...",
+    "searchPrompt": "Search customers",
+    "retry": "Retry",
+    "tabs": {
+      "customers": "Customers",
+      "chat": "Chat"
+    },
+    "stats": {
+      "customers": "Customers",
+      "totalOrders": "Total Orders",
+      "new": "New"
+    },
+    "card": {
+      "newCustomer": "New Customer",
+      "ordersLabel": "Orders",
+      "revenueLabel": "Revenue",
+      "lastOrderLabel": "Last Order",
+      "orders": "Orders",
+      "analytics": "Analytics",
+      "chat": "Chat",
+      "profile": "Profile"
+    },
+    "panel": {
+      "profile": "Profile",
+      "orderHistory": "Order History",
+      "chat": "Chat",
+      "orderAnalytics": "Order Analytics"
+    },
+    "empty": {
+      "title": "No customers yet",
+      "description": "Add your first customer to get started.",
+      "noResults": "No customers match your search."
+    },
+    "error": {
+      "loadFailed": "Failed to load customers."
+    }
+  },
+  "customersChat": {
+    "title": "Customers",
+    "newCustomer": "New Customer",
+    "searchPlaceholder": "Search...",
+    "selectConversation": "Select a conversation",
+    "selectConversationHint": "Choose a conversation to start chatting",
+    "tabs": {
+      "customers": "Customers",
+      "chat": "Chat"
+    },
+    "conversations": {
+      "title": "Conversations",
+      "empty": "No conversations yet",
+      "emptyHint": "Start a conversation with a customer",
+      "noMessagesYet": "No messages yet"
+    },
+    "chat": {
+      "online": "Online",
+      "noMessages": "No messages",
+      "startChatting": "Start chatting",
+      "orderGuide": "Order guide",
+      "messagePlaceholder": "Type a message...",
+      "me": "Me"
+    },
+    "rightPanel": {
+      "customerLabel": "Customer",
+      "quickActions": "Quick Actions",
+      "viewOrders": "View Orders",
+      "orderGuide": "Order Guide",
+      "chatSettings": "Chat Settings",
+      "messages": "Messages"
+    },
+    "error": {
+      "loadFailed": "Failed to load conversations."
+    }
+  },
+  "customerOrders": {
+    "title": "Customer orders",
+    "titleEmbedded": "Order Analytics",
+    "empty": "No orders found.",
+    "infoBanner": {
+      "and": "and",
+      "text": "orders only. Confirmed deliveries auto-move to Invoiced.",
+      "fullText": "Orders here are invoiced and paid only. When a delivery is confirmed, the order automatically moves to Invoiced status."
+    },
+    "summary": {
+      "orders": "Orders",
+      "items": "Items",
+      "revenue": "Revenue"
+    },
+    "filters": {
+      "all": "All",
+      "invoiced": "Invoiced",
+      "paid": "Paid"
+    },
+    "table": {
+      "orderId": "Order ID",
+      "items": "Items",
+      "date": "Date",
+      "status": "Status",
+      "revenue": "Revenue",
+      "total": "Total"
+    },
+    "status": {
+      "invoiced": "Invoiced",
+      "paid": "Paid"
+    },
+    "export": {
+      "pdf": "Export PDF",
+      "excel": "Export Excel",
+      "asPdf": "Export as PDF",
+      "asExcel": "Export as Excel",
+      "downloadOptions": "Download options"
+    },
+    "error": {
+      "missingInfo": "Required information is missing."
+    }
+  },
+  "customerProfile": {
+    "newCustomer": "New Customer",
+    "noDescription": "No description available.",
+    "noAddress": "No address provided",
+    "noEmail": "No email",
+    "noPhone": "No phone",
+    "chart": {
+      "title": "Sales insights",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "annually": "Annually"
+    },
+    "stats": {
+      "orders": "Orders",
+      "revenue": "Revenue",
+      "revenueHint": "Delivered · Paid",
+      "lastOrder": "Last Order",
+      "ordersPlaced": "Orders Placed",
+      "ordersValue": "{{count}} Orders",
+      "totalRevenue": "Total Revenue",
+      "revenueHintFull": "Delivered · Invoiced · Paid",
+      "lastOrdered": "Last Ordered"
+    },
+    "error": {
+      "missingInfo": "Required information is missing.",
+      "notFound": "Customer not found.",
+      "couldNotLoad": "Customer could not be loaded."
+    }
+  },
+  "editCustomerProfile": {
+    "title": "Edit Customer",
+    "save": "Save",
+    "saving": "Saving...",
+    "goBack": "Go Back",
+    "noData": "No customer data found.",
+    "addressNotAvailable": "Address not available",
+    "tagsTitle": "Tags",
+    "form": {
+      "accountNumber": "Customer account number",
+      "description": "Internal description"
+    },
+    "tags": {
+      "newCustomer": "New Customer",
+      "loyalCustomer": "Loyal Customer",
+      "atRiskCustomer": "At-Risk Customer",
+      "preferredCustomer": "Preferred Customer",
+      "nearbyCustomer": "Nearby Customer",
+      "highlyEngaged": "Highly Engaged",
+      "inactiveCustomer": "Inactive Customer",
+      "reactivatedCustomer": "Reactivated Customer"
+    },
+    "error": {
+      "failedToSave": "Failed to save changes.",
+      "prefix": "Error: "
+    }
+  },
+  "addCustomer": {
+    "title": {
+      "menu": "Adding Customer",
+      "search": "Search on Platform",
+      "import": "Import from Excel",
+      "manual": "Add Customer"
+    },
+    "menu": {
+      "prompt": "How would you like to add a customer?",
+      "searchTitle": "Search on platform",
+      "searchDesc": "Find restaurants already registered on SupplyChef",
+      "manualTitle": "Add manually",
+      "manualDesc": "Enter customer details and send a WhatsApp invitation",
+      "importTitle": "Import from Excel",
+      "importDesc": "Upload a list of customers in bulk"
+    },
+    "search": {
+      "placeholder": "Search by business name…",
+      "noResults": "No customers found on platform",
+      "addManuallyInstead": "Add manually instead →",
+      "connected": "Connected",
+      "connect": "Connect",
+      "typeToSearch": "Type at least 2 characters to search"
+    },
+    "import": {
+      "step1Title": "Download the template",
+      "step1Hint1": "Business Type and Preferred Contact dropdowns included",
+      "step1Hint2": "Open with Excel, Google Sheets, or LibreOffice",
+      "step2Title": "Fill in your customers",
+      "step2Hint1": "Business Name, Contact Name, and Phone are required",
+      "step2Hint2": "WhatsApp invitation sent automatically when preferred",
+      "step2Hint3": "Delete the example row before uploading",
+      "step3Title": "Upload completed file",
+      "preparing": "Preparing…",
+      "downloadTemplate": "Download Template",
+      "dropFile": "Drop your file here",
+      "resultSuccess": "Import complete",
+      "resultFailed": "Import failed",
+      "imported": "Imported",
+      "skipped": "Skipped",
+      "failed": "Failed",
+      "rowsWithIssues": "{{count}} rows with issues",
+      "row": "Row {{n}}",
+      "importMore": "Import more",
+      "done": "Done",
+      "importing": "Importing…",
+      "importCustomers": "Import Customers",
+      "invalidFile": "Please upload a .xlsx file.",
+      "importFailed": "Import failed."
+    },
+    "manual": {
+      "contactName": "Contact name",
+      "contactNamePlaceholder": "Enter contact name",
+      "email": "Email",
+      "emailPlaceholder": "Enter email address",
+      "code": "Code",
+      "phoneNumber": "Phone number",
+      "phoneNumberPlaceholder": "612345678",
+      "preferredContact": "Preferred contact method",
+      "whatsAppNote": "An invitation will be sent via WhatsApp",
+      "businessName": "Business name",
+      "businessNamePlaceholder": "Enter business name",
+      "deliveryAddress": "Delivery address",
+      "deliveryAddressPlaceholder": "Enter delivery address",
+      "accountNumber": "Account number",
+      "accountNumberPlaceholder": "ACC-001",
+      "summary": "Summary",
+      "summaryContact": "Contact",
+      "summaryPhone": "Phone",
+      "summaryVia": "Via",
+      "next": "Next",
+      "addCustomer": "Add Customer",
+      "sendWhatsApp": "+ send WhatsApp"
+    },
+    "success": {
+      "title": "Customer Added!",
+      "subtitle": "Invitation sent via WhatsApp",
+      "connected": "{{name}} added to your customers!",
+      "addedWhatsApp": "Customer added and WhatsApp invitation sent!",
+      "added": "Customer added successfully!"
+    },
+    "error": {
+      "alreadyConnected": "Already connected to this customer.",
+      "failedToConnect": "Failed to connect. Please try again.",
+      "invalidFileType": "Please upload a .xlsx, .xls, .csv, or .ods file.",
+      "importFailed": "Import failed.",
+      "fillContactAndPhone": "Please fill in the contact name and phone number.",
+      "businessNameRequired": "Business name is required."
+    }
+  },
+  "chatScreen": {
+    "you": "You",
+    "them": "Them",
+    "me": "ME",
+    "goBack": "Go back",
+    "orderGuide": "Order guide",
+    "noMessages": "No messages yet",
+    "messages": "Messages",
+    "tapToOpen": "Tap to open",
+    "header": {
+      "online": "Online",
+      "call": "Call",
+      "orderHistory": "Order history",
+      "more": "More"
+    },
+    "empty": {
+      "title": "No messages yet",
+      "subtitle": "Customer messages and orders will appear here."
+    },
+    "reply": {
+      "voiceMessage": "🎤 Voice message",
+      "photo": "📷 Photo",
+      "document": "Document"
+    },
+    "sidebar": {
+      "conversations": "Conversations",
+      "selectHint": "Select a conversation from the list",
+      "customerLabel": "Customer",
+      "quickActions": "Quick actions",
+      "viewOrders": "View Orders",
+      "orderGuide": "Order Guide",
+      "chatSettings": "Chat Settings"
+    },
+    "error": {
+      "supplierNotFound": "Supplier account not found.",
+      "noConversation": "No conversation found with this customer yet.",
+      "failedToLoad": "Failed to load conversation."
+    }
+  },
+  "customerOrderHistory": {
+    "title": "Order History",
+    "titleWithCustomer": "Order History — {{name}}",
+    "search": {
+      "placeholder": "Search by order number or item"
+    },
+    "status": {
+      "all": "All",
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "delivered": "Delivered",
+      "canceled": "Canceled"
+    },
+    "timeFilter": {
+      "all": "All",
+      "today": "Today",
+      "thisWeek": "This Week",
+      "thisMonth": "This Month",
+      "custom": "Custom"
+    },
+    "orders": {
+      "count": "{{count}} Orders",
+      "number": "Order #{{number}}",
+      "deliverBy": "Deliver by {{date}}",
+      "moreItems": "+{{count}} more items",
+      "itemCount": "{{count}} item(s)",
+      "viewDetails": "View Details"
+    },
+    "empty": {
+      "title": "No orders found",
+      "description": "This customer has not placed any orders with you yet."
+    },
+    "datePicker": {
+      "title": "Select Date Range",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "cancel": "Cancel",
+      "apply": "Apply"
+    },
+    "error": {
+      "missingData": "Required data is missing."
+    }
+  },
+  "supplierOrderDetails": {
+    "loading": "Loading order details...",
+    "theRestaurant": "the restaurant",
+    "waiting": "✏ Waiting for {{name}} to respond…",
+    "waitingStandalone": "✏ Order sent for approval — waiting for {{name}} to respond…",
+    "error": {
+      "title": "Something went wrong",
+      "noId": "No Order ID provided.",
+      "notFound": "Order not found.",
+      "goBack": "Go Back"
+    },
+    "header": {
+      "orderDetails": "Order Details",
+      "orderFrom": "Order from",
+      "unknownRestaurant": "Unknown Restaurant",
+      "editOrder": "Edit this order"
+    },
+    "sections": {
+      "orderSummary": "Order Summary",
+      "deliveryDetails": "Delivery Details",
+      "itemCount": "{{count}} items"
+    },
+    "table": {
+      "item": "Item",
+      "qty": "Qty",
+      "tva": "TVA",
+      "subtotal": "Subtotal",
+      "unitPrice": "Unit Price",
+      "total": "Total",
+      "was": "was {{qty}} {{unit}}"
+    },
+    "delivery": {
+      "address": "Address",
+      "date": "Date",
+      "arrival": "Arrival"
+    },
+    "note": {
+      "label": "Note"
+    },
+    "activityLog": {
+      "title": "Activity Log"
+    },
+    "tva": {
+      "subtotalHT": "Subtotal HT",
+      "label": "TVA",
+      "rateOnBase": "TVA {{rate}}% sur {{base}}",
+      "totalTva": "Total TVA",
+      "totalTTC": "Total TTC"
+    },
+    "actions": {
+      "updating": "Updating…"
+    },
+    "editModal": {
+      "title": "Edit Order",
+      "subtitle": "Changes require restaurant approval before proceeding",
+      "deliveryDate": "Delivery Date",
+      "deliveryTime": "Delivery Time",
+      "noteLabel": "Note (optional)",
+      "notePlaceholder": "Any special instructions for the restaurant...",
+      "approvalNote": "After saving, the restaurant must approve these changes before the order proceeds.",
+      "cancel": "Cancel",
+      "saveApproval": "✓ Save & Send for Approval"
+    },
+    "resolveDialog": {
+      "title": "Resolve Dispute",
+      "subtitle": "Choose how to resolve this with the restaurant.",
+      "cancel": "Cancel",
+      "confirm": "Confirm Resolution"
+    }
+  },
+  "editOrder": {
+    "title": "Edit order",
+    "addProduct": "Add Product",
+    "deliveryDate": "Delivery date",
+    "messageLabel": "Message for any update",
+    "messagePlaceholder": "Write message to your customer..",
+    "openChat": "Open Chat",
+    "cancel": "Cancel",
+    "update": "Update",
+    "updating": "Updating...",
+    "error": {
+      "noId": "No Order ID provided.",
+      "notFound": "Order not found.",
+      "notFoundStatic": "Order not found in static data.",
+      "prefix": "Error: "
+    }
+  },
+  "addProductOverlay": {
+    "title": "Add Products",
+    "searchPlaceholder": "Search products...",
+    "loading": "Loading products...",
+    "addButton": "Add ({{count}}) Products"
+  },
+  "supplierProfile": {
+    "title": "Create Your Supplier Profile",
+    "description": "Let's get your supplier business up and running. Fill in the details to create your new business profile.",
+    "creating": "Creating Business...",
+    "createButton": "Create My Business",
+    "form": {
+      "businessName": "Business name",
+      "businessNamePlaceholder": "Enter your business name",
+      "businessAddress": "Business address",
+      "businessAddressPlaceholder": "Enter your business address",
+      "supplierTypeQuestion": "What type of supplier are you?"
+    },
+    "types": {
+      "producer": {
+        "title": "Producer",
+        "description": "You grow or produce your own products."
+      },
+      "distributor": {
+        "title": "Distributor",
+        "description": "You distribute products from various producers."
+      }
+    },
+    "error": {
+      "failedToCreate": "Failed to create business. Please try again."
+    }
+  },
+  "supplierCatalog": {
+    "nav": {
+      "defaultTitle": "Catalogue",
+      "productCount": "{{count}} product(s)"
+    },
+    "search": {
+      "placeholder": "Search a product…"
+    },
+    "actions": {
+      "addManually": "Add Manually",
+      "uploadInvoice": "Upload Invoice"
+    },
+    "categories": {
+      "all": "All"
+    },
+    "empty": {
+      "noResults": "No results for \"{{query}}\"",
+      "noProducts": "No products available",
+      "hint": "Try another category or search"
+    },
+    "cart": {
+      "itemCount": "{{count}} item(s)",
+      "browseCatalog": "Browse Catalog",
+      "sendOrder": "Send Order"
+    },
+    "error": {
+      "noSupplier": "No valid supplier selected.",
+      "supplierNotFound": "Supplier not found. Please check the ID.",
+      "unexpected": "Unexpected error. Please try again."
+    }
+  },
+  "categoryProducts": {
+    "title": "{{supplier}}'s {{category}}",
+    "noImage": "No Image",
+    "search": {
+      "placeholder": "Search.."
+    },
+    "actions": {
+      "addManually": "Add Product Manually",
+      "uploadInvoice": "Upload Invoice"
+    },
+    "tabs": {
+      "all": "All Items",
+      "frequentlyOrdered": "Frequently Ordered"
+    },
+    "empty": {
+      "noProducts": "No products found for this category.",
+      "noFrequent": "No frequently ordered products found.",
+      "addNew": "Add New Product"
+    },
+    "cart": {
+      "itemCount": "{{count}} Items",
+      "browseCatalog": "Browse Catalog",
+      "sendOrder": "Send Order"
+    },
+    "error": {
+      "noSupplier": "No supplier selected. Please go back and select a supplier.",
+      "invalidSupplierId": "Invalid supplier ID format. Please go back and select a valid supplier.",
+      "supplierNotFound": "Supplier not found. Please go back and select a valid supplier."
+    }
+  },
+  "supplierProfileInfo": {
+    "loading": "Loading...",
+    "cutoffAt": "Cut-off at {{time}}",
+    "minimumOrder": "Minimum Order",
+    "deliveryFees": "Delivery fees",
+    "contactInfo": "Contact Info",
+    "browseCategories": "Browse categories",
+    "browseCatalog": "Browse Catalog",
+    "delivery": {
+      "days": "Delivery days",
+      "cutoff": "Cut-off time"
+    },
+    "error": {
+      "prefix": "Error: ",
+      "noSupplierId": "Supplier ID not found in URL.",
+      "noActiveBusiness": "Active business not found. Please select a business.",
+      "failedToFetch": "Failed to fetch supplier profile."
+    }
+  },
+  "inventoryDashboard": {
+    "title": "Inventory Dashboard",
+    "search": {
+      "placeholder": "Search inventory..."
+    },
+    "stats": {
+      "totalItems": "Total Items",
+      "totalValue": "Total Value",
+      "lowStock": "Low Stock Items",
+      "expiringSoon": "Expiring Soon"
+    },
+    "chart": {
+      "title": "Inventory Movement",
+      "week": "Week",
+      "month": "Month",
+      "incoming": "Incoming",
+      "outgoing": "Outgoing"
+    },
+    "transactions": {
+      "title": "Recent Transactions",
+      "viewAll": "View All",
+      "noActivity": "No recent activity",
+      "unknownItem": "Unknown Item",
+      "orderReceived": "Order Received",
+      "wasteLogged": "Waste Logged",
+      "stockAdjusted": "Stock Adjusted",
+      "by": "by {{user}}"
+    },
+    "categories": {
+      "title": "Categories",
+      "uncategorized": "Uncategorized",
+      "itemCount": "{{count}} items • {{value}}"
+    },
+    "error": {
+      "loadFailed": "Failed to load inventory data. Please try again.",
+      "retry": "Retry"
+    }
+  },
+  "warehouseSetup": {
+    "title": "Add Your Restaurant Warehouse",
+    "description": "All your inventory products will stock manually or automatically to this warehouse.",
+    "addMoreBusiness": "Add More Business",
+    "createBusiness": "Create My Business",
+    "form": {
+      "warehouseName": {
+        "label": "Warehouse name",
+        "placeholder": "Enter warehouse name"
+      },
+      "warehouseLocation": {
+        "label": "Warehouse location",
+        "placeholder": "Enter warehouse address"
+      },
+      "deliverToLocation": {
+        "title": "Deliver your orders to this location"
+      }
+    }
+  },
+  "restaurantOrderDetails": {
+    "loading": "Loading order details...",
+    "waiting": "Waiting for {{name}}...",
+    "header": {
+      "orderFrom": "Order from",
+      "supplier": "Supplier",
+      "yourRestaurant": "Your Restaurant",
+      "whatsappOrder": "📲 WhatsApp Order"
+    },
+    "sections": {
+      "orderSummary": "Order Summary",
+      "deliveryDetails": "Delivery Details"
+    },
+    "table": {
+      "item": "Item",
+      "qty": "Qty",
+      "unitPrice": "Unit Price",
+      "tva": "TVA",
+      "total": "Total",
+      "ordered": "ordered {{qty}} {{unit}}"
+    },
+    "delivery": {
+      "address": "Address",
+      "date": "Date",
+      "arrival": "Arrival",
+      "note": "Note"
+    },
+    "tva": {
+      "subtotalHT": "Subtotal HT",
+      "label": "TVA",
+      "rateOnBase": "TVA {{rate}}% sur {{base}}",
+      "totalTva": "Total TVA",
+      "totalTTC": "Total TTC"
+    },
+    "activityLog": {
+      "title": "Activity Log"
+    },
+    "note": {
+      "title": "Add a Note",
+      "placeholder": "e.g. 3 bottles of olive oil were missing...",
+      "cancel": "Cancel",
+      "submit": "Submit Note",
+      "sent": "Note sent.",
+      "sendFailed": "Failed to send note."
+    },
+    "actions": {
+      "updating": "Updating...",
+      "canceled": "Order cancelled.",
+      "delivered": "Delivery confirmed.",
+      "invoiced": "Order marked as invoiced.",
+      "paid": "Order marked as paid.",
+      "changesAccepted": "Changes accepted.",
+      "changesRejected": "Changes rejected.",
+      "receiptConfirmed": "Receipt confirmed.",
+      "issueReported": "Issue reported.",
+      "qtyApproved": "Quantities approved.",
+      "qtyDisputed": "Quantities disputed.",
+      "reorderSoon": "Reorder coming soon.",
+      "actionFailed": "Action failed. Please try again."
+    },
+    "banners": {
+      "editPending": {
+        "title": "Supplier Edited Your Order",
+        "subtitle": "Review the changes below, then accept or reject them.",
+        "noDetails": "Detailed change summary is unavailable.",
+        "deliveryChanges": "Delivery Changes",
+        "itemChanges": "Item Changes",
+        "removed": "Removed",
+        "added": "Added",
+        "originalTotal": "Original total TTC",
+        "newTotal": "New total TTC"
+      },
+      "partialReview": {
+        "title": "Review Partial Delivery",
+        "subtitle": "Supplier delivered fewer items than ordered.",
+        "adjustedTotal": "Adjusted total TTC"
+      },
+      "invoiced": {
+        "title": "Invoice Received",
+        "subtitle": "Mark as paid once you have settled this invoice.",
+        "due": "Due"
+      }
+    },
+    "error": {
+      "noId": "No order ID specified.",
+      "notFound": "Order not found.",
+      "backToOrders": "Back to Orders"
+    }
+  },
+  "bulkImportModal": {
+    "header": {
+      "title": "Bulk Import Products",
+      "subtitle": "Upload Excel to add multiple products at once"
+    },
+    "steps": {
+      "step1": {
+        "title": "Download the template",
+        "hint1": "All 11 product categories as a dropdown",
+        "hint2": "All units as a dropdown",
+        "hint3": "Your TVA rates as a dropdown",
+        "hint4": "Open with Microsoft Excel or LibreOffice for best results",
+        "preparing": "Preparing…",
+        "downloadButton": "Download Template"
+      },
+      "step2": {
+        "title": "Fill in your products",
+        "hint1": "Columns marked * are required",
+        "hint2": "New categories will be auto-added to your catalog",
+        "hint3": "Delete the example row before uploading",
+        "hint4": "Duplicate product names will be skipped"
+      },
+      "step3": {
+        "title": "Upload your completed file"
+      }
+    },
+    "upload": {
+      "dropHere": "Drop your Excel file here",
+      "orBrowse": "or click to browse · .xlsx / .xls",
+      "clickToChange": "Click to change"
+    },
+    "footer": {
+      "cancel": "Cancel",
+      "importing": "Importing…",
+      "importButton": "Import Products"
+    },
+    "results": {
+      "nothingFound": "No products found in the file",
+      "failed": "Import could not be completed",
+      "complete": "Import complete",
+      "nothingHint": "Make sure you added products below the header row and deleted the example row.",
+      "imported": "Imported",
+      "skipped": "Skipped",
+      "failedLabel": "Failed",
+      "newCategories": "{{count}} new category(ies) added to your catalog",
+      "rowsWithIssues": "{{count}} row(s) with issues",
+      "row": "Row {{n}}",
+      "importMore": "Import more",
+      "done": "Done"
+    },
+    "toast": {
+      "templateDownloaded": "Template downloaded!"
+    },
+    "error": {
+      "noActiveBusiness": "No active business found.",
+      "templateFailed": "Failed to generate template. Please try again.",
+      "invalidFile": "Please upload an Excel file (.xlsx or .xls).",
+      "noSupplier": "Internal supplier record not found.",
+      "importFailed": "Import failed. Please try again."
+    }
+  },
+  "connectionMonitor": {
+    "status": {
+      "connected": "Connected to Supabase",
+      "disconnected": "Disconnected from Supabase",
+      "reconnecting": "Reconnecting to Supabase...",
+      "error": "Supabase Connection Error"
+    },
+    "actions": {
+      "refresh": "Refresh connection",
+      "showDetails": "Show details",
+      "hideDetails": "Hide details",
+      "close": "Close",
+      "forceReconnect": "Force Reconnect",
+      "runDiagnostics": "Run Diagnostics",
+      "diagnosticsLogged": "Diagnostics results logged to console"
+    },
+    "details": {
+      "status": "Status:",
+      "latency": "Latency:",
+      "latencyMs": "{{ms}}ms",
+      "lastChecked": "Last checked:",
+      "retryAttempt": "Retry attempt:",
+      "retryOf": "{{count}} of {{max}}"
+    }
+  },
+  "supplierHome": {
+    "dashboard": "Supplier Dashboard",
+    "insight": {
+      "label": "Smart Insight",
+      "analysing": "Analysing your sales data…",
+      "noOrders": "No orders recorded for this period. Share your catalogue to attract buyers.",
+      "loyaltyTip": "{{name}} generated {{share}}% of your confirmed revenue — consider a loyalty programme.",
+      "topProduct": "\"{{name}}\" leads all products at {{pct}}% of delivered items — monitor stock levels.",
+      "deliveryWarning": "Delivery rate is {{rate}}% — below the 90% target. Review pending fulfilments.",
+      "deliveryGood": "Delivery rate is strong at {{rate}}%. Keep it up and review top product stock."
+    },
+    "metrics": {
+      "allStatuses": "all statuses",
+      "salesSub": "delivered + invoiced + paid",
+      "avgSub": "per completed order",
+      "pendingSub": "not yet confirmed"
+    },
+    "keyMetrics": {
+      "title": "Key Metrics",
+      "avgOrderValue": "Avg. Order Value",
+      "avgOrderValueTip": "Total Sales ÷ completed orders (delivered/invoiced/paid)",
+      "pendingRevenue": "Pending Revenue",
+      "pendingRevenueTip": "SUM of totals WHERE status = 'pending'",
+      "deliveryRate": "Delivery Rate",
+      "deliveryRateTip": "(delivered + invoiced + paid) ÷ total orders × 100",
+      "perCompleted": "per completed order",
+      "atRisk": "at risk",
+      "allClear": "all clear",
+      "aboveTarget": "above target",
+      "belowTarget": "below 90% target"
+    },
+    "customers": {
+      "noData": "No delivered orders this period",
+      "topBuyer": "top buyer"
+    },
+    "sales": {
+      "noData": "No confirmed sales this period",
+      "peakDay": "Peak day"
+    },
+    "products": {
+      "noData": "No product data this period",
+      "donutLabel": "ORDERS",
+      "donutTooltip": "of delivered qty"
+    },
+    "delivery": {
+      "title": "Delivery Performance",
+      "formula": "(delivered + invoiced + paid) ÷ all orders",
+      "completed": "Completed",
+      "belowTarget": "Below 90% target. Review pending fulfilments to reduce churn.",
+      "aboveTarget": "On-time rate is above the 90% target. Good work."
+    }
+  },
+  "notificationPage": {
+    "title": "Notification",
+    "selectPrompt": "Select a notification to view details",
+    "filters": {
+      "all": "All",
+      "orders": "Orders",
+      "invitations": "Invitations",
+      "others": "Others"
+    },
+    "types": {
+      "orderCanceled": "Order canceled",
+      "orderReceived": "Order received"
+    },
+    "sampleDescription": "Your order #1049 from Seafood Direct has been confirmed.",
+    "sampleTime": {
+      "tenMin": "10 minutes ago",
+      "twentyTwoMin": "22 minutes ago"
+    }
+  }
+}

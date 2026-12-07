@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "twilio": "npm:twilio@4.20.0" // Pinning to a specific version
+  }
+}
