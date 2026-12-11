@@ -48,7 +48,7 @@ build
 .vercel
 .netlify
 .turbo
-stats.html*.pem
+stats.html
 *.pem
 .bolt/
 .idx/

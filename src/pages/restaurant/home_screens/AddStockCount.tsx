@@ -12,7 +12,7 @@ import { useSelectedCurrency } from '../../../hooks/useSelectedCurrency';
 import { formatPrice } from '../../../utils/currency';
 import { ImageService } from '../../../lib/services/images';
 import { PRODUCT_CATEGORIES_T, UNITS_T, KEG_UNIT_ID } from '../../../lib/utils/constants';
-import { isKeg, kegTotalCl, servesPerKeg as calcServesPerKeg } from '../../../lib/utils/kegutils';
+import { isKeg, kegTotalCl, servesPerKeg as calcServesPerKeg } from '../../../lib/utils/kegUtils';
 
 export const CONTAINER_UNIT_IDS: string[] = [
   'Case', 'Carton', 'Bag', 'Packet', 'Dozen',

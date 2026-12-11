@@ -8,7 +8,7 @@ import { UNITS_T } from '../../lib/utils/constants';
 import {
   isKeg, getKegUnitOptions, kegStoredToWorking, kegWorkingToStored,
   kegPricePerWorkingUnit, computeKegServingHint, roundFloat, KegUnitOption,
-} from '../../lib/utils/kegutils';
+} from '../../lib/utils/kegUtils';
 
 // ── Standard unit conversion (non-keg) ───────────────────────────────────────
 
